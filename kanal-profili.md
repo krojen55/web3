@@ -6,11 +6,11 @@
 - **Format (uzun / Shorts):** İkisi de (Shorts + uzun video)
 - **Haftalık video sayısı:** Günlük paylaşım (her gün 1 Shorts + haftada 1 uzun video)
 - **İçerik türü:** Parça sayısına dayalı LEGO yapımları (ör. "sadece 20 parça", "10 vs 100 vs 1.000 parça"). İleride çeşitlendirilecek.
-- **Konuşma tarzı:** Konuşmasız; müzik, yapım sesleri ve İngilizce ekran yazıları
+- **Konuşma tarzı:** Şu an konuşmasız (müzik, yapım sesleri, İngilizce ekran yazıları). Seslendirme eklenecek: ana dil İngilizce; diğer diller için YouTube çok dilli ses parçası / otomatik dublaj. Örnek video: https://www.youtube.com/watch?v=xPmUdKEQc3U
 - **Örnek başlık:** _henüz belirtilmedi_
 
 ## Temel strateji (global kitle)
-- **Dilden bağımsız içerik:** Konuşma yerine görüntü, müzik ve ses efekti (ASMR yapım sesleri). Her ülkeden izleyici anlar.
+- **Dilden bağımsız içerik:** Görüntü tek başına anlaşılır olmalı; seslendirme destekleyici olsun. Seslendirme İngilizce, diğer diller çok dilli ses parçası veya altyazıyla.
 - **Dil:** Başlık, açıklama, etiket ve ekran yazıları İngilizce. Büyük pazarlar için çok dilli başlık/açıklama (YouTube Studio → Altyazılar/Çeviriler): İspanyolca, Portekizce, Almanca, Fransızca, Türkçe.
 - **Format:** Shorts ile keşif (tüm dünyaya hızlı ulaşır), uzun videolarla bağlılık ve izlenme süresi.
 - **Görsel kimlik:** Her videoda aynı açılış karesi, aynı kapak düzeni ve renkleri; marka adı BRIXFORGE kapakta küçük logo olarak.
