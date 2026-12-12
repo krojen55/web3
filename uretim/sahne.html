@@ -1,0 +1,331 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; }
+  body {
+    background: linear-gradient(180deg, #0a1730 0%, #16305c 55%, #2b4f86 100%);
+    font-family: 'Inter', 'Arial Black', sans-serif;
+  }
+  #c { position: absolute; inset: 0; }
+  .ui { position: absolute; left: 0; right: 0; text-align: center; color: #fff; }
+  .shadow { text-shadow: 0 3px 0 rgba(0,0,0,.45), 0 0 18px rgba(0,0,0,.35); }
+
+  /* 9:16 dikey (Shorts) — tüm yazılar alttaki %22'lik Shorts arayüz bölgesinin üstünde */
+  #title   { top: 5.5%;  font-weight: 900; font-size: 46px; letter-spacing: 1px; }
+  #counter { top: 11.5%; font-weight: 900; font-size: 86px; line-height: 1; color: #ffd23f; font-variant-numeric: tabular-nums; }
+  #counter small { font-size: 30px; color: #fff; letter-spacing: 2px; display: block; margin-top: 4px; }
+  #done    { top: 24.5%; font-weight: 900; font-size: 64px; color: #7CFF6B; opacity: 0; }
+  #caption { top: 66%; }
+  #caption span {
+    display: inline-block; max-width: 86%; padding: 10px 18px; border-radius: 14px;
+    background: rgba(0,0,0,.62); color: #fff; font-weight: 800; font-size: 30px; line-height: 1.2;
+  }
+  #label { top: 71%; }
+  #label span {
+    display: inline-flex; align-items: center; gap: 10px; padding: 8px 18px; border-radius: 999px;
+    background: #fff; color: #111; font-weight: 800; font-size: 24px;
+  }
+  #label i { width: 18px; height: 18px; border-radius: 5px; display: inline-block; }
+  #dots { top: 76.5%; display: flex; justify-content: center; gap: 5px; }
+  #dots b { width: 14px; height: 14px; border-radius: 4px; background: rgba(255,255,255,.22); }
+  #dots b.cur { outline: 3px solid #fff; }
+
+  /* 16:9 yatay (uzun video) */
+  body.yatay #title   { top: 5%; font-size: 40px; text-align: left; left: 4%; }
+  body.yatay #counter { top: 4%; font-size: 72px; text-align: right; right: 4%; left: auto; }
+  body.yatay #done    { top: 20%; }
+  body.yatay #caption { top: 78%; }
+  body.yatay #label   { top: 88%; text-align: left; left: 4%; }
+  body.yatay #dots    { top: 94%; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "/node_modules/three/build/three.module.js",
+  "three/addons/": "/node_modules/three/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="title" class="ui shadow"></div>
+<div id="counter" class="ui shadow"></div>
+<div id="done" class="ui shadow"></div>
+<div id="caption" class="ui"><span></span></div>
+<div id="label" class="ui"><span><i></i><em style="font-style:normal"></em></span></div>
+<div id="dots" class="ui"></div>
+
+<script type="module">
+import * as THREE from 'three';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+
+const params = new URLSearchParams(location.search);
+const model = await (await fetch(params.get('model'))).json();
+if (params.get('yatay') === '1') document.body.classList.add('yatay');
+const N = model.bricks.length;
+
+// ---------- Zaman çizelgesi ----------
+// Madde 3: ilk 2 sn bitmiş model (kanca), sonra hızlı geri sarma, sonra yapım.
+// Madde 5: değişken tempo — başta ve sonda yavaş, ortada hızlı.
+const HOOK = 2.0, REWIND = 1.2, FINALE = 5.0;
+const slots = [];
+let t0 = HOOK + REWIND;
+for (let i = 0; i < N; i++) {
+  const p = N > 1 ? i / (N - 1) : 0;
+  let d = 0.5 + 0.95 * Math.pow(2 * p - 1, 2);
+  if (i === N - 1) d = 2.0; // son parça: dramatik
+  slots.push({ start: t0, dur: d, land: t0 + 0.62 * d });
+  t0 += d;
+}
+const BUILD_END = t0;
+const FINALE_START = BUILD_END + 0.2;
+const T = FINALE_START + FINALE;
+
+function captionTimes() {
+  return (model.captions || []).map(c => {
+    let at = c.at;
+    if (c.brick != null) at = slots[c.brick - 1].start;
+    if (c.finale != null) at = FINALE_START + c.finale;
+    return { at, text: c.text };
+  }).sort((a, b) => a.at - b.at);
+}
+const caps = captionTimes();
+
+// ---------- Sahne ----------
+const canvas = document.getElementById('c');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(window.devicePixelRatio);
+renderer.setSize(innerWidth, innerHeight);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+
+const scene = new THREE.Scene();
+const cam = new THREE.PerspectiveCamera(model.camera?.fov ?? 30, innerWidth / innerHeight, 0.1, 500);
+scene.add(new THREE.HemisphereLight(0xcfe3ff, 0x223355, 1.1));
+const sun = new THREE.DirectionalLight(0xffffff, 2.2);
+sun.position.set(14, 30, 18);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -14, right: 14, top: 14, bottom: -14, near: 1, far: 80 });
+scene.add(sun);
+const rim = new THREE.DirectionalLight(0x9cc4ff, 0.8);
+rim.position.set(-20, 12, -16);
+scene.add(rim);
+
+const studGeo = new THREE.CylinderGeometry(0.3, 0.3, 0.17, 24);
+const H = { brick: 1.2, plate: 0.4, 'round-plate': 0.4, 'round-brick': 1.2 };
+
+function mat(color, glow) {
+  return new THREE.MeshStandardMaterial({
+    color, roughness: 0.32, metalness: 0.0,
+    emissive: glow ? new THREE.Color(color) : new THREE.Color(0), emissiveIntensity: 0
+  });
+}
+function addStud(g, m, x, y, z) {
+  const s = new THREE.Mesh(studGeo, m); s.position.set(x, y + 0.085, z); s.castShadow = true; g.add(s);
+}
+
+// Taban plakası (sayılmaz)
+{
+  const bp = model.baseplate;
+  const g = new THREE.Group();
+  const m = mat(bp.color);
+  const base = new THREE.Mesh(new RoundedBoxGeometry(bp.w, 0.4, bp.d, 2, 0.08), m);
+  base.position.y = -0.2; base.receiveShadow = true; g.add(base);
+  for (let x = 0; x < bp.w; x++) for (let z = 0; z < bp.d; z++)
+    addStud(g, m, x - bp.w / 2 + 0.5, 0, z - bp.d / 2 + 0.5);
+  g.children.forEach(c => c.receiveShadow = true);
+  scene.add(g);
+}
+
+// Parçalar — her grubun orijini parçanın alt-orta noktası (ezilme animasyonu için)
+const pieces = model.bricks.map((b, i) => {
+  const g = new THREE.Group();
+  const m = mat(b.color, b.glow);
+  const w = b.w ?? 1, d = b.d ?? 1;
+  if (b.type === 'brick' || b.type === 'plate') {
+    const h = H[b.type];
+    const box = new THREE.Mesh(new RoundedBoxGeometry(w - 0.04, h - 0.02, d - 0.04, 2, 0.05), m);
+    box.position.y = h / 2; g.add(box);
+    for (let x = 0; x < w; x++) for (let z = 0; z < d; z++) addStud(g, m, x - w / 2 + 0.5, h, z - d / 2 + 0.5);
+  } else if (b.type === 'round-plate' || b.type === 'round-brick') {
+    const h = H[b.type];
+    const cyl = new THREE.Mesh(new THREE.CylinderGeometry(0.47, 0.47, h - 0.02, 32), m);
+    cyl.position.y = h / 2; g.add(cyl);
+    addStud(g, m, 0, h, 0);
+  } else if (b.type === 'star') {
+    const s = new THREE.Shape();
+    for (let k = 0; k < 10; k++) {
+      const r = k % 2 ? 0.42 : 1.0, a = Math.PI / 2 + k * Math.PI / 5;
+      k ? s.lineTo(Math.cos(a) * r, Math.sin(a) * r) : s.moveTo(Math.cos(a) * r, Math.sin(a) * r);
+    }
+    const geo = new THREE.ExtrudeGeometry(s, { depth: 0.22, bevelEnabled: true, bevelSize: 0.06, bevelThickness: 0.06, bevelSegments: 3 });
+    geo.translate(0, 0, -0.11);
+    const st = new THREE.Mesh(geo, m); st.position.y = 0.95; g.add(st);
+  }
+  g.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
+  g.userData = { home: new THREE.Vector3(b.x + w / 2, b.y, b.z + d / 2), mat: m, b, i };
+  scene.add(g);
+  return g;
+});
+
+// Kar taneleri (deterministik)
+const rand = (s => () => (s = (s * 16807) % 2147483647) / 2147483647)(12345);
+const SNOW = 260;
+const snowPos = new Float32Array(SNOW * 3);
+const snowSeed = Array.from({ length: SNOW }, () => [rand() * 60 - 30, rand() * 40, rand() * 60 - 30, 0.6 + rand() * 1.2]);
+const snowGeo = new THREE.BufferGeometry();
+snowGeo.setAttribute('position', new THREE.BufferAttribute(snowPos, 3));
+scene.add(new THREE.Points(snowGeo, new THREE.PointsMaterial({ color: 0xffffff, size: 0.22, transparent: true, opacity: 0.85 })));
+
+// Konfeti (final)
+const CONF = 140;
+const confMesh = new THREE.InstancedMesh(new THREE.BoxGeometry(0.22, 0.04, 0.12), new THREE.MeshStandardMaterial({ roughness: 0.5 }), CONF);
+const confColors = ['#ffd23f', '#d62828', '#3a86ff', '#7CFF6B', '#ffffff', '#ff8fab'];
+const confSeed = Array.from({ length: CONF }, (_, k) => {
+  confMesh.setColorAt(k, new THREE.Color(confColors[k % confColors.length]));
+  const a = rand() * Math.PI * 2, sp = 4 + rand() * 7;
+  return { vx: Math.cos(a) * sp * 0.6, vz: Math.sin(a) * sp * 0.6, vy: 8 + rand() * 9, spin: rand() * 10 };
+});
+confMesh.visible = false;
+scene.add(confMesh);
+const dummy = new THREE.Object3D();
+
+// ---------- UI ----------
+const $ = id => document.getElementById(id);
+$('title').textContent = model.title;
+const dotsEl = $('dots');
+model.bricks.forEach(b => { const e = document.createElement('b'); e.dataset.c = b.color; dotsEl.appendChild(e); });
+const dots = [...dotsEl.children];
+
+const easeOutCubic = u => 1 - Math.pow(1 - u, 3);
+const easeInCubic = u => u * u * u;
+const clamp01 = u => Math.max(0, Math.min(1, u));
+
+// ---------- Kare çizimi (deterministik: aynı t → aynı kare) ----------
+window.renderAt = (t) => {
+  let placed = 0, current = -1, lightsOn = 0;
+
+  pieces.forEach((g, i) => {
+    const { home } = g.userData;
+    const s = slots[i];
+    let y = home.y, sc = 1, vis = true, rot = 0;
+
+    if (t < HOOK) {
+      placed = N;
+    } else if (t < HOOK + REWIND) {
+      // Geri sarma: son parçadan ilke doğru hızla uçup kayboluyor
+      const k = N - 1 - i;
+      const st = HOOK + (k / N) * (REWIND - 0.3);
+      const u = clamp01((t - st) / 0.3);
+      y = home.y + easeInCubic(u) * 10;
+      sc = 1 - u;
+      vis = u < 1;
+      if (u < 1) placed++;
+    } else if (t < s.start) {
+      vis = false;
+    } else {
+      const fall = s.land - s.start;
+      if (t < s.land) {
+        const u = (t - s.start) / fall;
+        y = home.y + 7 * (1 - u * u);
+        rot = 0.5 * (1 - easeOutCubic(u));
+        current = i;
+      } else {
+        const u = clamp01((t - s.land) / 0.14);
+        sc = 1 - 0.12 * Math.sin(u * Math.PI); // iniş ezilmesi
+        placed++;
+        if (t < s.start + s.dur) current = i;
+      }
+    }
+    g.visible = vis && sc > 0.001;
+    g.position.set(home.x, y, home.z);
+    g.rotation.y = rot;
+    g.scale.set(1 + (1 - sc) * 0.5, Math.max(sc, 0.001), 1 + (1 - sc) * 0.5);
+  });
+
+  const inFinale = t >= FINALE_START;
+  lightsOn = t < HOOK ? 1 : inFinale ? clamp01((t - FINALE_START) / 0.4) : 0;
+  pieces.forEach((g, i) => {
+    if (g.userData.b.glow) g.userData.mat.emissiveIntensity = lightsOn * (0.55 + 0.35 * Math.sin(t * 6 + i * 1.7));
+  });
+
+  // Konfeti
+  const ft = t - FINALE_START;
+  confMesh.visible = inFinale && ft < 4.5;
+  if (confMesh.visible) {
+    confSeed.forEach((c, k) => {
+      dummy.position.set(c.vx * ft, 10 + c.vy * ft - 9.8 * ft * ft * 0.5, c.vz * ft);
+      dummy.rotation.set(c.spin * ft, c.spin * ft * 0.7, 0);
+      dummy.updateMatrix();
+      confMesh.setMatrixAt(k, dummy.matrix);
+    });
+    confMesh.instanceMatrix.needsUpdate = true;
+  }
+
+  // Kar
+  snowSeed.forEach((s, k) => {
+    snowPos[k * 3] = s[0] + Math.sin(t * 0.7 + k) * 0.6;
+    snowPos[k * 3 + 1] = ((s[1] - s[3] * t) % 40 + 40) % 40 - 4;
+    snowPos[k * 3 + 2] = s[2];
+  });
+  snowGeo.attributes.position.needsUpdate = true;
+
+  // Kamera: video süresince tam tur → son kare ilk kareye bağlanır (döngü)
+  const c = model.camera || {};
+  const a = 0.6 + (t / T) * Math.PI * 2;
+  cam.position.set(Math.cos(a) * c.radius, c.height, Math.sin(a) * c.radius);
+  cam.lookAt(0, c.lookY, 0);
+
+  // UI
+  $('counter').innerHTML = `${placed} / ${N}<small>BRICKS</small>`;
+  $('counter').style.color = placed === N && t >= BUILD_END ? '#7CFF6B' : '#ffd23f';
+  const dn = $('done');
+  if (inFinale) {
+    const u = clamp01(ft / 0.35);
+    dn.textContent = model.doneText || 'DONE!';
+    dn.style.opacity = 1;
+    dn.style.transform = `scale(${0.4 + 0.6 * easeOutCubic(u) + 0.08 * Math.sin(u * Math.PI)})`;
+  } else dn.style.opacity = 0;
+
+  const lab = $('label');
+  if (current >= 0) {
+    const b = model.bricks[current];
+    lab.style.opacity = 1;
+    lab.querySelector('i').style.background = b.color;
+    lab.querySelector('em').textContent = `${current + 1}. ${b.name}`;
+  } else lab.style.opacity = 0;
+
+  dots.forEach((e, i) => {
+    e.style.background = i < placed ? e.dataset.c : 'rgba(255,255,255,.22)';
+    e.className = i === current ? 'cur' : '';
+  });
+
+  let cap = null;
+  for (let k = 0; k < caps.length; k++) {
+    const end = k + 1 < caps.length ? Math.min(caps[k + 1].at, caps[k].at + 3) : caps[k].at + 3;
+    if (t >= caps[k].at && t < end) cap = caps[k].text;
+  }
+  $('caption').style.opacity = cap ? 1 : 0;
+  $('caption').querySelector('span').textContent = cap || '';
+
+  renderer.render(scene, cam);
+};
+
+// Ses efektleri için olay listesi
+window.timeline = () => ({
+  T,
+  hook: HOOK, rewind: REWIND, finaleStart: FINALE_START,
+  lands: slots.map((s, i) => ({ t: s.land, size: (model.bricks[i].w ?? 1) * (model.bricks[i].d ?? 1), type: model.bricks[i].type })),
+  captions: caps
+});
+
+renderer.compile(scene, cam);
+window.renderAt(0);
+window.ready = true;
+</script>
+</body>
+</html>
