@@ -5,7 +5,8 @@
 - **Hedef kitle:** Tüm dünya (global). Başlık, açıklama ve ekran yazıları İngilizce; içerik dilden bağımsız (konuşmasız, görsel anlatım).
 - **Format (uzun / Shorts):** İkisi de (Shorts + uzun video)
 - **Haftalık video sayısı:** Günlük paylaşım (her gün 1 Shorts + haftada 1 uzun video)
-- **İçerik türü:** Parça sayısına dayalı LEGO yapımları (ör. "sadece 20 parça", "10 vs 100 vs 1.000 parça"). İleride çeşitlendirilecek.
+- **İçerik türü:** Parça sayısına dayalı, bilgisayarda üretilen 3D tuğla (LEGO tarzı) yapım animasyonları; parça parça kurulum, sayaç, parça etiketi, sonunda hareketli final. İleride çeşitlendirilecek.
+- **Örnek:** 57 parçalık atlıkarınca, 39 sn, 1280×720 yatay, Türkçe ekran yazıları (İngilizceye çevrilecek).
 - **Konuşma tarzı:** Şu an konuşmasız (müzik, yapım sesleri, İngilizce ekran yazıları). Seslendirme eklenecek: ana dil İngilizce; diğer diller için YouTube çok dilli ses parçası / otomatik dublaj. Örnek video: https://www.youtube.com/watch?v=xPmUdKEQc3U
 - **Örnek başlık:** _henüz belirtilmedi_
 
