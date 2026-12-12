@@ -13,22 +13,28 @@
   .shadow { text-shadow: 0 3px 0 rgba(0,0,0,.45), 0 0 18px rgba(0,0,0,.35); }
 
   /* 9:16 dikey (Shorts) — tüm yazılar alttaki %22'lik Shorts arayüz bölgesinin üstünde */
-  #title   { top: 5.5%;  font-weight: 900; font-size: 46px; letter-spacing: 1px; }
-  #counter { top: 11.5%; font-weight: 900; font-size: 86px; line-height: 1; color: #ffd23f; font-variant-numeric: tabular-nums; }
-  #counter small { font-size: 30px; color: #fff; letter-spacing: 2px; display: block; margin-top: 4px; }
-  #done    { top: 24.5%; font-weight: 900; font-size: 64px; color: #7CFF6B; opacity: 0; }
-  #caption { top: 66%; }
-  #caption span {
-    display: inline-block; max-width: 86%; padding: 10px 18px; border-radius: 14px;
-    background: rgba(0,0,0,.62); color: #fff; font-weight: 800; font-size: 30px; line-height: 1.2;
+  .tr { color: #ffe1a8; font-weight: 700; }
+  #title   { top: 4.5%;  font-weight: 900; font-size: 44px; line-height: 1.05; letter-spacing: 1px; }
+  #title .tr { font-size: 24px; letter-spacing: 1px; margin-top: 2px; }
+  #counter { top: 13.5%; font-weight: 900; font-size: 76px; line-height: 1; color: #ffd23f; font-variant-numeric: tabular-nums; }
+  #counter small { font-size: 24px; color: #fff; letter-spacing: 2px; display: block; margin-top: 4px; }
+  #counter small .tr { letter-spacing: 1px; }
+  #done    { top: 38%; font-weight: 900; font-size: 96px; line-height: 1; color: #7CFF6B; opacity: 0; }
+  #done .tr { font-size: 40px; color: #fff; display: block; margin-top: 6px; }
+  #caption { top: 59%; }
+  #caption > span {
+    display: inline-block; width: max-content; max-width: 88%; padding: 10px 18px; border-radius: 14px;
+    background: rgba(0,0,0,.62); color: #fff; font-weight: 800; font-size: 29px; line-height: 1.2;
   }
-  #label { top: 71%; }
-  #label span {
+  #caption .tr { display: block; font-size: 22px; margin-top: 4px; }
+  #label { top: 72%; }
+  #label > span {
     display: inline-flex; align-items: center; gap: 10px; padding: 8px 18px; border-radius: 999px;
     background: #fff; color: #111; font-weight: 800; font-size: 24px;
   }
+  #label em .tr { color: #8a5a00; }
   #label i { width: 18px; height: 18px; border-radius: 5px; display: inline-block; }
-  #dots { top: 76.5%; display: flex; justify-content: center; gap: 5px; }
+  #dots { top: 78%; display: flex; justify-content: center; gap: 5px; }
   #dots b { width: 14px; height: 14px; border-radius: 4px; background: rgba(255,255,255,.22); }
   #dots b.cur { outline: 3px solid #fff; }
 
@@ -67,19 +73,25 @@ const N = model.bricks.length;
 
 // ---------- Zaman çizelgesi ----------
 // Madde 3: ilk 2 sn bitmiş model (kanca), sonra hızlı geri sarma, sonra yapım.
-// Madde 5: değişken tempo — başta ve sonda yavaş, ortada hızlı.
-const HOOK = 2.0, REWIND = 1.2, FINALE = 5.0;
+// Madde 5 + geçiş süresi: parçalar müziğin vuruşlarına iner.
+// 92 BPM → vuruş = 0,652 sn (parçalar arası geçiş). İlk 2 ve sondan önceki 3 parça 1,5 vuruş (daha yavaş),
+// son parça (yıldız) 3 vuruş ve daha yavaş düşer.
+const HOOK = 2.0, REWIND = 1.2, FINALE = 5.0, FALL = 0.42, LAST_FALL = 0.9;
+const BPM = model.tempo?.bpm ?? 92;
+const BEAT = 60 / BPM;
 const slots = [];
-let t0 = HOOK + REWIND;
+let land = HOOK + REWIND + FALL;
 for (let i = 0; i < N; i++) {
-  const p = N > 1 ? i / (N - 1) : 0;
-  let d = 0.5 + 0.95 * Math.pow(2 * p - 1, 2);
-  if (i === N - 1) d = 2.0; // son parça: dramatik
-  slots.push({ start: t0, dur: d, land: t0 + 0.62 * d });
-  t0 += d;
+  const slow = i < 2 || (i >= N - 4 && i < N - 1);
+  const isLast = i === N - 1;
+  const beats = isLast ? 3 : slow ? 1.5 : 1;
+  const fall = isLast ? LAST_FALL : FALL;
+  slots.push({ start: land - fall, land, dur: beats * BEAT + (isLast ? LAST_FALL - FALL : 0) });
+  if (!isLast) land += (i + 1 === N - 1 ? 3 : beats) * BEAT; // yıldızdan önce 3 vuruşluk bekleme
 }
-const BUILD_END = t0;
-const FINALE_START = BUILD_END + 0.2;
+const BEAT_ZERO = slots[0].land;
+const BUILD_END = slots[N - 1].land;
+const FINALE_START = BUILD_END + 0.15;
 const T = FINALE_START + FINALE;
 
 function captionTimes() {
@@ -87,7 +99,7 @@ function captionTimes() {
     let at = c.at;
     if (c.brick != null) at = slots[c.brick - 1].start;
     if (c.finale != null) at = FINALE_START + c.finale;
-    return { at, text: c.text };
+    return { at, text: c.text, tr: c.tr };
   }).sort((a, b) => a.at - b.at);
 }
 const caps = captionTimes();
@@ -196,7 +208,7 @@ const dummy = new THREE.Object3D();
 
 // ---------- UI ----------
 const $ = id => document.getElementById(id);
-$('title').textContent = model.title;
+$('title').innerHTML = model.title + (model.title_tr ? `<div class="tr">${model.title_tr}</div>` : '');
 const dotsEl = $('dots');
 model.bricks.forEach(b => { const e = document.createElement('b'); e.dataset.c = b.color; dotsEl.appendChild(e); });
 const dots = [...dotsEl.children];
@@ -281,13 +293,13 @@ window.renderAt = (t) => {
   cam.lookAt(0, c.lookY, 0);
 
   // UI
-  $('counter').innerHTML = `${placed} / ${N}<small>BRICKS</small>`;
+  $('counter').innerHTML = `${placed} / ${N}<small>BRICKS <span class="tr">· PARÇA</span></small>`;
   $('counter').style.color = placed === N && t >= BUILD_END ? '#7CFF6B' : '#ffd23f';
   const dn = $('done');
   if (inFinale) {
     const u = clamp01(ft / 0.35);
-    dn.textContent = model.doneText || 'DONE!';
-    dn.style.opacity = 1;
+    dn.innerHTML = (model.doneText || 'DONE!') + (model.doneText_tr ? `<span class="tr">${model.doneText_tr}</span>` : '');
+    dn.style.opacity = 1 - clamp01((ft - 1.6) / 0.4); // patlar, sonra modeli göstermek için kaybolur
     dn.style.transform = `scale(${0.4 + 0.6 * easeOutCubic(u) + 0.08 * Math.sin(u * Math.PI)})`;
   } else dn.style.opacity = 0;
 
@@ -296,7 +308,7 @@ window.renderAt = (t) => {
     const b = model.bricks[current];
     lab.style.opacity = 1;
     lab.querySelector('i').style.background = b.color;
-    lab.querySelector('em').textContent = `${current + 1}. ${b.name}`;
+    lab.querySelector('em').innerHTML = `${current + 1}. ${b.name}` + (b.name_tr ? ` <span class="tr">· ${b.name_tr}</span>` : '');
   } else lab.style.opacity = 0;
 
   dots.forEach((e, i) => {
@@ -307,10 +319,10 @@ window.renderAt = (t) => {
   let cap = null;
   for (let k = 0; k < caps.length; k++) {
     const end = k + 1 < caps.length ? Math.min(caps[k + 1].at, caps[k].at + 3) : caps[k].at + 3;
-    if (t >= caps[k].at && t < end) cap = caps[k].text;
+    if (t >= caps[k].at && t < end) cap = caps[k];
   }
   $('caption').style.opacity = cap ? 1 : 0;
-  $('caption').querySelector('span').textContent = cap || '';
+  $('caption').querySelector('span').innerHTML = cap ? cap.text + (cap.tr ? `<span class="tr">${cap.tr}</span>` : '') : '';
 
   renderer.render(scene, cam);
 };
@@ -318,7 +330,7 @@ window.renderAt = (t) => {
 // Ses efektleri için olay listesi
 window.timeline = () => ({
   T,
-  hook: HOOK, rewind: REWIND, finaleStart: FINALE_START,
+  hook: HOOK, rewind: REWIND, finaleStart: FINALE_START, bpm: BPM, beatZero: BEAT_ZERO,
   lands: slots.map((s, i) => ({ t: s.land, size: (model.bricks[i].w ?? 1) * (model.bricks[i].d ?? 1), type: model.bricks[i].type })),
   captions: caps
 });

@@ -4,6 +4,8 @@
 //   node render.mjs modeller/agac-20.json --yatay         → 16:9 uzun video formatı
 //   node render.mjs modeller/agac-20.json --ses vo.wav    → İngilizce seslendirmeyi ekler
 //   node render.mjs modeller/agac-20.json --onizleme      → sadece birkaç kare (PNG) üretir
+//   node render.mjs modeller/agac-20.json --muzik m.mp3   → sentez müzik yerine kendi (telifsiz) müziğiniz
+//   node render.mjs modeller/agac-20.json --muziksiz      → müziksiz
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -21,6 +23,9 @@ const yatay = args.includes('--yatay');
 const onizleme = args.includes('--onizleme');
 const sesIdx = args.indexOf('--ses');
 const sesDosyasi = sesIdx >= 0 ? path.resolve(args[sesIdx + 1]) : null;
+const muzikIdx = args.indexOf('--muzik');
+const muzikDosyasi = muzikIdx >= 0 ? path.resolve(args[muzikIdx + 1]) : null; // kendi müziğiniz (telifsiz olmalı)
+const muzikYok = args.includes('--muziksiz');
 const FPS = Number(args[args.indexOf('--fps') + 1]) || 30;
 
 const model = JSON.parse(fs.readFileSync(path.resolve(ROOT, modelPath), 'utf8'));
@@ -120,6 +125,52 @@ for (const [i, e] of tl.lands.entries()) {
 [523.25, 659.25, 783.99, 1046.5].forEach((f, k) => {
   add(tl.finaleStart + k * 0.11, x => Math.exp(-x * 2.6) * 0.22 * (Math.sin(2 * Math.PI * f * x) + 0.35 * Math.sin(2 * Math.PI * f * 2.01 * x)), 2.5, (k - 1.5) * 0.25);
 });
+// ---- Müzik (sentezlenmiş, telifsiz) ----
+// Do majör, C–Am–F–G döngüsü. Vuruşlar parçaların iniş anlarıyla aynı ızgarada (tl.beatZero, tl.bpm),
+// böylece her parça müziğin vuruşuna oturur.
+if (!muzikDosyasi && !muzikYok) {
+  const beat = 60 / tl.bpm, bar = beat * 4;
+  const buildStart = tl.hook + tl.rewind;
+  const hz = m => 440 * Math.pow(2, (m - 69) / 12);
+  const chords = [[60, 64, 67], [57, 60, 64], [53, 57, 60], [55, 59, 62]]; // C, Am, F, G
+  const end = tl.T;
+  const fadeOut = t => Math.min(1, Math.max(0, (end - t) / 0.8));
+  let firstBar = tl.beatZero - Math.ceil(tl.beatZero / bar) * bar;
+  for (let b = 0, bt = firstBar; bt < end; b++, bt += bar) {
+    const finale = bt + bar > tl.finaleStart;
+    const ch = finale && bt >= tl.finaleStart - beat ? chords[0] : chords[((b % 4) + 4) % 4];
+    // Pad: yumuşak, uzun akorlar
+    for (const m of ch) {
+      const f = hz(m);
+      add(Math.max(0, bt), x => {
+        const t = Math.max(0, bt) + x;
+        const env = Math.min(1, x / 0.35) * Math.min(1, (bar + 0.3 - x) / 0.4);
+        return 0.045 * env * fadeOut(t) * (Math.sin(2 * Math.PI * f * x) + 0.6 * Math.sin(2 * Math.PI * f * 1.003 * x + 1) + 0.25 * Math.sin(2 * Math.PI * f * 2 * x));
+      }, bar + 0.3, (m % 3 - 1) * 0.3);
+    }
+    // Bas: 1. ve 3. vuruş
+    for (const k of [0, 2]) {
+      const t0 = bt + k * beat; if (t0 < 0) continue;
+      const f = hz(ch[0] - 24);
+      add(t0, x => 0.16 * Math.exp(-x * 2.8) * fadeOut(t0 + x) * (Math.sin(2 * Math.PI * f * x) + 0.3 * Math.sin(4 * Math.PI * f * x)), beat * 2);
+    }
+    // Çan arpeji (sekizlik) — yapım boyunca; kanca bölümünde seyrek
+    for (let e = 0; e < 8; e++) {
+      const t0 = bt + e * beat / 2; if (t0 < 0 || t0 >= end) continue;
+      if (t0 < buildStart && e % 2) continue;
+      const m = ch[[0, 1, 2, 1, 0, 2, 1, 2][e]] + 12 + (e === 6 ? 12 : 0);
+      const f = hz(m);
+      add(t0, x => 0.06 * Math.exp(-x * 5) * fadeOut(t0 + x) * (Math.sin(2 * Math.PI * f * x) + 0.3 * Math.sin(2 * Math.PI * f * 3.01 * x) * Math.exp(-x * 9)), 0.9, e % 2 ? 0.35 : -0.35);
+    }
+    // Hafif shaker: yapım sırasında ara vuruşlar
+    for (let e = 1; e < 8; e += 2) {
+      const t0 = bt + e * beat / 2; if (t0 < buildStart || t0 >= tl.finaleStart) continue;
+      let prev = 0;
+      add(t0, x => { const r = rnd(); const v = r - prev; prev = r; return 0.035 * Math.exp(-x * 45) * v; }, 0.1, 0.2);
+    }
+  }
+}
+
 // Normalize + WAV yaz
 let peak = 0; for (let k = 0; k < n; k++) peak = Math.max(peak, Math.abs(L[k]), Math.abs(R[k]));
 const g = peak > 0 ? 0.89 / peak : 1;
@@ -137,13 +188,28 @@ fs.writeFileSync(efektWav, wav);
 // ---- Birleştirme ----
 const cikti = path.join(outDir, `${slug}${suffix}.mp4`);
 const ffArgs = ['-y', '-v', 'error', '-i', sessizVideo, '-i', efektWav];
+// Ses katmanları: efekt(+sentez müzik), isteğe bağlı kendi müziğiniz, isteğe bağlı seslendirme.
+// Seslendirme varken efekt ve müzik kısılır.
+// YouTube'un ses seviyesi hedefi (~-14 LUFS)
+const LOUD = 'loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100';
+const katman = ['[1:a]volume=' + (sesDosyasi ? '0.45' : '1') + '[e]'];
+const karisim = ['[e]'];
+let idx = 2;
+if (muzikDosyasi) {
+  ffArgs.push('-stream_loop', '-1', '-i', muzikDosyasi);
+  katman.push(`[${idx}:a]aresample=44100,volume=${sesDosyasi ? '0.15' : '0.3'},afade=t=out:st=${(tl.T - 0.8).toFixed(2)}:d=0.8[m]`);
+  karisim.push('[m]'); idx++;
+}
 if (sesDosyasi) {
-  // Seslendirme varken efektler kısılır
-  ffArgs.push('-i', sesDosyasi, '-filter_complex',
-    '[1:a]volume=0.45[e];[2:a]aresample=44100,apad[v];[e][v]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]',
-    '-map', '0:v', '-map', '[a]');
+  ffArgs.push('-i', sesDosyasi);
+  katman.push(`[${idx}:a]aresample=44100,apad[v]`);
+  karisim.push('[v]'); idx++;
+}
+if (karisim.length > 1) {
+  ffArgs.push('-filter_complex', katman.join(';') + ';' + karisim.join('') +
+    `amix=inputs=${karisim.length}:duration=first:normalize=0,alimiter=limit=0.95,${LOUD}[a]`, '-map', '0:v', '-map', '[a]');
 } else {
-  ffArgs.push('-map', '0:v', '-map', '1:a');
+  ffArgs.push('-filter_complex', `[1:a]${LOUD}[a]`, '-map', '0:v', '-map', '[a]');
 }
 ffArgs.push('-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', cikti);
 await new Promise((r, j) => spawn('ffmpeg', ffArgs, { stdio: 'inherit' }).on('close', c => c === 0 ? r() : j(new Error('ffmpeg birleştirme hata ' + c))));
@@ -153,7 +219,7 @@ fs.rmSync(sessizVideo); fs.rmSync(efektWav);
 const srt = tl.captions.map((c, k) => {
   const end = k + 1 < tl.captions.length ? Math.min(tl.captions[k + 1].at, c.at + 3) : c.at + 3;
   const ts = s => new Date(s * 1000).toISOString().slice(11, 23).replace('.', ',');
-  return `${k + 1}\n${ts(c.at)} --> ${ts(end)}\n${c.text}\n`;
+  return `${k + 1}\n${ts(c.at)} --> ${ts(end)}\n${c.text}${c.tr ? '\n' + c.tr : ''}\n`;
 }).join('\n');
 fs.writeFileSync(path.join(outDir, `${slug}${suffix}.srt`), srt);
 console.log('Hazır:', cikti);

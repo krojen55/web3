@@ -15,6 +15,8 @@ node render.mjs modeller/agac-20.json              # 9:16 Shorts → cikti/agac-
 node render.mjs modeller/agac-20.json --yatay      # 16:9 uzun video
 node render.mjs modeller/agac-20.json --ses vo.wav # İngilizce seslendirmeyi ekler
 node render.mjs modeller/agac-20.json --onizleme   # hızlı kontrol için 4 kare (PNG)
+node render.mjs modeller/agac-20.json --muzik m.mp3 # kendi (telifsiz) müziğinizle
+node render.mjs modeller/agac-20.json --muziksiz   # müziksiz
 ```
 Her üretimde ayrıca `cikti/<ad>.srt` oluşur: seslendirme metni ve zamanları. Seslendirmeyi bu zamanlara göre kaydedin, YouTube'a da altyazı olarak yükleyin.
 
@@ -27,12 +29,17 @@ Her üretimde ayrıca `cikti/<ad>.srt` oluşur: seslendirme metni ve zamanları.
 6. **"Brick" adlandırması:** Başlıklarda "LEGO" geçmiyor.
 7. **Seslendirme:** Modeldeki `captions` hem ekranda altyazı olur hem seslendirme metnidir; `--ses` ile ses dosyası eklenir, efektler otomatik kısılır.
 
+## Müzik, geçiş süresi, Türkçe
+- **Müzik:** Otomatik üretilen, telifsiz, sakin bir müzik (Do majör, C–Am–F–G). Ses seviyesi YouTube hedefine (~-14 LUFS) ayarlanır.
+- **Geçiş süresi:** Parçalar müziğin vuruşlarına iner. Varsayılan 92 BPM → parçalar arası **0,65 sn**. İlk 2 parça ve sondan önceki 3 parça 1,5 vuruş (~0,98 sn), son parçadan önce 3 vuruşluk bekleme. Değiştirmek için modelde `"tempo": { "bpm": 92 }` (yükseltince hızlanır).
+- **Türkçe karşılıklar:** `title_tr`, `doneText_tr`, her parçada `name_tr`, her altyazıda `tr`. Boş bırakılırsa sadece İngilizce görünür. `.srt` dosyasına da iki dil yazılır.
+
 Ek olarak kamera video boyunca tam tur döner, böylece son kare ilk kareye bağlanır (Shorts tekrar izlenir).
 
 ## Yeni model ekleme
 `modeller/` altına bir JSON dosyası ekleyin (örnek: `agac-20.json`).
 - `bricks`: Yapım sırasına göre parçalar. `type`: `brick` (yükseklik 1,2), `plate` (0,4), `round-plate`, `round-brick`, `star`. `x`, `z`: sol-ön köşe (stud birimi). `y`: alt yüksekliği. `glow: true`: finalde ışık yanar.
-- `captions`: `at` (saniye), `brick` (o parçanın başladığı an) veya `finale` (finalden sonra saniye).
+- `captions`: `text` (İngilizce), `tr` (Türkçe); zaman: `at` (saniye), `brick` (o parçanın başladığı an) veya `finale` (finalden sonra saniye).
 - `camera`: `radius` (uzaklık), `height`, `lookY` (büyütünce model aşağı kayar), `fov`.
 
 Yeni bir modeli önce `--onizleme` ile kontrol edin, sonra tam üretimi başlatın (25 sn'lik video yaklaşık 2–3 dakika sürer).
