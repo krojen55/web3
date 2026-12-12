@@ -3,7 +3,7 @@
 - **Kanal adı:** BRIXFORGE
 - **Niş / konu:** LEGO
 - **Hedef kitle:** Tüm dünya (global). Başlık, açıklama ve ekran yazıları İngilizce; içerik dilden bağımsız (konuşmasız, görsel anlatım).
-- **Format (uzun / Shorts):** _henüz belirtilmedi_
+- **Format (uzun / Shorts):** İkisi de (Shorts + uzun video)
 - **Haftalık video sayısı:** _henüz belirtilmedi_
 - **Konuşma tarzı:** _henüz belirtilmedi_
 - **Örnek başlık:** _henüz belirtilmedi_
