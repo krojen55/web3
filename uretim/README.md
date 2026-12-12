@@ -34,6 +34,9 @@ Her üretimde ayrıca `cikti/<ad>.srt` oluşur: seslendirme metni ve zamanları.
 - **Geçiş süresi:** Parçalar müziğin vuruşlarına iner. Varsayılan 92 BPM → parçalar arası **0,65 sn**. İlk 2 parça ve sondan önceki 3 parça 1,5 vuruş (~0,98 sn), son parçadan önce 3 vuruşluk bekleme. Değiştirmek için modelde `"tempo": { "bpm": 92 }` (yükseltince hızlanır).
 - **Türkçe karşılıklar:** `title_tr`, `doneText_tr`, her parçada `name_tr`, her altyazıda `tr`. Boş bırakılırsa sadece İngilizce görünür. `.srt` dosyasına da iki dil yazılır.
 
+## YouTube açıklaması
+Modelde `description` (`tr`, `en`) varsa her çalıştırmada `cikti/<ad>.aciklama.txt` oluşur. Düzen kanalın standardıdır: 🇹🇷 Türkçe paragraf, İngilizce paragraf, `Parça listesi:`. Liste parçalardan otomatik çıkar; art arda gelen aynı ad ve boyuttaki parçalar tek satırda toplanır (`1–2. Gövde ×2 (2x2)`). Numaralar, videodaki sayaçla birebir aynıdır.
+
 Ek olarak kamera video boyunca tam tur döner, böylece son kare ilk kareye bağlanır (Shorts tekrar izlenir).
 
 ## Yeni model ekleme

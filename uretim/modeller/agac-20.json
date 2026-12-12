@@ -19,6 +19,10 @@
   "tempo": {
     "bpm": 92
   },
+  "description": {
+    "tr": "Bu 20 parçalık model; kahverengi gövdesi, kat kat daralan yeşil dalları, renkli süsleri ve tepesindeki altın yıldızıyla karlı bir zeminde duran küçük bir Noel ağacını anlatıyor. Son parça olan yıldız yerine oturduğunda süsler ışıl ışıl yanıyor ve etrafa konfetiler saçılıyor.",
+    "en": "This 20-piece model shows a small Christmas tree standing on a snowy base, with a brown trunk, green branches that get narrower layer by layer, colorful ornaments and a golden star on top. When the star, the very last piece, clicks into place, the ornaments light up and confetti bursts all around."
+  },
   "bricks": [
     {"type": "brick", "w": 2, "d": 2, "x": -1, "z": -1, "y": 0, "color": "#6b3f22", "name": "Trunk 2×2", "name_tr": "Gövde 2×2"},
     {"type": "brick", "w": 2, "d": 2, "x": -1, "z": -1, "y": 1.2, "color": "#6b3f22", "name": "Trunk 2×2", "name_tr": "Gövde 2×2"},

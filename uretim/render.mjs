@@ -34,6 +34,30 @@ const outDir = path.join(ROOT, 'cikti');
 fs.mkdirSync(outDir, { recursive: true });
 const suffix = yatay ? '-yatay' : '';
 
+// ---- YouTube açıklaması (kanalın standart düzeni) ----
+// 🇹🇷 Türkçe paragraf, ardından İngilizce paragraf, ardından "Parça listesi:".
+// Aynı ada ve boyuta sahip art arda gelen parçalar tek satırda toplanır: "1–2. Gövde ×2 (2x2)".
+function parcaListesi(bricks) {
+  const boyut = b => `${b.w ?? 1}x${b.d ?? 1}`;
+  const ad = b => (b.name_tr || b.name).replace(/\s*\d+\s*[×x]\s*\d+\s*$/, '');
+  const satirlar = [];
+  for (let i = 0; i < bricks.length;) {
+    let j = i;
+    while (j + 1 < bricks.length && ad(bricks[j + 1]) === ad(bricks[i]) && boyut(bricks[j + 1]) === boyut(bricks[i])) j++;
+    const adet = j - i + 1;
+    satirlar.push(adet > 1
+      ? `${i + 1}–${j + 1}. ${ad(bricks[i])} ×${adet} (${boyut(bricks[i])})`
+      : `${i + 1}. ${ad(bricks[i])} (${boyut(bricks[i])})`);
+    i = j + 1;
+  }
+  return satirlar.join('\n');
+}
+if (model.description) {
+  const aciklama = `🇹🇷 ${model.description.tr}\n${model.description.en}\nParça listesi:\n\n${parcaListesi(model.bricks)}\n`;
+  fs.writeFileSync(path.join(outDir, `${slug}.aciklama.txt`), aciklama);
+  console.log('Açıklama:', path.join(outDir, `${slug}.aciklama.txt`));
+}
+
 // ---- Küçük statik sunucu (ES modülleri file:// ile yüklenemediği için) ----
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json' };
 const server = http.createServer((req, res) => {
