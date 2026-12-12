@@ -6,6 +6,7 @@
 //   node render.mjs modeller/agac-20.json --onizleme      → sadece birkaç kare (PNG) üretir
 //   node render.mjs modeller/agac-20.json --muzik m.mp3   → sentez müzik yerine kendi (telifsiz) müziğiniz
 //   node render.mjs modeller/agac-20.json --muziksiz      → müziksiz
+//   node render.mjs modeller/ev-1000.json --yatay --parca 2/4  ve sonra  --birlestir 4  → uzun videoyu dilimlerle üretir
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -35,25 +36,39 @@ fs.mkdirSync(outDir, { recursive: true });
 const suffix = yatay ? '-yatay' : '';
 
 // ---- YouTube açıklaması (kanalın standart düzeni) ----
-// 🇹🇷 Türkçe paragraf, ardından İngilizce paragraf, ardından "Parça listesi:".
+// Türkçe paragraf, ardından İngilizce paragraf, ardından "Parça listesi:".
 // Aynı ada ve boyuta sahip art arda gelen parçalar tek satırda toplanır: "1–2. Gövde ×2 (2x2)".
-function parcaListesi(bricks) {
-  const boyut = b => `${b.w ?? 1}x${b.d ?? 1}`;
-  const ad = b => (b.name_tr || b.name).replace(/\s*\d+\s*[×x]\s*\d+\s*$/, '');
+const boyut = b => `${b.w ?? 1}x${b.d ?? 1}`;
+const ad = b => (b.name_tr || b.name).replace(/\s*\d+\s*[×x]\s*\d+\s*$/, '');
+// Çok parçalı modellerde (60+) aynı ad ve boyuttaki parçalar sıradan bağımsız toplanır.
+function parcaListesi(bricks, bas = 0) {
+  if (bricks.length > 60) {
+    const top = new Map();
+    for (const b of bricks) { const k = `${ad(b)}|${boyut(b)}`; top.set(k, (top.get(k) || 0) + 1); }
+    let i = bas;
+    return [...top].map(([k, n]) => {
+      const [a, bo] = k.split('|');
+      const satir = n > 1 ? `${i + 1}–${i + n}. ${a} ×${n} (${bo})` : `${i + 1}. ${a} (${bo})`;
+      i += n; return satir;
+    }).join('\n');
+  }
   const satirlar = [];
   for (let i = 0; i < bricks.length;) {
     let j = i;
     while (j + 1 < bricks.length && ad(bricks[j + 1]) === ad(bricks[i]) && boyut(bricks[j + 1]) === boyut(bricks[i])) j++;
     const adet = j - i + 1;
     satirlar.push(adet > 1
-      ? `${i + 1}–${j + 1}. ${ad(bricks[i])} ×${adet} (${boyut(bricks[i])})`
-      : `${i + 1}. ${ad(bricks[i])} (${boyut(bricks[i])})`);
+      ? `${bas + i + 1}–${bas + j + 1}. ${ad(bricks[i])} ×${adet} (${boyut(bricks[i])})`
+      : `${bas + i + 1}. ${ad(bricks[i])} (${boyut(bricks[i])})`);
     i = j + 1;
   }
   return satirlar.join('\n');
 }
 if (model.description) {
-  const aciklama = `🇹🇷 ${model.description.tr}\n${model.description.en}\nParça listesi:\n\n${parcaListesi(model.bricks)}\n`;
+  const liste = model.groups
+    ? model.groups.map(gr => `${gr.label_tr || gr.label} (${gr.bricks.length} parça):\n${parcaListesi(gr.bricks)}`).join('\n\n')
+    : parcaListesi(model.bricks);
+  const aciklama = `${model.description.tr}\n${model.description.en}\nParça listesi:\n\n${liste}\n`;
   fs.writeFileSync(path.join(outDir, `${slug}.aciklama.txt`), aciklama);
   console.log('Açıklama:', path.join(outDir, `${slug}.aciklama.txt`));
 }
@@ -93,20 +108,39 @@ if (onizleme) {
 }
 
 // ---- Görüntü ----
+// Uzun videolar için: --parca k/n → karelerin k. dilimini ayrı dosyaya üretir (paralel çalıştırılabilir),
+//                     --birlestir n → dilimleri birleştirip sesi ekler.
 const sessizVideo = path.join(outDir, `${slug}${suffix}.video.mp4`);
-const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
-  '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', String(FPS), sessizVideo], { stdio: ['pipe', 'inherit', 'inherit'] });
 const kareSayisi = Math.ceil(tl.T * FPS);
-for (let f = 0; f < kareSayisi; f++) {
-  await page.evaluate(t => window.renderAt(t), f / FPS);
-  const buf = await page.screenshot({ type: 'jpeg', quality: 93 });
-  if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
-  if (f % 60 === 0) process.stdout.write(`\rKare ${f}/${kareSayisi}`);
+const parcaArg = args.includes('--parca') ? args[args.indexOf('--parca') + 1].split('/').map(Number) : null;
+const birlestirN = args.includes('--birlestir') ? Number(args[args.indexOf('--birlestir') + 1]) : 0;
+const dilim = k => path.join(outDir, `${slug}${suffix}.p${k}.mp4`);
+if (birlestirN) {
+  const liste = path.join(outDir, `${slug}${suffix}.liste.txt`);
+  fs.writeFileSync(liste, Array.from({ length: birlestirN }, (_, k) => `file '${dilim(k + 1)}'`).join('\n'));
+  await new Promise((r, j) => spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', liste, '-c', 'copy', sessizVideo], { stdio: 'inherit' })
+    .on('close', c => c === 0 ? r() : j(new Error('dilim birleştirme hata ' + c))));
+  fs.rmSync(liste);
+  for (let k = 1; k <= birlestirN; k++) fs.rmSync(dilim(k));
+  await browser.close(); server.close();
+} else {
+  const [pk, pn] = parcaArg || [1, 1];
+  const f0 = Math.floor((pk - 1) * kareSayisi / pn), f1 = Math.floor(pk * kareSayisi / pn);
+  const hedef = parcaArg ? dilim(pk) : sessizVideo;
+  const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
+    '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', String(FPS), hedef], { stdio: ['pipe', 'inherit', 'inherit'] });
+  for (let f = f0; f < f1; f++) {
+    await page.evaluate(t => window.renderAt(t), f / FPS);
+    const buf = await page.screenshot({ type: 'jpeg', quality: 93 });
+    if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
+    if (f % 60 === 0) process.stdout.write(`\rKare ${f}/${kareSayisi}`);
+  }
+  ff.stdin.end();
+  await new Promise((r, j) => ff.on('close', c => c === 0 ? r() : j(new Error('ffmpeg hata ' + c))));
+  console.log(`\rKare ${f1}/${kareSayisi}`);
+  await browser.close(); server.close();
+  if (parcaArg) { console.log('Dilim hazır:', hedef); process.exit(0); }
 }
-ff.stdin.end();
-await new Promise((r, j) => ff.on('close', c => c === 0 ? r() : j(new Error('ffmpeg hata ' + c))));
-console.log(`\rKare ${kareSayisi}/${kareSayisi}`);
-await browser.close(); server.close();
 
 // ---- Ses efektleri (sentezlenmiş; telif sorunu yok) ----
 const SR = 44100;
@@ -122,7 +156,12 @@ const add = (t, fn, len, pan = 0) => {
   }
 };
 // Parça "klik" sesi: büyük parçalar daha tok
-for (const [i, e] of tl.lands.entries()) {
+let sonKlik = -1;
+const sirali = [...tl.lands].sort((a, b) => a.t - b.t);
+for (const [i, e] of sirali.entries()) {
+  if (e.t - sonKlik < 0.045) continue; // çok yoğun anlarda klikler üst üste binmesin
+  const yogun = sonKlik >= 0 && e.t - sonKlik < 0.2 ? 0.55 : 1;
+  sonKlik = e.t;
   const big = Math.min(1, Math.log2(1 + e.size) / 6);
   const f1 = 2600 - 1500 * big, f2 = 4100 - 2000 * big;
   let lp = 0;
@@ -130,13 +169,13 @@ for (const [i, e] of tl.lands.entries()) {
   add(e.t, x => {
     lp += 0.35 * (rnd() - lp);
     const env = Math.exp(-x * (90 - 40 * big));
-    return env * (0.55 * lp + 0.35 * Math.sin(2 * Math.PI * f1 * x) + 0.18 * Math.sin(2 * Math.PI * f2 * x)) * 0.9;
+    return yogun * env * (0.55 * lp + 0.35 * Math.sin(2 * Math.PI * f1 * x) + 0.18 * Math.sin(2 * Math.PI * f2 * x)) * 0.9;
   }, 0.12, pan);
   // ikinci, hafif "oturma" klik'i
   add(e.t + 0.045, x => Math.exp(-x * 140) * 0.25 * Math.sin(2 * Math.PI * (f1 * 1.3) * x), 0.05, pan);
 }
 // Geri sarma "vınn" sesi
-{
+if (tl.rewind > 0) {
   let lp = 0;
   add(tl.hook, x => {
     const u = x / tl.rewind;

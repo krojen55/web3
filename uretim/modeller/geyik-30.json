@@ -1,0 +1,62 @@
+{
+  "slug": "geyik-30",
+  "title": "ONLY 30 BRICKS",
+  "title_tr": "SADECE 30 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 10,
+    "d": 8,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 54,
+    "height": 20,
+    "lookY": 6.5,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 30 parçalık model; koyu toynakları, kahverengi gövdesi, kırmızı tasması ve iki dallı boynuzlarıyla karlı bir zeminde duran sevimli bir ren geyiğini anlatıyor. Son parça olan kırmızı burun takıldığında burnu parlıyor ve geyik Noel gecesine hazır hale geliyor.",
+    "en": "This 30-piece model shows a cute reindeer standing on a snowy base, with dark hooves, a brown body, a red collar and branching antlers. When the red nose, the very last piece, is added, it starts to glow and the reindeer is ready for Christmas Eve."
+  },
+  "bricks": [
+    {"type": "plate", "w": 1, "d": 1, "x": -2, "z": -1, "y": 0, "color": "#3b2414", "name": "Hoof 1×1", "name_tr": "Toynak 1×1"},
+    {"type": "plate", "w": 1, "d": 1, "x": -2, "z": 0, "y": 0, "color": "#3b2414", "name": "Hoof 1×1", "name_tr": "Toynak 1×1"},
+    {"type": "plate", "w": 1, "d": 1, "x": 1, "z": -1, "y": 0, "color": "#3b2414", "name": "Hoof 1×1", "name_tr": "Toynak 1×1"},
+    {"type": "plate", "w": 1, "d": 1, "x": 1, "z": 0, "y": 0, "color": "#3b2414", "name": "Hoof 1×1", "name_tr": "Toynak 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": -1, "y": 0.4, "color": "#7a4a2a", "name": "Leg 1×1", "name_tr": "Bacak 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": 0, "y": 0.4, "color": "#7a4a2a", "name": "Leg 1×1", "name_tr": "Bacak 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": -1, "y": 0.4, "color": "#7a4a2a", "name": "Leg 1×1", "name_tr": "Bacak 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": 0, "y": 0.4, "color": "#7a4a2a", "name": "Leg 1×1", "name_tr": "Bacak 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": -1, "y": 1.6, "color": "#7a4a2a", "name": "Leg 1×1", "name_tr": "Bacak 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": 0, "y": 1.6, "color": "#7a4a2a", "name": "Leg 1×1", "name_tr": "Bacak 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": -1, "y": 1.6, "color": "#7a4a2a", "name": "Leg 1×1", "name_tr": "Bacak 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": 0, "y": 1.6, "color": "#7a4a2a", "name": "Leg 1×1", "name_tr": "Bacak 1×1"},
+    {"type": "brick", "w": 4, "d": 2, "x": -2, "z": -1, "y": 2.8, "color": "#7a4a2a", "name": "Body 4×2", "name_tr": "Gövde 4×2"},
+    {"type": "brick", "w": 4, "d": 2, "x": -2, "z": -1, "y": 4.0, "color": "#7a4a2a", "name": "Body 4×2", "name_tr": "Gövde 4×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": 1, "z": -1, "y": 5.2, "color": "#d62828", "name": "Collar 1×2", "name_tr": "Tasma 1×2"},
+    {"type": "round-plate", "x": -2, "z": -0.5, "y": 5.2, "color": "#f4f7fb", "name": "Tail", "name_tr": "Kuyruk"},
+    {"type": "round-plate", "x": 0, "z": -0.5, "y": 5.2, "color": "#ffd23f", "name": "Bell", "name_tr": "Çan", "glow": true},
+    {"type": "brick", "w": 1, "d": 2, "x": 1, "z": -1, "y": 5.6, "color": "#7a4a2a", "name": "Neck 1×2", "name_tr": "Boyun 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 1, "z": -1, "y": 6.8, "color": "#7a4a2a", "name": "Neck 1×2", "name_tr": "Boyun 1×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": 1, "z": -1, "y": 8.0, "color": "#7a4a2a", "name": "Head 2×2", "name_tr": "Kafa 2×2"},
+    {"type": "plate", "w": 2, "d": 2, "x": 1, "z": -1, "y": 9.2, "color": "#7a4a2a", "name": "Head top 2×2", "name_tr": "Kafa üstü 2×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 3, "z": -1, "y": 8.0, "color": "#b98a5a", "name": "Snout 1×2", "name_tr": "Burun kemiği 1×2"},
+    {"type": "round-plate", "x": 2, "z": -1, "y": 9.6, "color": "#1b1b1b", "name": "Eye", "name_tr": "Göz"},
+    {"type": "round-plate", "x": 2, "z": 0, "y": 9.6, "color": "#1b1b1b", "name": "Eye", "name_tr": "Göz"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": -1, "y": 9.6, "color": "#c8a26b", "name": "Antler 1×1", "name_tr": "Boynuz 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": 0, "y": 9.6, "color": "#c8a26b", "name": "Antler 1×1", "name_tr": "Boynuz 1×1"},
+    {"type": "plate", "w": 1, "d": 4, "x": 1, "z": -2, "y": 10.8, "color": "#c8a26b", "name": "Antler bar 1×4", "name_tr": "Boynuz kolu 1×4"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": -2, "y": 11.2, "color": "#c8a26b", "name": "Antler tip 1×1", "name_tr": "Boynuz ucu 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": 1, "y": 11.2, "color": "#c8a26b", "name": "Antler tip 1×1", "name_tr": "Boynuz ucu 1×1"},
+    {"type": "round-plate", "x": 3, "z": -0.5, "y": 9.2, "color": "#d62828", "name": "Red nose", "name_tr": "Kırmızı burun", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "text": "One reindeer. Thirty bricks.", "tr": "Bir ren geyiği. Otuz parça."},
+    {"brick": 1, "text": "Four legs…", "tr": "Dört bacak…"},
+    {"brick": 13, "text": "…a body, so far so good.", "tr": "…bir gövde, şimdilik her şey yolunda."},
+    {"brick": 25, "text": "The antlers take the most bricks.", "tr": "En çok parçayı boynuzlar alıyor."},
+    {"brick": 30, "dur": 2.0, "text": "And the last brick… had to be the nose.", "tr": "Ve son parça… tabii ki burun."},
+    {"finale": 2.2, "text": "Ready for Christmas Eve.", "tr": "Noel gecesine hazır."}
+  ]
+}

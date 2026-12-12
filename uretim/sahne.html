@@ -17,8 +17,12 @@
   #title   { top: 4.5%;  font-weight: 900; font-size: 44px; line-height: 1.05; letter-spacing: 1px; }
   #title .tr { font-size: 24px; letter-spacing: 1px; margin-top: 2px; }
   #counter { top: 13.5%; font-weight: 900; font-size: 76px; line-height: 1; color: #ffd23f; font-variant-numeric: tabular-nums; }
-  #counter small { font-size: 24px; color: #fff; letter-spacing: 2px; display: block; margin-top: 4px; }
-  #counter small .tr { letter-spacing: 1px; }
+  #counter small, .gc small { font-size: 24px; color: #fff; letter-spacing: 2px; display: block; margin-top: 4px; }
+  #counter small .tr, .gc small .tr { letter-spacing: 1px; }
+  .gc { position: absolute; transform: translate(-50%, -100%); text-align: center; color: #ffd23f;
+        font-weight: 900; font-size: 40px; line-height: 1; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .gc small { font-size: 16px; letter-spacing: 1px; margin-top: 2px; }
+  .gc .of { display: block; font-size: 18px; color: #fff; margin-top: 2px; }
   #done    { top: 38%; font-weight: 900; font-size: 96px; line-height: 1; color: #7CFF6B; opacity: 0; }
   #done .tr { font-size: 40px; color: #fff; display: block; margin-top: 6px; }
   #caption { top: 59%; }
@@ -34,16 +38,16 @@
   }
   #label em .tr { color: #8a5a00; }
   #label i { width: 18px; height: 18px; border-radius: 5px; display: inline-block; }
-  #dots { top: 78%; display: flex; justify-content: center; gap: 5px; }
+  #dots { top: 78%; display: flex; justify-content: center; gap: 5px; flex-wrap: wrap; padding: 0 8%; }
   #dots b { width: 14px; height: 14px; border-radius: 4px; background: rgba(255,255,255,.22); }
   #dots b.cur { outline: 3px solid #fff; }
 
   /* 16:9 yatay (uzun video) */
   body.yatay #title   { top: 5%; font-size: 40px; text-align: left; left: 4%; }
   body.yatay #counter { top: 4%; font-size: 72px; text-align: right; right: 4%; left: auto; }
-  body.yatay #done    { top: 20%; }
-  body.yatay #caption { top: 78%; }
-  body.yatay #label   { top: 88%; text-align: left; left: 4%; }
+  body.yatay #done    { top: 30%; }
+  body.yatay #caption { top: 71%; }
+  body.yatay #label   { top: 89%; text-align: left; left: 4%; }
   body.yatay #dots    { top: 94%; }
 </style>
 <script type="importmap">
@@ -57,6 +61,7 @@
 <canvas id="c"></canvas>
 <div id="title" class="ui shadow"></div>
 <div id="counter" class="ui shadow"></div>
+<div id="gcounters"></div>
 <div id="done" class="ui shadow"></div>
 <div id="caption" class="ui"><span></span></div>
 <div id="label" class="ui"><span><i></i><em style="font-style:normal"></em></span></div>
@@ -69,37 +74,81 @@ import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.j
 const params = new URLSearchParams(location.search);
 const model = await (await fetch(params.get('model'))).json();
 if (params.get('yatay') === '1') document.body.classList.add('yatay');
-const N = model.bricks.length;
+
+// Modlar:
+//  build   — tek model, parça parça kurulum (varsayılan)
+//  compare — birden fazla grup yan yana, aynı anda başlar; her grubun kendi sayacı ve hızı var
+//  guess   — bitmiş model gösterilir, sayaç gizli; sonra parçalar sayılır ve sonuç açıklanır
+const MODE = model.mode || 'build';
+const groups = model.groups || [{ bricks: model.bricks, offset: [0, 0] }];
+const all = [];
+groups.forEach((gr, gi) => gr.bricks.forEach((b, k) => all.push({ ...b, g: gi, k, ox: gr.offset?.[0] ?? 0, oz: gr.offset?.[1] ?? 0 })));
+const N = all.length;
+const COUNTER_MAX = model.counterMax ?? N;
 
 // ---------- Zaman çizelgesi ----------
-// Madde 3: ilk 2 sn bitmiş model (kanca), sonra hızlı geri sarma, sonra yapım.
-// Madde 5 + geçiş süresi: parçalar müziğin vuruşlarına iner.
-// 92 BPM → vuruş = 0,652 sn (parçalar arası geçiş). İlk 2 ve sondan önceki 3 parça 1,5 vuruş (daha yavaş),
-// son parça (yıldız) 3 vuruş ve daha yavaş düşer.
-const HOOK = 2.0, REWIND = 1.2, FINALE = 5.0, FALL = 0.42, LAST_FALL = 0.9;
 const BPM = model.tempo?.bpm ?? 92;
 const BEAT = 60 / BPM;
-const slots = [];
-let land = HOOK + REWIND + FALL;
-for (let i = 0; i < N; i++) {
-  const slow = i < 2 || (i >= N - 4 && i < N - 1);
-  const isLast = i === N - 1;
-  const beats = isLast ? 3 : slow ? 1.5 : 1;
-  const fall = isLast ? LAST_FALL : FALL;
-  slots.push({ start: land - fall, land, dur: beats * BEAT + (isLast ? LAST_FALL - FALL : 0) });
-  if (!isLast) land += (i + 1 === N - 1 ? 3 : beats) * BEAT; // yıldızdan önce 3 vuruşluk bekleme
+const FALL = 0.42, LAST_FALL = 0.9, FINALE = model.finaleLength ?? 5.0;
+let HOOK = 2.0, REWIND = 1.2;
+const slots = new Array(N);
+let BUILD_END, FINALE_START, T, BEAT_ZERO, COUNT_START = null;
+const groupEnd = [];
+
+if (MODE === 'build') {
+  // Parçalar müziğin vuruşlarına iner (92 BPM → 0,652 sn). İlk 2 ve sondan önceki 3 parça 1,5 vuruş,
+  // son parçadan önce 3 vuruş bekleme ve son parça daha yavaş düşer.
+  let land = HOOK + REWIND + FALL;
+  for (let i = 0; i < N; i++) {
+    const slow = i < 2 || (i >= N - 4 && i < N - 1);
+    const isLast = i === N - 1;
+    const beats = isLast ? 3 : slow ? 1.5 : 1;
+    const fall = isLast ? LAST_FALL : FALL;
+    slots[i] = { start: land - fall, land, dur: beats * BEAT + (isLast ? LAST_FALL - FALL : 0) };
+    if (!isLast) land += (i + 1 === N - 1 ? 3 : beats) * BEAT;
+  }
+  BEAT_ZERO = slots[0].land;
+  BUILD_END = slots[N - 1].land;
+  groupEnd[0] = BUILD_END;
+} else if (MODE === 'compare') {
+  // Her grup aynı anda başlar; aralık, grubun hedef süresine en yakın vuruş kesrine yuvarlanır.
+  const t0 = HOOK + REWIND + FALL;
+  const fracs = [2, 1.5, 1, 0.5, 0.25, 0.125, 0.0625, 0.03125];
+  groups.forEach((gr, gi) => {
+    const n = gr.bricks.length;
+    const ideal = (gr.duration ?? 10) / n;
+    const step = fracs.map(f => f * BEAT).reduce((a, b) => Math.abs(b - ideal) < Math.abs(a - ideal) ? b : a);
+    let land = t0;
+    all.forEach((b, i) => {
+      if (b.g !== gi) return;
+      slots[i] = { start: land - FALL, land, dur: step };
+      land += step;
+    });
+    groupEnd[gi] = land - step;
+  });
+  BEAT_ZERO = t0;
+  BUILD_END = Math.max(...groupEnd);
+} else if (MODE === 'guess') {
+  // Gösterim → sayım → sonuç
+  HOOK = model.guess?.show ?? 15; REWIND = 0;
+  const COUNT = model.guess?.count ?? 4.5;
+  COUNT_START = HOOK;
+  const step = COUNT / N;
+  for (let i = 0; i < N; i++) slots[i] = { start: HOOK + i * step, land: HOOK + i * step, dur: step };
+  BEAT_ZERO = HOOK;
+  BUILD_END = HOOK + COUNT;
+  groupEnd[0] = BUILD_END;
 }
-const BEAT_ZERO = slots[0].land;
-const BUILD_END = slots[N - 1].land;
-const FINALE_START = BUILD_END + 0.15;
-const T = FINALE_START + FINALE;
+FINALE_START = BUILD_END + 0.15;
+T = FINALE_START + FINALE;
 
 function captionTimes() {
   return (model.captions || []).map(c => {
     let at = c.at;
     if (c.brick != null) at = slots[c.brick - 1].start;
+    if (c.groupDone != null) at = groupEnd[c.groupDone] + 0.1;
     if (c.finale != null) at = FINALE_START + c.finale;
-    return { at, text: c.text, tr: c.tr };
+    return { at, text: c.text, tr: c.tr, dur: c.dur };
   }).sort((a, b) => a.at - b.at);
 }
 const caps = captionTimes();
@@ -115,26 +164,27 @@ renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 
 const scene = new THREE.Scene();
-const cam = new THREE.PerspectiveCamera(model.camera?.fov ?? 30, innerWidth / innerHeight, 0.1, 500);
+const cam = new THREE.PerspectiveCamera(model.camera?.fov ?? 30, innerWidth / innerHeight, 0.1, 800);
 scene.add(new THREE.HemisphereLight(0xcfe3ff, 0x223355, 1.1));
+const bp = model.baseplate;
+const span = Math.max(bp.w, bp.d) / 2 + 4;
 const sun = new THREE.DirectionalLight(0xffffff, 2.2);
-sun.position.set(14, 30, 18);
+sun.position.set(span, span * 2.2, span * 1.3);
 sun.castShadow = true;
 sun.shadow.mapSize.set(2048, 2048);
-Object.assign(sun.shadow.camera, { left: -14, right: 14, top: 14, bottom: -14, near: 1, far: 80 });
+Object.assign(sun.shadow.camera, { left: -span, right: span, top: span, bottom: -span, near: 1, far: span * 6 });
 scene.add(sun);
 const rim = new THREE.DirectionalLight(0x9cc4ff, 0.8);
 rim.position.set(-20, 12, -16);
 scene.add(rim);
 
-const studGeo = new THREE.CylinderGeometry(0.3, 0.3, 0.17, 24);
+const studGeo = new THREE.CylinderGeometry(0.3, 0.3, 0.17, N > 300 ? 12 : 24);
 const H = { brick: 1.2, plate: 0.4, 'round-plate': 0.4, 'round-brick': 1.2 };
+const geoCache = new Map();
+const cached = (key, make) => geoCache.get(key) ?? (geoCache.set(key, make()), geoCache.get(key));
 
-function mat(color, glow) {
-  return new THREE.MeshStandardMaterial({
-    color, roughness: 0.32, metalness: 0.0,
-    emissive: glow ? new THREE.Color(color) : new THREE.Color(0), emissiveIntensity: 0
-  });
+function mat(color) {
+  return new THREE.MeshStandardMaterial({ color, roughness: 0.32, metalness: 0.0, emissive: new THREE.Color(color), emissiveIntensity: 0 });
 }
 function addStud(g, m, x, y, z) {
   const s = new THREE.Mesh(studGeo, m); s.position.set(x, y + 0.085, z); s.castShadow = true; g.add(s);
@@ -142,60 +192,60 @@ function addStud(g, m, x, y, z) {
 
 // Taban plakası (sayılmaz)
 {
-  const bp = model.baseplate;
   const g = new THREE.Group();
   const m = mat(bp.color);
   const base = new THREE.Mesh(new RoundedBoxGeometry(bp.w, 0.4, bp.d, 2, 0.08), m);
-  base.position.y = -0.2; base.receiveShadow = true; g.add(base);
-  for (let x = 0; x < bp.w; x++) for (let z = 0; z < bp.d; z++)
-    addStud(g, m, x - bp.w / 2 + 0.5, 0, z - bp.d / 2 + 0.5);
-  g.children.forEach(c => c.receiveShadow = true);
+  base.position.y = -0.2; g.add(base);
+  for (let x = 0; x < bp.w; x++) for (let z = 0; z < bp.d; z++) addStud(g, m, x - bp.w / 2 + 0.5, 0, z - bp.d / 2 + 0.5);
+  g.traverse(o => { if (o.isMesh) o.receiveShadow = true; });
   scene.add(g);
 }
 
 // Parçalar — her grubun orijini parçanın alt-orta noktası (ezilme animasyonu için)
-const pieces = model.bricks.map((b, i) => {
+const pieces = all.map((b, i) => {
   const g = new THREE.Group();
-  const m = mat(b.color, b.glow);
+  const m = mat(b.color);
   const w = b.w ?? 1, d = b.d ?? 1;
   if (b.type === 'brick' || b.type === 'plate') {
     const h = H[b.type];
-    const box = new THREE.Mesh(new RoundedBoxGeometry(w - 0.04, h - 0.02, d - 0.04, 2, 0.05), m);
+    const box = new THREE.Mesh(cached(`b${w}x${d}x${h}`, () => new RoundedBoxGeometry(w - 0.04, h - 0.02, d - 0.04, 2, 0.05)), m);
     box.position.y = h / 2; g.add(box);
     for (let x = 0; x < w; x++) for (let z = 0; z < d; z++) addStud(g, m, x - w / 2 + 0.5, h, z - d / 2 + 0.5);
   } else if (b.type === 'round-plate' || b.type === 'round-brick') {
     const h = H[b.type];
-    const cyl = new THREE.Mesh(new THREE.CylinderGeometry(0.47, 0.47, h - 0.02, 32), m);
+    const cyl = new THREE.Mesh(cached(`r${h}`, () => new THREE.CylinderGeometry(0.47, 0.47, h - 0.02, 32)), m);
     cyl.position.y = h / 2; g.add(cyl);
     addStud(g, m, 0, h, 0);
   } else if (b.type === 'star') {
-    const s = new THREE.Shape();
-    for (let k = 0; k < 10; k++) {
-      const r = k % 2 ? 0.42 : 1.0, a = Math.PI / 2 + k * Math.PI / 5;
-      k ? s.lineTo(Math.cos(a) * r, Math.sin(a) * r) : s.moveTo(Math.cos(a) * r, Math.sin(a) * r);
-    }
-    const geo = new THREE.ExtrudeGeometry(s, { depth: 0.22, bevelEnabled: true, bevelSize: 0.06, bevelThickness: 0.06, bevelSegments: 3 });
-    geo.translate(0, 0, -0.11);
+    const geo = cached('star', () => {
+      const s = new THREE.Shape();
+      for (let k = 0; k < 10; k++) {
+        const r = k % 2 ? 0.42 : 1.0, a = Math.PI / 2 + k * Math.PI / 5;
+        k ? s.lineTo(Math.cos(a) * r, Math.sin(a) * r) : s.moveTo(Math.cos(a) * r, Math.sin(a) * r);
+      }
+      const e = new THREE.ExtrudeGeometry(s, { depth: 0.22, bevelEnabled: true, bevelSize: 0.06, bevelThickness: 0.06, bevelSegments: 3 });
+      e.translate(0, 0, -0.11); return e;
+    });
     const st = new THREE.Mesh(geo, m); st.position.y = 0.95; g.add(st);
   }
   g.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
-  g.userData = { home: new THREE.Vector3(b.x + w / 2, b.y, b.z + d / 2), mat: m, b, i };
+  g.userData = { home: new THREE.Vector3(b.x + w / 2 + b.ox, b.y, b.z + d / 2 + b.oz), mat: m, b, i };
   scene.add(g);
   return g;
 });
 
 // Kar taneleri (deterministik)
 const rand = (s => () => (s = (s * 16807) % 2147483647) / 2147483647)(12345);
-const SNOW = 260;
+const SNOW = 260, SR = span * 2.5;
 const snowPos = new Float32Array(SNOW * 3);
-const snowSeed = Array.from({ length: SNOW }, () => [rand() * 60 - 30, rand() * 40, rand() * 60 - 30, 0.6 + rand() * 1.2]);
+const snowSeed = Array.from({ length: SNOW }, () => [rand() * SR * 2 - SR, rand() * 40, rand() * SR * 2 - SR, 0.6 + rand() * 1.2]);
 const snowGeo = new THREE.BufferGeometry();
 snowGeo.setAttribute('position', new THREE.BufferAttribute(snowPos, 3));
-scene.add(new THREE.Points(snowGeo, new THREE.PointsMaterial({ color: 0xffffff, size: 0.22, transparent: true, opacity: 0.85 })));
+scene.add(new THREE.Points(snowGeo, new THREE.PointsMaterial({ color: 0xffffff, size: 0.22 * Math.max(1, span / 12), transparent: true, opacity: 0.85 })));
 
 // Konfeti (final)
-const CONF = 140;
-const confMesh = new THREE.InstancedMesh(new THREE.BoxGeometry(0.22, 0.04, 0.12), new THREE.MeshStandardMaterial({ roughness: 0.5 }), CONF);
+const CONF = 160;
+const confMesh = new THREE.InstancedMesh(new THREE.BoxGeometry(0.22, 0.04, 0.12).scale(...Array(3).fill(Math.max(1, span / 12))), new THREE.MeshStandardMaterial({ roughness: 0.5 }), CONF);
 const confColors = ['#ffd23f', '#d62828', '#3a86ff', '#7CFF6B', '#ffffff', '#ff8fab'];
 const confSeed = Array.from({ length: CONF }, (_, k) => {
   confMesh.setColorAt(k, new THREE.Color(confColors[k % confColors.length]));
@@ -205,29 +255,51 @@ const confSeed = Array.from({ length: CONF }, (_, k) => {
 confMesh.visible = false;
 scene.add(confMesh);
 const dummy = new THREE.Object3D();
+const confTop = Math.max(...all.map(b => b.y)) + 2;
+const confScale = Math.max(1, span / 12);
 
 // ---------- UI ----------
 const $ = id => document.getElementById(id);
 $('title').innerHTML = model.title + (model.title_tr ? `<div class="tr">${model.title_tr}</div>` : '');
+const showDots = MODE === 'build' && N <= 60;
 const dotsEl = $('dots');
-model.bricks.forEach(b => { const e = document.createElement('b'); e.dataset.c = b.color; dotsEl.appendChild(e); });
+if (showDots) all.forEach(b => { const e = document.createElement('b'); e.dataset.c = b.color; dotsEl.appendChild(e); });
 const dots = [...dotsEl.children];
+const gcs = MODE === 'compare' ? groups.map(() => { const e = document.createElement('div'); e.className = 'gc shadow'; $('gcounters').appendChild(e); return e; }) : [];
+if (MODE === 'compare') $('counter').style.display = 'none';
+// Grup merkezleri (sayaçları modelin üstüne hizalamak için)
+const gcenter = groups.map((gr, gi) => {
+  const bs = all.filter(b => b.g === gi);
+  const xs = bs.map(b => b.x + (b.w ?? 1) / 2 + b.ox), zs = bs.map(b => b.z + (b.d ?? 1) / 2 + b.oz);
+  const top = Math.max(...bs.map(b => b.y + (H[b.type] ?? 1.9)));
+  return new THREE.Vector3((Math.min(...xs) + Math.max(...xs)) / 2, top + 1.5, (Math.min(...zs) + Math.max(...zs)) / 2);
+});
 
 const easeOutCubic = u => 1 - Math.pow(1 - u, 3);
 const easeInCubic = u => u * u * u;
 const clamp01 = u => Math.max(0, Math.min(1, u));
+const fmt = n => n.toLocaleString('en-US');
+const counterColor = (placed, max, done) => {
+  if (done) return '#7CFF6B';
+  if (!model.counterColors) return '#ffd23f';
+  const r = placed / max;
+  return r < 0.6 ? '#7CFF6B' : r < 0.85 ? '#ffd23f' : '#ff5a5a';
+};
 
 // ---------- Kare çizimi (deterministik: aynı t → aynı kare) ----------
 window.renderAt = (t) => {
-  let placed = 0, current = -1, lightsOn = 0;
+  let placed = 0, current = -1;
+  const gPlaced = groups.map(() => 0);
 
   pieces.forEach((g, i) => {
-    const { home } = g.userData;
+    const { home, mat: m } = g.userData;
     const s = slots[i];
-    let y = home.y, sc = 1, vis = true, rot = 0;
+    let y = home.y, sc = 1, vis = true, rot = 0, hl = 0;
 
-    if (t < HOOK) {
-      placed = N;
+    if (MODE === 'guess') {
+      if (t >= s.land) { placed++; gPlaced[0]++; hl = Math.max(0, 1 - (t - s.land) / 0.35); if (t < s.land + s.dur) current = i; }
+    } else if (t < HOOK) {
+      placed++; gPlaced[all[i].g]++;
     } else if (t < HOOK + REWIND) {
       // Geri sarma: son parçadan ilke doğru hızla uçup kayboluyor
       const k = N - 1 - i;
@@ -236,33 +308,32 @@ window.renderAt = (t) => {
       y = home.y + easeInCubic(u) * 10;
       sc = 1 - u;
       vis = u < 1;
-      if (u < 1) placed++;
+      if (u < 1) { placed++; gPlaced[all[i].g]++; }
     } else if (t < s.start) {
       vis = false;
+    } else if (t < s.land) {
+      const u = (t - s.start) / (s.land - s.start);
+      y = home.y + 7 * (1 - u * u);
+      rot = 0.5 * (1 - easeOutCubic(u));
+      current = i;
     } else {
-      const fall = s.land - s.start;
-      if (t < s.land) {
-        const u = (t - s.start) / fall;
-        y = home.y + 7 * (1 - u * u);
-        rot = 0.5 * (1 - easeOutCubic(u));
-        current = i;
-      } else {
-        const u = clamp01((t - s.land) / 0.14);
-        sc = 1 - 0.12 * Math.sin(u * Math.PI); // iniş ezilmesi
-        placed++;
-        if (t < s.start + s.dur) current = i;
-      }
+      const u = clamp01((t - s.land) / 0.14);
+      sc = 1 - 0.12 * Math.sin(u * Math.PI); // iniş ezilmesi
+      placed++; gPlaced[all[i].g]++;
+      if (t < s.land + s.dur - FALL) current = i;
     }
     g.visible = vis && sc > 0.001;
     g.position.set(home.x, y, home.z);
     g.rotation.y = rot;
     g.scale.set(1 + (1 - sc) * 0.5, Math.max(sc, 0.001), 1 + (1 - sc) * 0.5);
+    g.userData.hl = hl;
   });
 
   const inFinale = t >= FINALE_START;
-  lightsOn = t < HOOK ? 1 : inFinale ? clamp01((t - FINALE_START) / 0.4) : 0;
+  const lightsOn = MODE === 'guess' ? 1 : t < HOOK ? 1 : inFinale ? clamp01((t - FINALE_START) / 0.4) : 0;
   pieces.forEach((g, i) => {
-    if (g.userData.b.glow) g.userData.mat.emissiveIntensity = lightsOn * (0.55 + 0.35 * Math.sin(t * 6 + i * 1.7));
+    const glow = g.userData.b.glow ? lightsOn * (0.55 + 0.35 * Math.sin(t * 6 + i * 1.7)) : 0;
+    g.userData.mat.emissiveIntensity = Math.max(glow, 0.9 * g.userData.hl);
   });
 
   // Konfeti
@@ -270,7 +341,7 @@ window.renderAt = (t) => {
   confMesh.visible = inFinale && ft < 4.5;
   if (confMesh.visible) {
     confSeed.forEach((c, k) => {
-      dummy.position.set(c.vx * ft, 10 + c.vy * ft - 9.8 * ft * ft * 0.5, c.vz * ft);
+      dummy.position.set(c.vx * ft * confScale, confTop + (c.vy * ft - 9.8 * ft * ft * 0.5) * confScale, c.vz * ft * confScale);
       dummy.rotation.set(c.spin * ft, c.spin * ft * 0.7, 0);
       dummy.updateMatrix();
       confMesh.setMatrixAt(k, dummy.matrix);
@@ -286,26 +357,48 @@ window.renderAt = (t) => {
   });
   snowGeo.attributes.position.needsUpdate = true;
 
-  // Kamera: video süresince tam tur → son kare ilk kareye bağlanır (döngü)
-  const c = model.camera || {};
-  const a = 0.6 + (t / T) * Math.PI * 2;
+  // Kamera: orbit → video süresince tam tur (son kare ilk kareye bağlanır); sway → önden hafif salınım
+  const c = (document.body.classList.contains('yatay') && model.cameraYatay) || model.camera || {};
+  const a = c.mode === 'sway'
+    ? Math.PI / 2 + (c.swayDeg ?? 14) * Math.PI / 180 * Math.sin((t / T) * Math.PI * 2)
+    : 0.6 + (t / T) * Math.PI * 2;
   cam.position.set(Math.cos(a) * c.radius, c.height, Math.sin(a) * c.radius);
   cam.lookAt(0, c.lookY, 0);
+  cam.updateMatrixWorld();
 
   // UI
-  $('counter').innerHTML = `${placed} / ${N}<small>BRICKS <span class="tr">· PARÇA</span></small>`;
-  $('counter').style.color = placed === N && t >= BUILD_END ? '#7CFF6B' : '#ffd23f';
+  const done = MODE === 'guess' ? inFinale : (placed === N && t >= BUILD_END) || t < HOOK;
+  if (MODE === 'guess') {
+    $('counter').innerHTML = (t < COUNT_START ? '??' : fmt(placed)) + `<small>BRICKS <span class="tr">· PARÇA</span></small>`;
+  } else {
+    $('counter').innerHTML = `${fmt(placed)} / ${fmt(COUNTER_MAX)}<small>BRICKS <span class="tr">· PARÇA</span></small>`;
+  }
+  $('counter').style.color = counterColor(placed, COUNTER_MAX, done);
+  gcs.forEach((e, gi) => {
+    const n = groups[gi].bricks.length;
+    const p = gcenter[gi].clone().project(cam);
+    // Sayaç, grubun en üst noktasının hemen üstünde (başlıkla çakışmasın diye en az %26)
+    e.style.left = `${(p.x + 1) / 2 * 100}%`;
+    e.style.top = `${Math.max(26, (1 - p.y) / 2 * 100)}%`;
+    e.innerHTML = `${fmt(gPlaced[gi])}<span class="of">/ ${fmt(n)}</span>`;
+    e.style.color = gPlaced[gi] === n && t >= groupEnd[gi] ? '#7CFF6B' : '#ffd23f';
+  });
+
   const dn = $('done');
   if (inFinale) {
     const u = clamp01(ft / 0.35);
-    dn.innerHTML = (model.doneText || 'DONE!') + (model.doneText_tr ? `<span class="tr">${model.doneText_tr}</span>` : '');
-    dn.style.opacity = 1 - clamp01((ft - 1.6) / 0.4); // patlar, sonra modeli göstermek için kaybolur
+    const txt = MODE === 'guess' ? `${fmt(N)} BRICKS` : (model.doneText || 'DONE!');
+    const tr = MODE === 'guess' ? `${fmt(N)} PARÇA` : model.doneText_tr;
+    dn.innerHTML = txt + (tr ? `<span class="tr">${tr}</span>` : '');
+    dn.style.fontSize = txt.length > 9 ? '72px' : '';
+    const hold = model.doneHold ?? (MODE === 'guess' ? 99 : 1.6);
+    dn.style.opacity = 1 - clamp01((ft - hold) / 0.4);
     dn.style.transform = `scale(${0.4 + 0.6 * easeOutCubic(u) + 0.08 * Math.sin(u * Math.PI)})`;
   } else dn.style.opacity = 0;
 
   const lab = $('label');
-  if (current >= 0) {
-    const b = model.bricks[current];
+  if (MODE === 'build' && current >= 0) {
+    const b = all[current];
     lab.style.opacity = 1;
     lab.querySelector('i').style.background = b.color;
     lab.querySelector('em').innerHTML = `${current + 1}. ${b.name}` + (b.name_tr ? ` <span class="tr">· ${b.name_tr}</span>` : '');
@@ -318,7 +411,8 @@ window.renderAt = (t) => {
 
   let cap = null;
   for (let k = 0; k < caps.length; k++) {
-    const end = k + 1 < caps.length ? Math.min(caps[k + 1].at, caps[k].at + 3) : caps[k].at + 3;
+    const lim = caps[k].at + (caps[k].dur ?? 3);
+    const end = k + 1 < caps.length ? Math.min(caps[k + 1].at, lim) : lim;
     if (t >= caps[k].at && t < end) cap = caps[k];
   }
   $('caption').style.opacity = cap ? 1 : 0;
@@ -329,9 +423,9 @@ window.renderAt = (t) => {
 
 // Ses efektleri için olay listesi
 window.timeline = () => ({
-  T,
+  T, mode: MODE,
   hook: HOOK, rewind: REWIND, finaleStart: FINALE_START, bpm: BPM, beatZero: BEAT_ZERO,
-  lands: slots.map((s, i) => ({ t: s.land, size: (model.bricks[i].w ?? 1) * (model.bricks[i].d ?? 1), type: model.bricks[i].type })),
+  lands: slots.map((s, i) => ({ t: s.land, size: (all[i].w ?? 1) * (all[i].d ?? 1), type: all[i].type })),
   captions: caps
 });
 

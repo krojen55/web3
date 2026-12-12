@@ -1,0 +1,44 @@
+{
+  "slug": "ev-10",
+  "title": "10 BRICKS",
+  "title_tr": "10 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 10,
+    "d": 10,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 46,
+    "height": 20,
+    "lookY": 1.5,
+    "fov": 30
+  },
+  "cameraYatay": {
+    "radius": 27,
+    "height": 12,
+    "lookY": 1.2,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu videoda aynı kış evi üç farklı parça bütçesiyle kuruluyor: 10, 100 ve 1.000 parça. 10 parçalık ev sadece duvar, kapı ve çatıdan oluşurken 1.000 parçalık ev üç katı, ışıklı pencereleri, karlı çatısı, ağaçları, lambaları ve kardan adamlarıyla bütün bir kış sokağına dönüşüyor.",
+    "en": "In this video the same winter house is built with three brick budgets: 10, 100 and 1,000 pieces. The 10-piece house is just walls, a door and a roof, while the 1,000-piece one turns into a whole winter street with three floors, glowing windows, a snowy roof, trees, lamps and snowmen."
+  },
+  "bricks": [
+    {"type": "plate", "w": 4, "d": 4, "x": -2, "z": -2, "y": 0, "color": "#9aa5b1", "name": "Floor 4×4", "name_tr": "Zemin 4×4"},
+    {"type": "brick", "w": 1, "d": 4, "x": -2, "z": -2, "y": 0.4, "color": "#e9d8a6", "name": "Wall 1×4", "name_tr": "Duvar 1×4"},
+    {"type": "brick", "w": 1, "d": 4, "x": 1, "z": -2, "y": 0.4, "color": "#e9d8a6", "name": "Wall 1×4", "name_tr": "Duvar 1×4"},
+    {"type": "brick", "w": 2, "d": 1, "x": -1, "z": -2, "y": 0.4, "color": "#e9d8a6", "name": "Wall 2×1", "name_tr": "Duvar 2×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": -1, "z": 1, "y": 0.4, "color": "#5a3418", "name": "Door 2×1", "name_tr": "Kapı 2×1"},
+    {"type": "plate", "w": 4, "d": 4, "x": -2, "z": -2, "y": 1.6, "color": "#b3261e", "name": "Roof 4×4", "name_tr": "Çatı 4×4"},
+    {"type": "plate", "w": 4, "d": 2, "x": -2, "z": -1, "y": 2.0, "color": "#b3261e", "name": "Roof 4×2", "name_tr": "Çatı 4×2"},
+    {"type": "plate", "w": 4, "d": 2, "x": -2, "z": -1, "y": 2.4, "color": "#f4f7fb", "name": "Roof snow 4×2", "name_tr": "Çatı karı 4×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": -2, "y": 2.0, "color": "#7d2e1f", "name": "Chimney 1×1", "name_tr": "Baca 1×1"},
+    {"type": "round-plate", "x": -0.5, "z": 2, "y": 0, "color": "#ffd23f", "name": "Door lamp", "name_tr": "Kapı lambası", "glow": true}
+  ],
+  "captions": [
+    {"brick": 1, "dur": 5, "text": "Ten bricks. Walls, a roof, a door. That's it.", "tr": "On parça. Duvarlar, çatı, kapı. Hepsi bu."},
+    {"finale": 0.4, "dur": 3, "text": "It's a house. Barely.", "tr": "Bir ev. Zar zor."}
+  ]
+}

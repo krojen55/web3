@@ -1,0 +1,46 @@
+{
+  "slug": "hediye-15",
+  "title": "ONLY 15 BRICKS",
+  "title_tr": "SADECE 15 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 8,
+    "d": 8,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 40,
+    "height": 16,
+    "lookY": 2.6,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 15 parçalık model; kırmızı duvarları, yeşil kapağı ve çapraz altın kurdelesiyle karlı bir zeminde duran küçük bir Noel hediye kutusunu anlatıyor. Son parça olan fiyonk düğümü takıldığında fiyonk parlıyor ve hediye açılmayı bekliyor.",
+    "en": "This 15-piece model shows a small Christmas gift box on a snowy base, with red walls, a green lid and a crossed golden ribbon. When the bow knot, the very last piece, is added, the bow starts to shine and the gift is ready to be opened."
+  },
+  "bricks": [
+    {"type": "plate", "w": 4, "d": 4, "x": -2, "z": -2, "y": 0, "color": "#d62828", "name": "Base 4×4", "name_tr": "Taban 4×4"},
+    {"type": "brick", "w": 1, "d": 4, "x": -2, "z": -2, "y": 0.4, "color": "#d62828", "name": "Wall 1×4", "name_tr": "Duvar 1×4"},
+    {"type": "brick", "w": 1, "d": 4, "x": 1, "z": -2, "y": 0.4, "color": "#d62828", "name": "Wall 1×4", "name_tr": "Duvar 1×4"},
+    {"type": "brick", "w": 2, "d": 1, "x": -1, "z": -2, "y": 0.4, "color": "#d62828", "name": "Wall 2×1", "name_tr": "Duvar 2×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": -1, "z": 1, "y": 0.4, "color": "#d62828", "name": "Wall 2×1", "name_tr": "Duvar 2×1"},
+    {"type": "brick", "w": 1, "d": 4, "x": -2, "z": -2, "y": 1.6, "color": "#d62828", "name": "Wall 1×4", "name_tr": "Duvar 1×4"},
+    {"type": "brick", "w": 1, "d": 4, "x": 1, "z": -2, "y": 1.6, "color": "#d62828", "name": "Wall 1×4", "name_tr": "Duvar 1×4"},
+    {"type": "brick", "w": 2, "d": 1, "x": -1, "z": -2, "y": 1.6, "color": "#d62828", "name": "Wall 2×1", "name_tr": "Duvar 2×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": -1, "z": 1, "y": 1.6, "color": "#d62828", "name": "Wall 2×1", "name_tr": "Duvar 2×1"},
+    {"type": "plate", "w": 4, "d": 4, "x": -2, "z": -2, "y": 2.8, "color": "#23893f", "name": "Lid 4×4", "name_tr": "Kapak 4×4"},
+    {"type": "plate", "w": 1, "d": 4, "x": -0.5, "z": -2, "y": 3.2, "color": "#ffd23f", "name": "Ribbon 1×4", "name_tr": "Kurdele 1×4"},
+    {"type": "plate", "w": 4, "d": 1, "x": -2, "z": -0.5, "y": 3.6, "color": "#ffd23f", "name": "Ribbon 4×1", "name_tr": "Kurdele 4×1"},
+    {"type": "round-plate", "x": -1.5, "z": -0.5, "y": 4.0, "color": "#ffd23f", "name": "Bow loop", "name_tr": "Fiyonk halkası"},
+    {"type": "round-plate", "x": 0.5, "z": -0.5, "y": 4.0, "color": "#ffd23f", "name": "Bow loop", "name_tr": "Fiyonk halkası"},
+    {"type": "round-brick", "x": -0.5, "z": -0.5, "y": 4.0, "color": "#ffd23f", "name": "Bow knot", "name_tr": "Fiyonk düğümü", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "text": "A gift box. Fifteen bricks.", "tr": "Bir hediye kutusu. On beş parça."},
+    {"brick": 1, "text": "A base, four walls…", "tr": "Bir taban, dört duvar…"},
+    {"brick": 10, "text": "…a lid…", "tr": "…bir kapak…"},
+    {"brick": 11, "text": "…a ribbon, and a bow on top.", "tr": "…bir kurdele ve üstüne fiyonk."},
+    {"finale": 2.2, "text": "Happy holidays!", "tr": "Mutlu yıllar!"}
+  ]
+}
