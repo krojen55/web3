@@ -1,7 +1,7 @@
 # Kanal profili
 
 - **Kanal adı:** BRIXFORGE
-- **Niş / konu:** _henüz belirtilmedi_
+- **Niş / konu:** LEGO
 - **Hedef kitle:** _henüz belirtilmedi_
 - **Format (uzun / Shorts):** _henüz belirtilmedi_
 - **Haftalık video sayısı:** _henüz belirtilmedi_
