@@ -39,6 +39,24 @@ Modelde `description` (`tr`, `en`) varsa her çalıştırmada `cikti/<ad>.acikla
 
 Ek olarak kamera video boyunca tam tur döner, böylece son kare ilk kareye bağlanır (Shorts tekrar izlenir).
 
+## Video türleri (`mode`)
+- **build** (varsayılan): Tek model parça parça kurulur. `counterMax` ile sayaç hedefi değiştirilebilir (ör. 47 / 50), `counterColors: true` sayacı hedefe yaklaştıkça yeşil → sarı → kırmızı yapar.
+- **compare**: `groups` içindeki modeller yan yana aynı anda kurulur (5 vs 50 vs 500). Her grubun `duration` süresi var; sayaçlar modellerin üstünde durur. Altyazıda `groupDone` ile bir grubun bittiği an kullanılabilir.
+- **guess**: Bitmiş model gösterilir, sayaç `??`; sonra parçalar tek tek parlayarak sayılır ve sonuç açıklanır (`guess.show`, `guess.count`).
+
+Modeller elle ya da `modeller/olustur.py` ile oluşturulur (`python3 modeller/olustur.py <ad>`). 500 ve 1.000 parçalık modeller orada prosedürel olarak üretilir. Yatay format için ayrı kamera `cameraYatay` ile verilebilir.
+
+## Uzun video
+```
+node render.mjs modeller/ev-karsilastirma-yatay.json --yatay
+node render.mjs modeller/ev-10.json --yatay
+node render.mjs modeller/ev-100.json --yatay
+node render.mjs modeller/ev-1000.json --yatay --parca 1/2   # iki terminalde paralel
+node render.mjs modeller/ev-1000.json --yatay --parca 2/2
+node render.mjs modeller/ev-1000.json --yatay --birlestir 2
+node uzun-video.mjs                                          # → cikti/kis-evi-uzun.mp4 + .srt + .aciklama.txt (bölüm zamanlarıyla)
+```
+
 ## Yeni model ekleme
 `modeller/` altına bir JSON dosyası ekleyin (örnek: `agac-20.json`).
 - `bricks`: Yapım sırasına göre parçalar. `type`: `brick` (yükseklik 1,2), `plate` (0,4), `round-plate`, `round-brick`, `star`. `x`, `z`: sol-ön köşe (stud birimi). `y`: alt yüksekliği. `glow: true`: finalde ışık yanar.
