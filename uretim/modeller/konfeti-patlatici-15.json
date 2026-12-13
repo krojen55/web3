@@ -1,0 +1,46 @@
+{
+  "slug": "konfeti-patlatici-15",
+  "title": "ONLY 15 BRICKS",
+  "title_tr": "SADECE 15 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 12,
+    "d": 14,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 66.5,
+    "height": 25.3,
+    "lookY": 8.0,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 15 parçalık model; altın tabanı, mor ve pembe çizgili gövdesi, kırmızı çekme ipi ve havaya fırlayan rengârenk konfetileriyle bir yılbaşı konfeti patlatıcısını anlatıyor. Son parça olan parti yıldızı en tepeye çıktığında bütün konfetiler parlıyor ve yeni yıl kutlaması başlıyor.",
+    "en": "This 15-piece model shows a New Year's party popper with a gold base, a purple and pink striped tube, a red pull string and colorful confetti flying into the air. When the party star, the very last piece, reaches the top, all the confetti lights up and the New Year's party begins."
+  },
+  "bricks": [
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": 0, "y": 0, "color": "#ffd23f", "name": "Popper base 1×1", "name_tr": "Patlatıcı tabanı 1×1"},
+    {"type": "plate", "w": 3, "d": 3, "x": -1, "z": -1, "y": 1.2, "color": "#ffd23f", "name": "Popper ring 3×3", "name_tr": "Patlatıcı halkası 3×3"},
+    {"type": "brick", "w": 3, "d": 3, "x": -1, "z": -1, "y": 1.6, "color": "#8338ec", "name": "Popper tube 3×3", "name_tr": "Patlatıcı borusu 3×3"},
+    {"type": "brick", "w": 3, "d": 3, "x": -1, "z": -1, "y": 2.8, "color": "#ff8fab", "name": "Popper tube 3×3", "name_tr": "Patlatıcı borusu 3×3"},
+    {"type": "brick", "w": 3, "d": 3, "x": -1, "z": -1, "y": 4.0, "color": "#8338ec", "name": "Popper tube 3×3", "name_tr": "Patlatıcı borusu 3×3"},
+    {"type": "plate", "w": 3, "d": 3, "x": -1, "z": -1, "y": 5.2, "color": "#ffd23f", "name": "Popper rim 3×3", "name_tr": "Patlatıcı ağzı 3×3"},
+    {"type": "plate", "w": 1, "d": 1, "x": 0, "z": 2, "y": 0, "color": "#e63946", "name": "Pull string 1×1", "name_tr": "Çekme ipi 1×1"},
+    {"type": "plate", "w": 1, "d": 1, "x": 0, "z": 3, "y": 0, "color": "#e63946", "name": "Pull tab 1×1", "name_tr": "Çekme halkası 1×1"},
+    {"type": "round-plate", "x": -2, "z": -1, "y": 6.4, "color": "#e63946", "name": "Confetti", "name_tr": "Konfeti", "glow": true},
+    {"type": "round-plate", "x": 1, "z": -2, "y": 7.2, "color": "#ffd23f", "name": "Confetti", "name_tr": "Konfeti", "glow": true},
+    {"type": "round-plate", "x": -1, "z": 1, "y": 8.0, "color": "#3a86ff", "name": "Confetti", "name_tr": "Konfeti", "glow": true},
+    {"type": "round-plate", "x": 2, "z": 1, "y": 8.8, "color": "#23893f", "name": "Confetti", "name_tr": "Konfeti", "glow": true},
+    {"type": "round-plate", "x": 0, "z": -2, "y": 9.6, "color": "#ff8fab", "name": "Confetti", "name_tr": "Konfeti", "glow": true},
+    {"type": "round-plate", "x": -2, "z": 2, "y": 10.4, "color": "#2ec4b6", "name": "Confetti", "name_tr": "Konfeti", "glow": true},
+    {"type": "star", "x": 0, "z": 0, "y": 11.4, "color": "#ffd23f", "name": "Party star", "name_tr": "Parti yıldızı", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "text": "A party popper. Only fifteen bricks.", "tr": "Bir konfeti patlatıcı. Sadece on beş parça."},
+    {"brick": 2, "text": "Stripes first…", "tr": "Önce çizgiler…"},
+    {"brick": 7, "text": "…pull the string…", "tr": "…ipi çek…"},
+    {"brick": 9, "dur": 4, "text": "…and POP!", "tr": "…ve PAT!"},
+    {"finale": 2.2, "text": "Happy New Year!", "tr": "Mutlu yıllar!"}
+  ]
+}

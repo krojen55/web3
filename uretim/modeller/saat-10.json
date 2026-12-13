@@ -1,0 +1,44 @@
+{
+  "slug": "saat-10",
+  "title": "10 BRICKS",
+  "title_tr": "10 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 8,
+    "d": 8,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 40.0,
+    "height": 15.2,
+    "lookY": 4.3,
+    "fov": 30
+  },
+  "cameraYatay": {
+    "radius": 28.0,
+    "height": 11.8,
+    "lookY": 3.0,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu videoda yılbaşı gecesinin saat kulesi üç farklı parça bütçesiyle kuruluyor: 10, 100 ve 1.000 parça. 10 parçalık kule birkaç taş blok ve minik bir kadrandan oluşurken 1.000 parçalık kule taş salonu, ışıklı pencereleri, dört yüzündeki parlayan saat kadranları, sivri çatısı ve etrafındaki meydanda çeşme, banklar, lambalar ve yeni yılı bekleyen insanlarla bütün bir şehir meydanına dönüşüyor.",
+    "en": "In this video the New Year's Eve clock tower is built with three brick budgets: 10, 100 and 1,000 pieces. The 10-piece tower is a few stone blocks and a tiny clock face, while the 1,000-piece one becomes a whole town square with a stone hall, glowing windows, shining clock faces on all four sides, a pointed roof, a fountain, benches, lamps and people waiting for midnight."
+  },
+  "bricks": [
+    {"type": "plate", "w": 3, "d": 3, "x": -1, "z": -1, "y": 0, "color": "#9aa5b1", "name": "Square 3×3", "name_tr": "Meydan 3×3"},
+    {"type": "brick", "w": 2, "d": 2, "x": -1, "z": -1, "y": 0.4, "color": "#b8b3a7", "name": "Tower 2×2", "name_tr": "Kule 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": -1, "z": -1, "y": 1.6, "color": "#b8b3a7", "name": "Tower 2×2", "name_tr": "Kule 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": -1, "z": -1, "y": 2.8, "color": "#8a8478", "name": "Tower 2×2", "name_tr": "Kule 2×2"},
+    {"type": "plate", "w": 2, "d": 2, "x": -1, "z": -1, "y": 4.0, "color": "#ffd23f", "name": "Clock band 2×2", "name_tr": "Saat bandı 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": -1, "z": -1, "y": 4.4, "color": "#b8b3a7", "name": "Clock room 2×2", "name_tr": "Saat odası 2×2"},
+    {"type": "plate", "w": 2, "d": 2, "x": -1, "z": -1, "y": 5.6, "color": "#264653", "name": "Roof 2×2", "name_tr": "Çatı 2×2"},
+    {"type": "round-brick", "x": -0.5, "z": -0.5, "y": 6.0, "color": "#264653", "name": "Spire", "name_tr": "Kule ucu"},
+    {"type": "round-plate", "x": 1, "z": 1, "y": 0.4, "color": "#ffd23f", "name": "Lamp", "name_tr": "Lamba", "glow": true},
+    {"type": "round-plate", "x": -0.5, "z": 1, "y": 4.4, "color": "#fff3d6", "name": "Clock face", "name_tr": "Saat kadranı", "glow": true}
+  ],
+  "captions": [
+    {"brick": 1, "dur": 5, "text": "Ten bricks. A tower, a clock… and a little lamp.", "tr": "On parça. Bir kule, bir saat… ve küçük bir lamba."},
+    {"finale": 0.4, "dur": 3, "text": "The smallest clock tower in town.", "tr": "Şehrin en küçük saat kulesi."}
+  ]
+}

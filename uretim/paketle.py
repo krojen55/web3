@@ -31,6 +31,23 @@ HAFTALAR = {
         ("Paz 27.12", "17.00", "penguen-5-50-500", "Penguin: 5 vs 50 vs 500 Bricks"),
         ("Paz 27.12", "02.00", "kar-kureme-45", "A Snowplow With Only 45 Bricks"),
     ],
+    "hafta2": [
+        ("Pzt 28.12", "17.00", "kakao-kupa-25", "Hot Cocoa Mug With 25 Bricks"),
+        ("Pzt 28.12", "02.00", "paten-28", "Can I Build Ice Skates Under 30 Bricks?"),
+        ("Sal 29.12", "17.00", "iglo-10-100-1000", "Igloo: 10 vs 100 vs 1,000 Bricks"),
+        ("Sal 29.12", "02.00", "snowboardcu-30", "A Snowboarder With 30 Bricks"),
+        ("Car 30.12", "17.00", "konfeti-patlatici-15", "A Party Popper With Only 15 Bricks"),
+        ("Car 30.12", "02.00", "tahmin-kayak-evi-103", "Guess The Bricks: Ski Lodge"),
+        ("Per 31.12", "17.00", "havai-fisek-20", "A Firework Rocket With 20 Bricks"),
+        ("Per 31.12", "20.00", "saat-uzun", "Building a New Year's Clock Tower: 10 vs 100 vs 1,000 Bricks (Uzun Video)"),
+        ("Per 31.12", "02.00", "yil-2027-100", "2027 In Bricks: 4 Digits, 100 Bricks"),
+        ("Cum 01.01", "17.00", "saat-kulesi-10-100-1000", "Clock Tower: 10 vs 100 vs 1,000 Bricks"),
+        ("Cum 01.01", "02.00", "konfeti-topu-25", "A Confetti Cannon With 25 Bricks"),
+        ("Cmt 02.01", "17.00", "kar-baykusu-30", "A Snowy Owl With 30 Bricks"),
+        ("Cmt 02.01", "02.00", "kizak-37", "Can I Build a Sled Under 40 Bricks?"),
+        ("Paz 03.01", "17.00", "tahmin-donmus-gol-100", "Guess The Bricks: Frozen Lake"),
+        ("Paz 03.01", "02.00", "tilki-5-50-500", "Fox: 5 vs 50 vs 500 Bricks"),
+    ],
 }
 
 

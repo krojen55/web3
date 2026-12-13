@@ -1,0 +1,61 @@
+{
+  "slug": "paten-28",
+  "title": "UNDER 30 BRICKS?",
+  "title_tr": "30 PARÇANIN ALTINDA?",
+  "doneText": "MADE IT!",
+  "doneText_tr": "BAŞARDIK!",
+  "baseplate": {
+    "w": 14,
+    "d": 8,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 40.0,
+    "height": 15.2,
+    "lookY": 3.6,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 28 parçalık model; gümüş bıçağı, koyu tabanı, beyaz botu ve kırmızı bağcıklarıyla bir buz patenini anlatıyor. Son parça olan buz pırıltısı yerine oturduğunda paten parlıyor ve 30 parçanın altında, iki parça eksikle tamamlanıyor.",
+    "en": "This 28-piece model shows an ice skate with a silver blade, a dark sole, a white boot and red laces. When the ice sparkle, the very last piece, is added, the skate starts to shine and it's finished under 30 pieces, with two to spare."
+  },
+  "counterMax": 30,
+  "counterColors": true,
+  "bricks": [
+    {"type": "plate", "w": 2, "d": 1, "x": -4, "z": -1, "y": 0.0, "color": "#c0c7d0", "name": "Blade 2×1", "name_tr": "Bıçak 2×1"},
+    {"type": "plate", "w": 2, "d": 1, "x": -2, "z": -1, "y": 0.0, "color": "#c0c7d0", "name": "Blade 2×1", "name_tr": "Bıçak 2×1"},
+    {"type": "plate", "w": 2, "d": 1, "x": 0, "z": -1, "y": 0.0, "color": "#c0c7d0", "name": "Blade 2×1", "name_tr": "Bıçak 2×1"},
+    {"type": "plate", "w": 2, "d": 1, "x": 2, "z": -1, "y": 0.0, "color": "#c0c7d0", "name": "Blade 2×1", "name_tr": "Bıçak 2×1"},
+    {"type": "plate", "w": 1, "d": 2, "x": -3, "z": -1, "y": 0.4, "color": "#5c677d", "name": "Sole 1×2", "name_tr": "Taban 1×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": -2, "z": -1, "y": 0.4, "color": "#5c677d", "name": "Sole 1×2", "name_tr": "Taban 1×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": -1, "z": -1, "y": 0.4, "color": "#5c677d", "name": "Sole 1×2", "name_tr": "Taban 1×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": 0, "z": -1, "y": 0.4, "color": "#5c677d", "name": "Sole 1×2", "name_tr": "Taban 1×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": 1, "z": -1, "y": 0.4, "color": "#5c677d", "name": "Sole 1×2", "name_tr": "Taban 1×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": 2, "z": -1, "y": 0.4, "color": "#5c677d", "name": "Sole 1×2", "name_tr": "Taban 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -3, "z": -1, "y": 0.8, "color": "#f4f7fb", "name": "Boot 1×2", "name_tr": "Bot 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -2, "z": -1, "y": 0.8, "color": "#f4f7fb", "name": "Boot 1×2", "name_tr": "Bot 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -1, "z": -1, "y": 0.8, "color": "#f4f7fb", "name": "Boot 1×2", "name_tr": "Bot 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 0, "z": -1, "y": 0.8, "color": "#f4f7fb", "name": "Boot 1×2", "name_tr": "Bot 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 1, "z": -1, "y": 0.8, "color": "#f4f7fb", "name": "Boot 1×2", "name_tr": "Bot 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 2, "z": -1, "y": 0.8, "color": "#f4f7fb", "name": "Boot 1×2", "name_tr": "Bot 1×2"},
+    {"type": "brick", "w": 2, "d": 1, "x": -3, "z": -1, "y": 2.0, "color": "#f4f7fb", "name": "Boot 2×1", "name_tr": "Bot 2×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": -1, "z": -1, "y": 2.0, "color": "#f4f7fb", "name": "Boot 2×1", "name_tr": "Bot 2×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": -3, "z": 0, "y": 2.0, "color": "#f4f7fb", "name": "Boot 2×1", "name_tr": "Bot 2×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": -1, "z": 0, "y": 2.0, "color": "#e63946", "name": "Laces 2×1", "name_tr": "Bağcık 2×1"},
+    {"type": "brick", "w": 3, "d": 1, "x": -3, "z": -1, "y": 3.2, "color": "#f4f7fb", "name": "Boot 3×1", "name_tr": "Bot 3×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -3, "z": 0, "y": 3.2, "color": "#f4f7fb", "name": "Boot 1×1", "name_tr": "Bot 1×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": -2, "z": 0, "y": 3.2, "color": "#e63946", "name": "Laces 2×1", "name_tr": "Bağcık 2×1"},
+    {"type": "brick", "w": 1, "d": 2, "x": -3, "z": -1, "y": 4.4, "color": "#f4f7fb", "name": "Boot 1×2", "name_tr": "Bot 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -2, "z": -1, "y": 4.4, "color": "#f4f7fb", "name": "Boot 1×2", "name_tr": "Bot 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -1, "z": -1, "y": 4.4, "color": "#f4f7fb", "name": "Boot 1×2", "name_tr": "Bot 1×2"},
+    {"type": "round-plate", "x": -3, "z": 0, "y": 5.6, "color": "#e63946", "name": "Pompom", "name_tr": "Ponpon"},
+    {"type": "round-plate", "x": -3, "z": -1, "y": 5.6, "color": "#bde0fe", "name": "Ice sparkle", "name_tr": "Buz pırıltısı", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "dur": 3, "text": "Ice skates. Under thirty bricks. Can I do it?", "tr": "Buz pateni. Otuz parçanın altında. Yapabilir miyim?"},
+    {"brick": 1, "text": "The blade comes first…", "tr": "Önce bıçak…"},
+    {"brick": 11, "text": "…a white boot…", "tr": "…beyaz bir bot…"},
+    {"brick": 20, "dur": 4, "text": "…red laces. Almost there…", "tr": "…kırmızı bağcıklar. Az kaldı…"},
+    {"finale": 2.1, "dur": 2.9, "text": "Twenty-eight. Two to spare!", "tr": "Yirmi sekiz. İki parça arttı!"}
+  ]
+}

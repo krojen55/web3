@@ -1,0 +1,70 @@
+{
+  "slug": "kizak-37",
+  "title": "UNDER 40 BRICKS?",
+  "title_tr": "40 PARÇANIN ALTINDA?",
+  "doneText": "MADE IT!",
+  "doneText_tr": "BAŞARDIK!",
+  "baseplate": {
+    "w": 14,
+    "d": 10,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 40.0,
+    "height": 15.2,
+    "lookY": 2.6,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 37 parçalık model; kırmızı kıvrık ayakları, ahşap oturağı, koyu ahşap sırtlığı ve üstündeki atkı ile eldivenle karlı bir tepeden kaymaya hazır bir kızağı anlatıyor. Son parça olan kartopu yerine oturduğunda parlıyor ve kızak 40 parçanın altında, üç parça eksikle tamamlanıyor.",
+    "en": "This 37-piece model shows a sled ready to slide down a snowy hill, with red curled runners, a wooden seat, a dark wooden backrest and a scarf and mitten on top. When the snowball, the very last piece, is added, it starts to glow and the sled is finished under 40 pieces, with three to spare."
+  },
+  "counterMax": 40,
+  "counterColors": true,
+  "bricks": [
+    {"type": "plate", "w": 1, "d": 1, "x": -4, "z": -2, "y": 0.0, "color": "#e63946", "name": "Runner 1×1", "name_tr": "Kızak ayağı 1×1"},
+    {"type": "plate", "w": 1, "d": 1, "x": -3, "z": -2, "y": 0.0, "color": "#e63946", "name": "Runner 1×1", "name_tr": "Kızak ayağı 1×1"},
+    {"type": "plate", "w": 1, "d": 1, "x": -2, "z": -2, "y": 0.0, "color": "#e63946", "name": "Runner 1×1", "name_tr": "Kızak ayağı 1×1"},
+    {"type": "plate", "w": 1, "d": 1, "x": -1, "z": -2, "y": 0.0, "color": "#e63946", "name": "Runner 1×1", "name_tr": "Kızak ayağı 1×1"},
+    {"type": "plate", "w": 1, "d": 1, "x": 0, "z": -2, "y": 0.0, "color": "#e63946", "name": "Runner 1×1", "name_tr": "Kızak ayağı 1×1"},
+    {"type": "plate", "w": 1, "d": 1, "x": 1, "z": -2, "y": 0.0, "color": "#e63946", "name": "Runner 1×1", "name_tr": "Kızak ayağı 1×1"},
+    {"type": "plate", "w": 2, "d": 1, "x": 2, "z": -2, "y": 0.0, "color": "#e63946", "name": "Runner 2×1", "name_tr": "Kızak ayağı 2×1"},
+    {"type": "plate", "w": 2, "d": 1, "x": -4, "z": 1, "y": 0.0, "color": "#e63946", "name": "Runner 2×1", "name_tr": "Kızak ayağı 2×1"},
+    {"type": "plate", "w": 2, "d": 1, "x": -2, "z": 1, "y": 0.0, "color": "#e63946", "name": "Runner 2×1", "name_tr": "Kızak ayağı 2×1"},
+    {"type": "plate", "w": 2, "d": 1, "x": 0, "z": 1, "y": 0.0, "color": "#e63946", "name": "Runner 2×1", "name_tr": "Kızak ayağı 2×1"},
+    {"type": "plate", "w": 2, "d": 1, "x": 2, "z": 1, "y": 0.0, "color": "#e63946", "name": "Runner 2×1", "name_tr": "Kızak ayağı 2×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -3, "z": -2, "y": 0.4, "color": "#5c677d", "name": "Strut 1×1", "name_tr": "Bağlantı 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": -2, "y": 0.4, "color": "#5c677d", "name": "Strut 1×1", "name_tr": "Bağlantı 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 3, "z": -2, "y": 0.4, "color": "#e63946", "name": "Front curl 1×1", "name_tr": "Ön kıvrım 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -3, "z": 1, "y": 0.4, "color": "#5c677d", "name": "Strut 1×1", "name_tr": "Bağlantı 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": 1, "y": 0.4, "color": "#5c677d", "name": "Strut 1×1", "name_tr": "Bağlantı 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 3, "z": 1, "y": 0.4, "color": "#e63946", "name": "Front curl 1×1", "name_tr": "Ön kıvrım 1×1"},
+    {"type": "plate", "w": 1, "d": 2, "x": -3, "z": -2, "y": 1.6, "color": "#8b5a2b", "name": "Seat slat 1×2", "name_tr": "Oturak tahtası 1×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": -2, "z": -2, "y": 1.6, "color": "#8b5a2b", "name": "Seat slat 1×2", "name_tr": "Oturak tahtası 1×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": -1, "z": -2, "y": 1.6, "color": "#8b5a2b", "name": "Seat slat 1×2", "name_tr": "Oturak tahtası 1×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": 0, "z": -2, "y": 1.6, "color": "#8b5a2b", "name": "Seat slat 1×2", "name_tr": "Oturak tahtası 1×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": 1, "z": -2, "y": 1.6, "color": "#8b5a2b", "name": "Seat slat 1×2", "name_tr": "Oturak tahtası 1×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": 2, "z": -2, "y": 1.6, "color": "#8b5a2b", "name": "Seat slat 1×2", "name_tr": "Oturak tahtası 1×2"},
+    {"type": "round-plate", "x": 0, "z": -1, "y": 1.6, "color": "#3a86ff", "name": "Mitten", "name_tr": "Eldiven"},
+    {"type": "brick", "w": 2, "d": 2, "x": 2, "z": -1, "y": 1.6, "color": "#e63946", "name": "Scarf 2×2", "name_tr": "Atkı 2×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": -3, "z": 0, "y": 1.6, "color": "#8b5a2b", "name": "Seat slat 1×2", "name_tr": "Oturak tahtası 1×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": -2, "z": 0, "y": 1.6, "color": "#8b5a2b", "name": "Seat slat 1×2", "name_tr": "Oturak tahtası 1×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": -1, "z": 0, "y": 1.6, "color": "#8b5a2b", "name": "Seat slat 1×2", "name_tr": "Oturak tahtası 1×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": 0, "z": 0, "y": 1.6, "color": "#8b5a2b", "name": "Seat slat 1×2", "name_tr": "Oturak tahtası 1×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": 1, "z": 0, "y": 1.6, "color": "#8b5a2b", "name": "Seat slat 1×2", "name_tr": "Oturak tahtası 1×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": 2, "z": 0, "y": 1.6, "color": "#8b5a2b", "name": "Seat slat 1×2", "name_tr": "Oturak tahtası 1×2"},
+    {"type": "plate", "w": 1, "d": 1, "x": 1, "z": 1, "y": 1.6, "color": "#ffd23f", "name": "Lantern 1×1", "name_tr": "Fener 1×1"},
+    {"type": "brick", "w": 1, "d": 2, "x": -3, "z": -2, "y": 2.0, "color": "#5a3418", "name": "Backrest 1×2", "name_tr": "Sırtlık 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -3, "z": 0, "y": 2.0, "color": "#5a3418", "name": "Backrest 1×2", "name_tr": "Sırtlık 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -3, "z": -2, "y": 3.2, "color": "#5a3418", "name": "Backrest 1×2", "name_tr": "Sırtlık 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -3, "z": 0, "y": 3.2, "color": "#5a3418", "name": "Backrest 1×2", "name_tr": "Sırtlık 1×2"},
+    {"type": "round-brick", "x": 2.5, "z": -0.5, "y": 2.8, "color": "#f4f7fb", "name": "Snowball", "name_tr": "Kartopu", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "dur": 3, "text": "A sled. Under forty bricks. Let's go.", "tr": "Bir kızak. Kırk parçanın altında. Hadi."},
+    {"brick": 1, "text": "Runners first…", "tr": "Önce kızak ayakları…"},
+    {"brick": 18, "text": "…a wooden seat…", "tr": "…ahşap bir oturak…"},
+    {"brick": 33, "dur": 4, "text": "…a backrest. Getting close…", "tr": "…bir sırtlık. Yaklaşıyoruz…"},
+    {"finale": 2.1, "dur": 2.9, "text": "Thirty-seven. Three to spare!", "tr": "Otuz yedi. Üç parça arttı!"}
+  ]
+}

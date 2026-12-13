@@ -1,0 +1,61 @@
+{
+  "slug": "snowboardcu-30",
+  "title": "ONLY 30 BRICKS",
+  "title_tr": "SADECE 30 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 14,
+    "d": 8,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 46.0,
+    "height": 17.5,
+    "lookY": 5.5,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 30 parçalık model; mor snowboard'u, lacivert kar pantolonu, turuncu montu, kayak gözlüğü ve kırmızı beresiyle pistten inmeye hazır bir snowboardcuyu anlatıyor. Son parça olan bere ponponu takıldığında gözlükleri parlıyor ve snowboardcu yokuştan aşağı kaymaya hazır hale geliyor.",
+    "en": "This 30-piece model shows a snowboarder ready to hit the slopes, with a purple snowboard, navy snow pants, an orange jacket, goggles and a red beanie. When the pompom on the beanie, the very last piece, is added, the goggles light up and the snowboarder is ready to ride down the hill."
+  },
+  "bricks": [
+    {"type": "plate", "w": 1, "d": 2, "x": -4, "z": -1, "y": 0.0, "color": "#8338ec", "name": "Snowboard 1×2", "name_tr": "Snowboard 1×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": -3, "z": -1, "y": 0.0, "color": "#8338ec", "name": "Snowboard 1×2", "name_tr": "Snowboard 1×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": -2, "z": -1, "y": 0.0, "color": "#8338ec", "name": "Snowboard 1×2", "name_tr": "Snowboard 1×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": -1, "z": -1, "y": 0.0, "color": "#8338ec", "name": "Snowboard 1×2", "name_tr": "Snowboard 1×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": 0, "z": -1, "y": 0.0, "color": "#8338ec", "name": "Snowboard 1×2", "name_tr": "Snowboard 1×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": 1, "z": -1, "y": 0.0, "color": "#8338ec", "name": "Snowboard 1×2", "name_tr": "Snowboard 1×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": 2, "z": -1, "y": 0.0, "color": "#8338ec", "name": "Snowboard 1×2", "name_tr": "Snowboard 1×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": 3, "z": -1, "y": 0.0, "color": "#8338ec", "name": "Snowboard 1×2", "name_tr": "Snowboard 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -2, "z": -1, "y": 0.4, "color": "#1b1b1b", "name": "Boot 1×2", "name_tr": "Bot 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 1, "z": -1, "y": 0.4, "color": "#1b1b1b", "name": "Boot 1×2", "name_tr": "Bot 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -2, "z": -1, "y": 1.6, "color": "#1d3557", "name": "Snow pants 1×2", "name_tr": "Kar pantolonu 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -1, "z": -1, "y": 1.6, "color": "#1d3557", "name": "Snow pants 1×2", "name_tr": "Kar pantolonu 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 0, "z": -1, "y": 1.6, "color": "#1d3557", "name": "Snow pants 1×2", "name_tr": "Kar pantolonu 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 1, "z": -1, "y": 1.6, "color": "#1d3557", "name": "Snow pants 1×2", "name_tr": "Kar pantolonu 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -2, "z": -1, "y": 2.8, "color": "#1d3557", "name": "Snow pants 1×2", "name_tr": "Kar pantolonu 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -1, "z": -1, "y": 2.8, "color": "#1d3557", "name": "Snow pants 1×2", "name_tr": "Kar pantolonu 1×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": 0, "z": -1, "y": 2.8, "color": "#1d3557", "name": "Snow pants 2×2", "name_tr": "Kar pantolonu 2×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": -4, "z": -1, "y": 4.0, "color": "#1b1b1b", "name": "Glove 1×1", "name_tr": "Eldiven 1×1"},
+    {"type": "brick", "w": 1, "d": 2, "x": -3, "z": -1, "y": 4.0, "color": "#ff8c1a", "name": "Arm 1×2", "name_tr": "Kol 1×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": -2, "z": -1, "y": 4.0, "color": "#ff8c1a", "name": "Jacket 2×2", "name_tr": "Mont 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": 0, "z": -1, "y": 4.0, "color": "#ff8c1a", "name": "Jacket 2×2", "name_tr": "Mont 2×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 2, "z": -1, "y": 4.0, "color": "#ff8c1a", "name": "Arm 1×2", "name_tr": "Kol 1×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": 3, "z": -1, "y": 4.0, "color": "#1b1b1b", "name": "Glove 1×1", "name_tr": "Eldiven 1×1"},
+    {"type": "brick", "w": 2, "d": 2, "x": -2, "z": -1, "y": 5.2, "color": "#ff8c1a", "name": "Jacket 2×2", "name_tr": "Mont 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": 0, "z": -1, "y": 5.2, "color": "#ff8c1a", "name": "Jacket 2×2", "name_tr": "Mont 2×2"},
+    {"type": "brick", "w": 2, "d": 1, "x": -1, "z": -1, "y": 6.4, "color": "#f1c27d", "name": "Face 2×1", "name_tr": "Yüz 2×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": -1, "z": 0, "y": 6.4, "color": "#2ec4b6", "name": "Goggles 2×1", "name_tr": "Kayak gözlüğü 2×1", "glow": true},
+    {"type": "brick", "w": 1, "d": 2, "x": -1, "z": -1, "y": 7.6, "color": "#e63946", "name": "Beanie 1×2", "name_tr": "Bere 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 0, "z": -1, "y": 7.6, "color": "#e63946", "name": "Beanie 1×2", "name_tr": "Bere 1×2"},
+    {"type": "round-plate", "x": -1, "z": -1, "y": 8.8, "color": "#f4f7fb", "name": "Beanie pompom", "name_tr": "Bere ponponu", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "text": "A snowboarder. Thirty bricks.", "tr": "Bir snowboardcu. Otuz parça."},
+    {"brick": 1, "text": "The board first…", "tr": "Önce snowboard…"},
+    {"brick": 20, "text": "…a warm orange jacket…", "tr": "…sıcacık turuncu bir mont…"},
+    {"brick": 27, "dur": 4, "text": "…and goggles for the snow.", "tr": "…ve kar için kayak gözlüğü."},
+    {"finale": 2.2, "text": "Ready to drop in!", "tr": "Yokuşa hazır!"}
+  ]
+}

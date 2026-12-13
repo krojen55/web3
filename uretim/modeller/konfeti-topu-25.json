@@ -1,0 +1,56 @@
+{
+  "slug": "konfeti-topu-25",
+  "title": "ONLY 25 BRICKS",
+  "title_tr": "SADECE 25 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 22,
+    "d": 12,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 67.5,
+    "height": 25.6,
+    "lookY": 8.1,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 25 parçalık model; ahşap tekerlekleri, ahşap arabası, altın bantlı mor namlusu ve gökyüzüne saçılan konfetileriyle bir yılbaşı konfeti topunu anlatıyor. Son parça olan konfeti patlaması havaya çıktığında bütün konfetiler parlıyor ve parti başlıyor.",
+    "en": "This 25-piece model shows a New Year's confetti cannon with wooden wheels, a wooden cart, a purple barrel with a gold band and confetti flying into the sky. When the confetti burst, the very last piece, goes up, all the confetti lights up and the party begins."
+  },
+  "bricks": [
+    {"type": "brick", "w": 1, "d": 1, "x": -3, "z": -1, "y": 0.0, "color": "#5a3418", "name": "Wheel 1×1", "name_tr": "Tekerlek 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": -1, "y": 0.0, "color": "#5a3418", "name": "Wheel 1×1", "name_tr": "Tekerlek 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -3, "z": 1, "y": 0.0, "color": "#5a3418", "name": "Wheel 1×1", "name_tr": "Tekerlek 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": 1, "y": 0.0, "color": "#5a3418", "name": "Wheel 1×1", "name_tr": "Tekerlek 1×1"},
+    {"type": "plate", "w": 2, "d": 2, "x": -3, "z": -1, "y": 1.2, "color": "#8b5a2b", "name": "Cart 2×2", "name_tr": "Araba 2×2"},
+    {"type": "plate", "w": 2, "d": 2, "x": -1, "z": -1, "y": 1.2, "color": "#8b5a2b", "name": "Cart 2×2", "name_tr": "Araba 2×2"},
+    {"type": "plate", "w": 2, "d": 1, "x": 1, "z": -1, "y": 1.2, "color": "#8b5a2b", "name": "Cart 2×1", "name_tr": "Araba 2×1"},
+    {"type": "plate", "w": 2, "d": 2, "x": 1, "z": 0, "y": 1.2, "color": "#8b5a2b", "name": "Cart 2×2", "name_tr": "Araba 2×2"},
+    {"type": "plate", "w": 2, "d": 1, "x": -3, "z": 1, "y": 1.2, "color": "#8b5a2b", "name": "Cart 2×1", "name_tr": "Araba 2×1"},
+    {"type": "plate", "w": 2, "d": 1, "x": -1, "z": 1, "y": 1.2, "color": "#8b5a2b", "name": "Cart 2×1", "name_tr": "Araba 2×1"},
+    {"type": "brick", "w": 2, "d": 2, "x": -2, "z": -1, "y": 1.6, "color": "#8338ec", "name": "Cannon barrel 2×2", "name_tr": "Top namlusu 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": 0, "z": -1, "y": 1.6, "color": "#8338ec", "name": "Cannon barrel 2×2", "name_tr": "Top namlusu 2×2"},
+    {"type": "brick", "w": 2, "d": 1, "x": -2, "z": 1, "y": 1.6, "color": "#8338ec", "name": "Cannon barrel 2×1", "name_tr": "Top namlusu 2×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": 0, "z": 1, "y": 1.6, "color": "#8338ec", "name": "Cannon barrel 2×1", "name_tr": "Top namlusu 2×1"},
+    {"type": "plate", "w": 2, "d": 1, "x": -1, "z": -1, "y": 2.8, "color": "#ffd23f", "name": "Gold band 2×1", "name_tr": "Altın bant 2×1"},
+    {"type": "plate", "w": 2, "d": 2, "x": -1, "z": 0, "y": 2.8, "color": "#ffd23f", "name": "Gold band 2×2", "name_tr": "Altın bant 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": -1, "z": -1, "y": 3.2, "color": "#8338ec", "name": "Cannon barrel 2×2", "name_tr": "Top namlusu 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": 1, "z": -1, "y": 3.2, "color": "#8338ec", "name": "Cannon barrel 2×2", "name_tr": "Top namlusu 2×2"},
+    {"type": "brick", "w": 2, "d": 1, "x": -1, "z": 1, "y": 3.2, "color": "#8338ec", "name": "Cannon barrel 2×1", "name_tr": "Top namlusu 2×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": 1, "z": 1, "y": 3.2, "color": "#8338ec", "name": "Cannon barrel 2×1", "name_tr": "Top namlusu 2×1"},
+    {"type": "round-plate", "x": 4, "z": -2, "y": 7.4, "color": "#e63946", "name": "Confetti", "name_tr": "Konfeti", "glow": true},
+    {"type": "round-plate", "x": 6, "z": 0, "y": 8.4, "color": "#ffd23f", "name": "Confetti", "name_tr": "Konfeti", "glow": true},
+    {"type": "round-plate", "x": 5, "z": 2, "y": 9.4, "color": "#3a86ff", "name": "Confetti", "name_tr": "Konfeti", "glow": true},
+    {"type": "round-plate", "x": 7, "z": -1, "y": 10.4, "color": "#23893f", "name": "Confetti", "name_tr": "Konfeti", "glow": true},
+    {"type": "star", "x": 6, "z": 0, "y": 11.6, "color": "#ffd23f", "name": "Confetti burst", "name_tr": "Konfeti patlaması", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "text": "A confetti cannon. Twenty-five bricks.", "tr": "Bir konfeti topu. Yirmi beş parça."},
+    {"brick": 1, "text": "Wheels first…", "tr": "Önce tekerlekler…"},
+    {"brick": 11, "dur": 4, "text": "…a big purple barrel…", "tr": "…kocaman mor bir namlu…"},
+    {"brick": 21, "dur": 4, "text": "Ready… aim… FIRE!", "tr": "Hazır… nişan al… ATEŞ!"},
+    {"finale": 2.2, "text": "Let's party!", "tr": "Parti başlasın!"}
+  ]
+}

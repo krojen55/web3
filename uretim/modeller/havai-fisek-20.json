@@ -1,0 +1,51 @@
+{
+  "slug": "havai-fisek-20",
+  "title": "ONLY 20 BRICKS",
+  "title_tr": "SADECE 20 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 16,
+    "d": 14,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 90.7,
+    "height": 34.5,
+    "lookY": 11.5,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 20 parçalık model; fırlatma rampası, ahşap çubuğu, kırmızı-beyaz çizgili gövdesi ve altın kanatçıklarıyla bir yılbaşı havai fişek roketini anlatıyor. Son parça olan patlama gökyüzüne çıktığında bütün kıvılcımlar parlıyor ve yeni yıl rengârenk başlıyor.",
+    "en": "This 20-piece model shows a New Year's firework rocket with a launch pad, a wooden stick, a red and white striped body and golden fins. When the burst, the very last piece, reaches the sky, all the sparks light up and the New Year starts in full color."
+  },
+  "bricks": [
+    {"type": "plate", "w": 3, "d": 3, "x": -1, "z": -1, "y": 0, "color": "#5c677d", "name": "Launch pad 3×3", "name_tr": "Fırlatma rampası 3×3"},
+    {"type": "round-brick", "x": -2, "z": 0, "y": 0.4, "color": "#7a4a2a", "name": "Stick", "name_tr": "Çubuk"},
+    {"type": "plate", "w": 2, "d": 2, "x": -1, "z": -1, "y": 0.4, "color": "#ffd23f", "name": "Fins 2×2", "name_tr": "Kanatçıklar 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": -1, "z": -1, "y": 0.8, "color": "#d62828", "name": "Rocket body 2×2", "name_tr": "Roket gövdesi 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": -1, "z": -1, "y": 2.0, "color": "#f4f7fb", "name": "Rocket stripe 2×2", "name_tr": "Roket şeridi 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": -1, "z": -1, "y": 3.2, "color": "#d62828", "name": "Rocket body 2×2", "name_tr": "Roket gövdesi 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": -1, "z": -1, "y": 4.4, "color": "#f4f7fb", "name": "Rocket stripe 2×2", "name_tr": "Roket şeridi 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": -1, "z": -1, "y": 5.6, "color": "#d62828", "name": "Rocket body 2×2", "name_tr": "Roket gövdesi 2×2"},
+    {"type": "round-brick", "x": -2, "z": 0, "y": 1.6, "color": "#7a4a2a", "name": "Stick", "name_tr": "Çubuk"},
+    {"type": "round-brick", "x": -2, "z": 0, "y": 2.8, "color": "#7a4a2a", "name": "Stick", "name_tr": "Çubuk"},
+    {"type": "plate", "w": 2, "d": 2, "x": -1, "z": -1, "y": 6.8, "color": "#ffd23f", "name": "Nose ring 2×2", "name_tr": "Burun halkası 2×2"},
+    {"type": "round-brick", "x": -0.5, "z": -0.5, "y": 7.2, "color": "#d62828", "name": "Nose cone", "name_tr": "Burun konisi"},
+    {"type": "round-plate", "x": -4, "z": -2, "y": 11.4, "color": "#ffd23f", "name": "Spark", "name_tr": "Kıvılcım", "glow": true},
+    {"type": "round-plate", "x": 3, "z": -1, "y": 12.2, "color": "#ff8fab", "name": "Spark", "name_tr": "Kıvılcım", "glow": true},
+    {"type": "round-plate", "x": -3, "z": 3, "y": 13.0, "color": "#2ec4b6", "name": "Spark", "name_tr": "Kıvılcım", "glow": true},
+    {"type": "round-plate", "x": 2, "z": 3, "y": 13.8, "color": "#23893f", "name": "Spark", "name_tr": "Kıvılcım", "glow": true},
+    {"type": "round-plate", "x": 0, "z": -4, "y": 14.6, "color": "#3a86ff", "name": "Spark", "name_tr": "Kıvılcım", "glow": true},
+    {"type": "round-plate", "x": 4, "z": 2, "y": 15.4, "color": "#e63946", "name": "Spark", "name_tr": "Kıvılcım", "glow": true},
+    {"type": "round-plate", "x": -4, "z": 0, "y": 16.2, "color": "#8338ec", "name": "Spark", "name_tr": "Kıvılcım", "glow": true},
+    {"type": "star", "x": -0.5, "z": -0.5, "y": 17.2, "color": "#ffd23f", "name": "Firework burst", "name_tr": "Havai fişek patlaması", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "text": "A firework. Twenty bricks.", "tr": "Bir havai fişek. Yirmi parça."},
+    {"brick": 1, "text": "Launch pad first…", "tr": "Önce fırlatma rampası…"},
+    {"brick": 4, "text": "…red and white stripes…", "tr": "…kırmızı-beyaz çizgiler…"},
+    {"brick": 13, "dur": 4, "text": "Three… two… one…", "tr": "Üç… iki… bir…"},
+    {"finale": 2.2, "text": "Happy New Year!", "tr": "Mutlu yıllar!"}
+  ]
+}
