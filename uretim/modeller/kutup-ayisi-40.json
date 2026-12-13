@@ -1,0 +1,71 @@
+{
+  "slug": "kutup-ayisi-40",
+  "title": "ONLY 40 BRICKS",
+  "title_tr": "SADECE 40 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 20,
+    "d": 10,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 49.7,
+    "height": 18.9,
+    "lookY": 3.1,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 40 parçalık model; bembeyaz kürkü, kalın patileri, siyah burnu ve minik kulaklarıyla buzların üzerinde duran sevimli bir kutup ayısını anlatıyor. Son parça olan balık ayının önüne konduğunda balık parlıyor ve kutup ayısının akşam yemeği hazır oluyor.",
+    "en": "This 40-piece model shows a cute polar bear standing on the ice, with snow-white fur, thick paws, a black nose and tiny ears. When the fish, the very last piece, is placed in front of the bear, it starts to shine and the polar bear's dinner is served."
+  },
+  "bricks": [
+    {"type": "plate", "w": 2, "d": 4, "x": -6, "z": -2, "y": 0, "color": "#bde0fe", "name": "Ice 2×4", "name_tr": "Buz 2×4"},
+    {"type": "brick", "w": 2, "d": 1, "x": -4, "z": -2, "y": 0.0, "color": "#e9ecef", "name": "Paw 2×1", "name_tr": "Pati 2×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": 0, "z": -2, "y": 0.0, "color": "#e9ecef", "name": "Paw 2×1", "name_tr": "Pati 2×1"},
+    {"type": "plate", "w": 2, "d": 4, "x": 5, "z": -2, "y": 0, "color": "#bde0fe", "name": "Ice 2×4", "name_tr": "Buz 2×4"},
+    {"type": "brick", "w": 2, "d": 1, "x": -4, "z": 1, "y": 0.0, "color": "#e9ecef", "name": "Paw 2×1", "name_tr": "Pati 2×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": 0, "z": 1, "y": 0.0, "color": "#e9ecef", "name": "Paw 2×1", "name_tr": "Pati 2×1"},
+    {"type": "brick", "w": 1, "d": 2, "x": -4, "z": -2, "y": 1.2, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -3, "z": -2, "y": 1.2, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -2, "z": -2, "y": 1.2, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -1, "z": -2, "y": 1.2, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 0, "z": -2, "y": 1.2, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 1, "z": -2, "y": 1.2, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": 2, "z": -2, "y": 1.2, "color": "#f4f7fb", "name": "Fur 2×2", "name_tr": "Kürk 2×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -4, "z": 0, "y": 1.2, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -3, "z": 0, "y": 1.2, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -2, "z": 0, "y": 1.2, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -1, "z": 0, "y": 1.2, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 0, "z": 0, "y": 1.2, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 1, "z": 0, "y": 1.2, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": 2, "z": 0, "y": 1.2, "color": "#f4f7fb", "name": "Fur 2×2", "name_tr": "Kürk 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": -4, "z": -2, "y": 2.4, "color": "#f4f7fb", "name": "Fur 2×2", "name_tr": "Kürk 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": -2, "z": -2, "y": 2.4, "color": "#f4f7fb", "name": "Fur 2×2", "name_tr": "Kürk 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": 0, "z": -2, "y": 2.4, "color": "#f4f7fb", "name": "Fur 2×2", "name_tr": "Kürk 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": 2, "z": -2, "y": 2.4, "color": "#f4f7fb", "name": "Fur 2×2", "name_tr": "Kürk 2×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -5, "z": -1, "y": 2.4, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": 4, "z": -1, "y": 2.4, "color": "#1b1b1b", "name": "Nose 1×1", "name_tr": "Burun 1×1"},
+    {"type": "brick", "w": 2, "d": 2, "x": -4, "z": 0, "y": 2.4, "color": "#f4f7fb", "name": "Fur 2×2", "name_tr": "Kürk 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": -2, "z": 0, "y": 2.4, "color": "#f4f7fb", "name": "Fur 2×2", "name_tr": "Kürk 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": 0, "z": 0, "y": 2.4, "color": "#f4f7fb", "name": "Fur 2×2", "name_tr": "Kürk 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": 2, "z": 0, "y": 2.4, "color": "#f4f7fb", "name": "Fur 2×2", "name_tr": "Kürk 2×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": 4, "z": 0, "y": 2.4, "color": "#1b1b1b", "name": "Nose 1×1", "name_tr": "Burun 1×1"},
+    {"type": "brick", "w": 2, "d": 2, "x": -3, "z": -1, "y": 3.6, "color": "#f4f7fb", "name": "Fur 2×2", "name_tr": "Kürk 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": -1, "z": -1, "y": 3.6, "color": "#f4f7fb", "name": "Fur 2×2", "name_tr": "Kürk 2×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 1, "z": -1, "y": 3.6, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": -1, "y": 3.6, "color": "#1b1b1b", "name": "Eye 1×1", "name_tr": "Göz 1×1"},
+    {"type": "brick", "w": 1, "d": 2, "x": 3, "z": -1, "y": 3.6, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": 0, "y": 3.6, "color": "#1b1b1b", "name": "Eye 1×1", "name_tr": "Göz 1×1"},
+    {"type": "plate", "w": 1, "d": 1, "x": 2, "z": -1, "y": 4.8, "color": "#e9ecef", "name": "Ear 1×1", "name_tr": "Kulak 1×1"},
+    {"type": "plate", "w": 1, "d": 1, "x": 2, "z": 0, "y": 4.8, "color": "#e9ecef", "name": "Ear 1×1", "name_tr": "Kulak 1×1"},
+    {"type": "plate", "w": 2, "d": 1, "x": 5, "z": 0, "y": 0.4, "color": "#ff8c1a", "name": "Fish 2×1", "name_tr": "Balık 2×1", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "text": "A polar bear. Forty bricks.", "tr": "Bir kutup ayısı. Kırk parça."},
+    {"brick": 1, "text": "Four big paws…", "tr": "Dört kocaman pati…"},
+    {"brick": 7, "text": "…a fluffy white body…", "tr": "…pofuduk beyaz bir gövde…"},
+    {"brick": 26, "text": "…and a black nose.", "tr": "…ve siyah bir burun."},
+    {"finale": 2.2, "text": "Dinner time!", "tr": "Yemek vakti!"}
+  ]
+}

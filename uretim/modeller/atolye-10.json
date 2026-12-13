@@ -1,0 +1,44 @@
+{
+  "slug": "atolye-10",
+  "title": "10 BRICKS",
+  "title_tr": "10 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 10,
+    "d": 10,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 40.0,
+    "height": 15.2,
+    "lookY": 1.9,
+    "fov": 30
+  },
+  "cameraYatay": {
+    "radius": 28.0,
+    "height": 11.8,
+    "lookY": 1.3,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu videoda Noel Baba'nın atölyesi üç farklı parça bütçesiyle kuruluyor: 10, 100 ve 1.000 parça. 10 parçalık atölye sadece duvar, kapı ve çatıdan oluşurken 1.000 parçalık atölye ışıklı pencereleri, karlı çatısı, çalışan elfleri, oyuncakları, hediye yığınları ve kızağıyla bütün bir Kuzey Kutbu köyüne dönüşüyor.",
+    "en": "In this video Santa's workshop is built with three brick budgets: 10, 100 and 1,000 pieces. The 10-piece workshop is just walls, a door and a roof, while the 1,000-piece one turns into a whole North Pole village with glowing windows, a snowy roof, busy elves, toys, piles of gifts and Santa's sleigh."
+  },
+  "bricks": [
+    {"type": "plate", "w": 4, "d": 4, "x": -2, "z": -2, "y": 0, "color": "#9aa5b1", "name": "Floor 4×4", "name_tr": "Zemin 4×4"},
+    {"type": "brick", "w": 1, "d": 4, "x": -2, "z": -2, "y": 0.4, "color": "#2d6a4f", "name": "Wall 1×4", "name_tr": "Duvar 1×4"},
+    {"type": "brick", "w": 1, "d": 4, "x": 1, "z": -2, "y": 0.4, "color": "#2d6a4f", "name": "Wall 1×4", "name_tr": "Duvar 1×4"},
+    {"type": "brick", "w": 2, "d": 1, "x": -1, "z": -2, "y": 0.4, "color": "#2d6a4f", "name": "Wall 2×1", "name_tr": "Duvar 2×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": -1, "z": 1, "y": 0.4, "color": "#5a3418", "name": "Door 2×1", "name_tr": "Kapı 2×1"},
+    {"type": "plate", "w": 4, "d": 4, "x": -2, "z": -2, "y": 1.6, "color": "#b3261e", "name": "Roof 4×4", "name_tr": "Çatı 4×4"},
+    {"type": "plate", "w": 4, "d": 2, "x": -2, "z": -1, "y": 2.0, "color": "#f4f7fb", "name": "Roof snow 4×2", "name_tr": "Çatı karı 4×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": -2, "y": 2.0, "color": "#7d2e1f", "name": "Chimney 1×1", "name_tr": "Baca 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": 1, "y": 0, "color": "#d62828", "name": "Gift 1×1", "name_tr": "Hediye 1×1"},
+    {"type": "plate", "w": 2, "d": 1, "x": -1, "z": 2, "y": 0, "color": "#ffd23f", "name": "Workshop sign 2×1", "name_tr": "Atölye tabelası 2×1", "glow": true}
+  ],
+  "captions": [
+    {"brick": 1, "dur": 5, "text": "Ten bricks. Walls, a door, a roof… and a tiny sign.", "tr": "On parça. Duvarlar, kapı, çatı… ve minicik bir tabela."},
+    {"finale": 0.4, "dur": 3, "text": "Santa's smallest workshop.", "tr": "Noel Baba'nın en küçük atölyesi."}
+  ]
+}

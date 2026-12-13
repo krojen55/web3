@@ -1,0 +1,55 @@
+{
+  "slug": "celenk-24",
+  "title": "ONLY 24 BRICKS",
+  "title_tr": "SADECE 24 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 14,
+    "d": 10,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 42.0,
+    "height": 16.0,
+    "lookY": 4.3,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 24 parçalık model; iki tonlu yeşil dalları, kırmızı meyveleri ve altındaki kırmızı fiyonkuyla kapıya asılan klasik bir Noel çelengini anlatıyor. Son parça olan altın çan yerine oturduğunda kırmızı meyveler ve çan parlamaya başlıyor.",
+    "en": "This 24-piece model shows a classic Christmas wreath with two-tone green branches, red berries and a red bow at the bottom, just like the ones on front doors. When the golden bell, the very last piece, clicks into place, the berries and the bell start to glow."
+  },
+  "bricks": [
+    {"type": "brick", "w": 4, "d": 1, "x": -2, "z": 0, "y": 0.0, "color": "#d62828", "name": "Bow 4×1", "name_tr": "Fiyonk 4×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -3, "z": 0, "y": 1.2, "color": "#23893f", "name": "Wreath 1×1", "name_tr": "Çelenk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": 0, "y": 1.2, "color": "#1f7a3a", "name": "Wreath 1×1", "name_tr": "Çelenk 1×1"},
+    {"type": "round-plate", "x": -2, "z": 0, "y": 1.2, "color": "#d62828", "name": "Bow loop", "name_tr": "Fiyonk halkası"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": 0, "y": 1.2, "color": "#23893f", "name": "Wreath 1×1", "name_tr": "Çelenk 1×1"},
+    {"type": "round-plate", "x": 1, "z": 0, "y": 1.2, "color": "#d62828", "name": "Bow loop", "name_tr": "Fiyonk halkası"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": 0, "y": 1.2, "color": "#1f7a3a", "name": "Wreath 1×1", "name_tr": "Çelenk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -4, "z": 0, "y": 2.4, "color": "#d62828", "name": "Berry 1×1", "name_tr": "Kırmızı meyve 1×1", "glow": true},
+    {"type": "brick", "w": 1, "d": 1, "x": -3, "z": 0, "y": 2.4, "color": "#1f7a3a", "name": "Wreath 1×1", "name_tr": "Çelenk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": 0, "y": 2.4, "color": "#23893f", "name": "Wreath 1×1", "name_tr": "Çelenk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 3, "z": 0, "y": 2.4, "color": "#d62828", "name": "Berry 1×1", "name_tr": "Kırmızı meyve 1×1", "glow": true},
+    {"type": "brick", "w": 1, "d": 1, "x": -4, "z": 0, "y": 3.6, "color": "#1f7a3a", "name": "Wreath 1×1", "name_tr": "Çelenk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -3, "z": 0, "y": 3.6, "color": "#23893f", "name": "Wreath 1×1", "name_tr": "Çelenk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": 0, "y": 3.6, "color": "#1f7a3a", "name": "Wreath 1×1", "name_tr": "Çelenk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 3, "z": 0, "y": 3.6, "color": "#23893f", "name": "Wreath 1×1", "name_tr": "Çelenk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -3, "z": 0, "y": 4.8, "color": "#1f7a3a", "name": "Wreath 1×1", "name_tr": "Çelenk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": 0, "y": 4.8, "color": "#23893f", "name": "Wreath 1×1", "name_tr": "Çelenk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": 0, "y": 4.8, "color": "#1f7a3a", "name": "Wreath 1×1", "name_tr": "Çelenk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": 0, "y": 4.8, "color": "#23893f", "name": "Wreath 1×1", "name_tr": "Çelenk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": 0, "y": 6.0, "color": "#1f7a3a", "name": "Wreath 1×1", "name_tr": "Çelenk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -1, "z": 0, "y": 6.0, "color": "#23893f", "name": "Wreath 1×1", "name_tr": "Çelenk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": 0, "y": 6.0, "color": "#1f7a3a", "name": "Wreath 1×1", "name_tr": "Çelenk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": 0, "y": 6.0, "color": "#23893f", "name": "Wreath 1×1", "name_tr": "Çelenk 1×1"},
+    {"type": "round-brick", "x": -0.5, "z": 1, "y": 0, "color": "#ffd23f", "name": "Golden bell", "name_tr": "Altın çan", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "text": "A Christmas wreath. Twenty-four bricks.", "tr": "Bir Noel çelengi. Yirmi dört parça."},
+    {"brick": 1, "text": "A bow at the bottom…", "tr": "Altta bir fiyonk…"},
+    {"brick": 5, "text": "…a ring of green…", "tr": "…yeşil bir halka…"},
+    {"brick": 8, "text": "…and a few red berries.", "tr": "…ve birkaç kırmızı meyve."},
+    {"finale": 2.2, "text": "Ready for the front door.", "tr": "Kapıya asılmaya hazır."}
+  ]
+}

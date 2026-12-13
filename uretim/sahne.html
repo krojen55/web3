@@ -183,7 +183,8 @@ const H = { brick: 1.2, plate: 0.4, 'round-plate': 0.4, 'round-brick': 1.2 };
 const geoCache = new Map();
 const cached = (key, make) => geoCache.get(key) ?? (geoCache.set(key, make()), geoCache.get(key));
 
-function mat(color) {
+function mat(color, glass = false) {
+  if (glass) return new THREE.MeshStandardMaterial({ color, roughness: 0.05, metalness: 0.0, transparent: true, opacity: 0.28, depthWrite: false, emissive: new THREE.Color(color), emissiveIntensity: 0 });
   return new THREE.MeshStandardMaterial({ color, roughness: 0.32, metalness: 0.0, emissive: new THREE.Color(color), emissiveIntensity: 0 });
 }
 function addStud(g, m, x, y, z) {
@@ -204,7 +205,7 @@ function addStud(g, m, x, y, z) {
 // Parçalar — her grubun orijini parçanın alt-orta noktası (ezilme animasyonu için)
 const pieces = all.map((b, i) => {
   const g = new THREE.Group();
-  const m = mat(b.color);
+  const m = mat(b.color, b.glass);
   const w = b.w ?? 1, d = b.d ?? 1;
   if (b.type === 'brick' || b.type === 'plate') {
     const h = H[b.type];
@@ -228,7 +229,7 @@ const pieces = all.map((b, i) => {
     });
     const st = new THREE.Mesh(geo, m); st.position.y = 0.95; g.add(st);
   }
-  g.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
+  g.traverse(o => { if (o.isMesh) { o.castShadow = !b.glass; o.receiveShadow = true; } });
   g.userData = { home: new THREE.Vector3(b.x + w / 2 + b.ox, b.y, b.z + d / 2 + b.oz), mat: m, b, i };
   scene.add(g);
   return g;

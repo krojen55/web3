@@ -1,0 +1,61 @@
+{
+  "slug": "findikkiran-30",
+  "title": "ONLY 30 BRICKS",
+  "title_tr": "SADECE 30 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 12,
+    "d": 8,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 60.0,
+    "height": 22.8,
+    "lookY": 7.2,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 30 parçalık model; siyah çizmeleri, beyaz pantolonu, altın düğmeli kırmızı ceketi, beyaz sakalı ve uzun siyah şapkasıyla klasik bir Noel fındıkkıran askerini anlatıyor. Son parça olan kırmızı tüy süs şapkanın tepesine takıldığında düğmeler ve tüy parlıyor.",
+    "en": "This 30-piece model shows a classic Christmas nutcracker soldier with black boots, white trousers, a red jacket with golden buttons, a white beard and a tall black hat. When the red plume, the very last piece, is added on top of the hat, the buttons and the plume start to glow."
+  },
+  "bricks": [
+    {"type": "brick", "w": 1, "d": 2, "x": -1, "z": -1, "y": 0.0, "color": "#1b1b1b", "name": "Boot 1×2", "name_tr": "Çizme 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 1, "z": -1, "y": 0.0, "color": "#1b1b1b", "name": "Boot 1×2", "name_tr": "Çizme 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -2, "z": -1, "y": 1.2, "color": "#f1c27d", "name": "Hand 1×2", "name_tr": "El 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -1, "z": -1, "y": 1.2, "color": "#f4f7fb", "name": "Trousers 1×2", "name_tr": "Pantolon 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 1, "z": -1, "y": 1.2, "color": "#f4f7fb", "name": "Trousers 1×2", "name_tr": "Pantolon 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 2, "z": -1, "y": 1.2, "color": "#f1c27d", "name": "Hand 1×2", "name_tr": "El 1×2"},
+    {"type": "brick", "w": 4, "d": 1, "x": -2, "z": -1, "y": 2.4, "color": "#d62828", "name": "Jacket 4×1", "name_tr": "Ceket 4×1"},
+    {"type": "brick", "w": 1, "d": 2, "x": 2, "z": -1, "y": 2.4, "color": "#d62828", "name": "Jacket 1×2", "name_tr": "Ceket 1×2"},
+    {"type": "brick", "w": 2, "d": 1, "x": -2, "z": 0, "y": 2.4, "color": "#d62828", "name": "Jacket 2×1", "name_tr": "Ceket 2×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": 0, "y": 2.4, "color": "#ffd23f", "name": "Gold button 1×1", "name_tr": "Altın düğme 1×1", "glow": true},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": 0, "y": 2.4, "color": "#d62828", "name": "Jacket 1×1", "name_tr": "Ceket 1×1"},
+    {"type": "brick", "w": 2, "d": 2, "x": -2, "z": -1, "y": 3.6, "color": "#d62828", "name": "Jacket 2×2", "name_tr": "Ceket 2×2"},
+    {"type": "brick", "w": 3, "d": 1, "x": 0, "z": -1, "y": 3.6, "color": "#d62828", "name": "Jacket 3×1", "name_tr": "Ceket 3×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": 0, "y": 3.6, "color": "#ffd23f", "name": "Gold button 1×1", "name_tr": "Altın düğme 1×1", "glow": true},
+    {"type": "brick", "w": 2, "d": 1, "x": 1, "z": 0, "y": 3.6, "color": "#d62828", "name": "Jacket 2×1", "name_tr": "Ceket 2×1"},
+    {"type": "plate", "w": 4, "d": 2, "x": -2, "z": -1, "y": 4.8, "color": "#ffd23f", "name": "Gold trim 4×2", "name_tr": "Altın şerit 4×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": 2, "z": -1, "y": 4.8, "color": "#ffd23f", "name": "Gold trim 1×2", "name_tr": "Altın şerit 1×2"},
+    {"type": "brick", "w": 3, "d": 1, "x": -1, "z": -1, "y": 5.2, "color": "#f1c27d", "name": "Face 3×1", "name_tr": "Yüz 3×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -1, "z": 0, "y": 5.2, "color": "#f4f7fb", "name": "Beard 1×1", "name_tr": "Sakal 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": 0, "y": 5.2, "color": "#1b1b1b", "name": "Mouth 1×1", "name_tr": "Ağız 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": 0, "y": 5.2, "color": "#f4f7fb", "name": "Beard 1×1", "name_tr": "Sakal 1×1"},
+    {"type": "brick", "w": 3, "d": 1, "x": -1, "z": -1, "y": 6.4, "color": "#f1c27d", "name": "Face 3×1", "name_tr": "Yüz 3×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -1, "z": 0, "y": 6.4, "color": "#1b1b1b", "name": "Eye 1×1", "name_tr": "Göz 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": 0, "y": 6.4, "color": "#f1c27d", "name": "Face 1×1", "name_tr": "Yüz 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": 0, "y": 6.4, "color": "#1b1b1b", "name": "Eye 1×1", "name_tr": "Göz 1×1"},
+    {"type": "plate", "w": 3, "d": 2, "x": -1, "z": -1, "y": 7.6, "color": "#3a86ff", "name": "Hat band 3×2", "name_tr": "Şapka bandı 3×2"},
+    {"type": "brick", "w": 3, "d": 2, "x": -1, "z": -1, "y": 8.0, "color": "#1b1b1b", "name": "Tall hat 3×2", "name_tr": "Uzun şapka 3×2"},
+    {"type": "brick", "w": 3, "d": 2, "x": -1, "z": -1, "y": 9.2, "color": "#1b1b1b", "name": "Tall hat 3×2", "name_tr": "Uzun şapka 3×2"},
+    {"type": "plate", "w": 3, "d": 2, "x": -1, "z": -1, "y": 10.4, "color": "#ffd23f", "name": "Gold trim 3×2", "name_tr": "Altın şerit 3×2"},
+    {"type": "round-brick", "x": 0, "z": -1, "y": 10.8, "color": "#d62828", "name": "Plume", "name_tr": "Tüy süs", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "text": "A nutcracker soldier. Thirty bricks.", "tr": "Bir fındıkkıran asker. Otuz parça."},
+    {"brick": 1, "text": "Boots and white trousers…", "tr": "Çizmeler ve beyaz pantolon…"},
+    {"brick": 7, "dur": 4, "text": "…a red jacket with gold buttons…", "tr": "…altın düğmeli kırmızı bir ceket…"},
+    {"brick": 27, "text": "…and a very tall hat.", "tr": "…ve upuzun bir şapka."},
+    {"finale": 2.2, "text": "Standing guard for Christmas.", "tr": "Noel için nöbette."}
+  ]
+}

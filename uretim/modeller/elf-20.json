@@ -1,0 +1,51 @@
+{
+  "slug": "elf-20",
+  "title": "ONLY 20 BRICKS",
+  "title_tr": "SADECE 20 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 12,
+    "d": 8,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 44.0,
+    "height": 16.7,
+    "lookY": 4.6,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 20 parçalık model; yeşil ayakkabıları, çizgili bacakları, yeşil tuniği, sivri kulakları ve kırmızı kenarlı şapkasıyla Noel Baba'nın atölyesinde çalışan neşeli bir elfi anlatıyor. Son parça olan şapkanın çıngırağı takıldığında çıngırak parlıyor ve elf işe koyulmaya hazır oluyor.",
+    "en": "This 20-piece model shows a cheerful elf from Santa's workshop, with green shoes, striped legs, a green tunic, pointy ears and a hat with a red brim. When the little bell on the hat, the very last piece, is added, it starts to glow and the elf is ready to get to work."
+  },
+  "bricks": [
+    {"type": "plate", "w": 1, "d": 2, "x": -1, "z": -1, "y": 0, "color": "#23893f", "name": "Shoe 1×2", "name_tr": "Ayakkabı 1×2"},
+    {"type": "plate", "w": 1, "d": 2, "x": 1, "z": -1, "y": 0, "color": "#23893f", "name": "Shoe 1×2", "name_tr": "Ayakkabı 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -1, "z": -1, "y": 0.4, "color": "#d62828", "name": "Striped leg 1×2", "name_tr": "Çizgili bacak 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 1, "z": -1, "y": 0.4, "color": "#f4f7fb", "name": "Striped leg 1×2", "name_tr": "Çizgili bacak 1×2"},
+    {"type": "plate", "w": 3, "d": 2, "x": -1, "z": -1, "y": 1.6, "color": "#1b1b1b", "name": "Belt 3×2", "name_tr": "Kemer 3×2"},
+    {"type": "brick", "w": 3, "d": 2, "x": -1, "z": -1, "y": 2.0, "color": "#23893f", "name": "Tunic 3×2", "name_tr": "Tunik 3×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": 0, "y": 2.0, "color": "#23893f", "name": "Arm 1×1", "name_tr": "Kol 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": 0, "y": 2.0, "color": "#23893f", "name": "Arm 1×1", "name_tr": "Kol 1×1"},
+    {"type": "brick", "w": 3, "d": 1, "x": -1, "z": -1, "y": 3.2, "color": "#f1c27d", "name": "Head 3×1", "name_tr": "Kafa 3×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -1, "z": 0, "y": 3.2, "color": "#1b1b1b", "name": "Eye 1×1", "name_tr": "Göz 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": 0, "y": 3.2, "color": "#ffb4a2", "name": "Nose 1×1", "name_tr": "Burun 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": 0, "y": 3.2, "color": "#1b1b1b", "name": "Eye 1×1", "name_tr": "Göz 1×1"},
+    {"type": "round-plate", "x": -2, "z": 0, "y": 3.2, "color": "#f1c27d", "name": "Hand", "name_tr": "El"},
+    {"type": "round-plate", "x": 2, "z": 0, "y": 3.2, "color": "#f1c27d", "name": "Hand", "name_tr": "El"},
+    {"type": "plate", "w": 1, "d": 1, "x": -2, "z": -1, "y": 3.2, "color": "#f1c27d", "name": "Pointy ear 1×1", "name_tr": "Sivri kulak 1×1"},
+    {"type": "plate", "w": 1, "d": 1, "x": 2, "z": -1, "y": 3.2, "color": "#f1c27d", "name": "Pointy ear 1×1", "name_tr": "Sivri kulak 1×1"},
+    {"type": "plate", "w": 3, "d": 2, "x": -1, "z": -1, "y": 4.4, "color": "#d62828", "name": "Hat brim 3×2", "name_tr": "Şapka kenarı 3×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 0, "z": -1, "y": 4.8, "color": "#23893f", "name": "Hat 1×2", "name_tr": "Şapka 1×2"},
+    {"type": "round-brick", "x": 0, "z": -1, "y": 6.0, "color": "#23893f", "name": "Hat tip", "name_tr": "Şapka ucu"},
+    {"type": "round-plate", "x": 0, "z": -1, "y": 7.2, "color": "#ffd23f", "name": "Bell", "name_tr": "Çıngırak", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "text": "One of Santa's elves. Twenty bricks.", "tr": "Noel Baba'nın elflerinden biri. Yirmi parça."},
+    {"brick": 3, "text": "Striped legs, of course.", "tr": "Çizgili bacaklar, tabii ki."},
+    {"brick": 9, "text": "A happy face…", "tr": "Mutlu bir yüz…"},
+    {"brick": 15, "text": "…and pointy ears.", "tr": "…ve sivri kulaklar."},
+    {"finale": 2.2, "text": "Back to work!", "tr": "Hadi işbaşına!"}
+  ]
+}

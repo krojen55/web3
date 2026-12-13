@@ -1,0 +1,71 @@
+{
+  "slug": "zencefil-ev-40",
+  "title": "ONLY 40 BRICKS",
+  "title_tr": "SADECE 40 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 14,
+    "d": 14,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 40.0,
+    "height": 15.2,
+    "lookY": 4.6,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 40 parçalık model; zencefilli kurabiye duvarları, beyaz kremalı kenarları, ışıklı pencereleri ve renkli şekerlemelerle süslü çatısıyla küçük bir Noel kurabiye evini anlatıyor. Son parça olan kırmızı tepe şekeri yerine oturduğunda pencereler ışıl ışıl yanıyor ve ev yemeye kıyılmayacak kadar tatlı görünüyor.",
+    "en": "This 40-piece model shows a small Christmas gingerbread house with cookie walls, white icing edges, glowing windows and a roof decorated with colorful gumdrops. When the red candy top, the very last piece, clicks into place, the windows light up and the house looks too sweet to eat."
+  },
+  "bricks": [
+    {"type": "brick", "w": 4, "d": 1, "x": -3, "z": -2, "y": 0.0, "color": "#b5651d", "name": "Gingerbread wall 4×1", "name_tr": "Zencefil duvar 4×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": 1, "z": -2, "y": 0.0, "color": "#b5651d", "name": "Gingerbread wall 2×1", "name_tr": "Zencefil duvar 2×1"},
+    {"type": "brick", "w": 1, "d": 4, "x": -3, "z": -1, "y": 0.0, "color": "#b5651d", "name": "Gingerbread wall 1×4", "name_tr": "Zencefil duvar 1×4"},
+    {"type": "brick", "w": 1, "d": 4, "x": 2, "z": -1, "y": 0.0, "color": "#b5651d", "name": "Gingerbread wall 1×4", "name_tr": "Zencefil duvar 1×4"},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": 2, "y": 0.0, "color": "#b5651d", "name": "Gingerbread wall 1×1", "name_tr": "Zencefil duvar 1×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": -1, "z": 2, "y": 0.0, "color": "#5a3418", "name": "Door 2×1", "name_tr": "Kapı 2×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": 2, "y": 0.0, "color": "#b5651d", "name": "Gingerbread wall 1×1", "name_tr": "Zencefil duvar 1×1"},
+    {"type": "brick", "w": 4, "d": 1, "x": -3, "z": -2, "y": 1.2, "color": "#b5651d", "name": "Gingerbread wall 4×1", "name_tr": "Zencefil duvar 4×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": 1, "z": -2, "y": 1.2, "color": "#b5651d", "name": "Gingerbread wall 2×1", "name_tr": "Zencefil duvar 2×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -3, "z": -1, "y": 1.2, "color": "#ffd23f", "name": "Window 1×1", "name_tr": "Pencere 1×1", "glow": true},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": -1, "y": 1.2, "color": "#ffd23f", "name": "Window 1×1", "name_tr": "Pencere 1×1", "glow": true},
+    {"type": "brick", "w": 1, "d": 1, "x": -3, "z": 0, "y": 1.2, "color": "#b5651d", "name": "Gingerbread wall 1×1", "name_tr": "Zencefil duvar 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": 0, "y": 1.2, "color": "#b5651d", "name": "Gingerbread wall 1×1", "name_tr": "Zencefil duvar 1×1"},
+    {"type": "brick", "w": 1, "d": 2, "x": -3, "z": 1, "y": 1.2, "color": "#ffd23f", "name": "Window 1×2", "name_tr": "Pencere 1×2", "glow": true},
+    {"type": "brick", "w": 1, "d": 2, "x": 2, "z": 1, "y": 1.2, "color": "#ffd23f", "name": "Window 1×2", "name_tr": "Pencere 1×2", "glow": true},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": 2, "y": 1.2, "color": "#b5651d", "name": "Gingerbread wall 1×1", "name_tr": "Zencefil duvar 1×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": -1, "z": 2, "y": 1.2, "color": "#5a3418", "name": "Door 2×1", "name_tr": "Kapı 2×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": 2, "y": 1.2, "color": "#b5651d", "name": "Gingerbread wall 1×1", "name_tr": "Zencefil duvar 1×1"},
+    {"type": "plate", "w": 4, "d": 1, "x": -3, "z": -2, "y": 2.4, "color": "#f4f7fb", "name": "Icing 4×1", "name_tr": "Krema 4×1"},
+    {"type": "plate", "w": 2, "d": 1, "x": 1, "z": -2, "y": 2.4, "color": "#f4f7fb", "name": "Icing 2×1", "name_tr": "Krema 2×1"},
+    {"type": "plate", "w": 1, "d": 4, "x": -3, "z": -1, "y": 2.4, "color": "#f4f7fb", "name": "Icing 1×4", "name_tr": "Krema 1×4"},
+    {"type": "plate", "w": 1, "d": 4, "x": 2, "z": -1, "y": 2.4, "color": "#f4f7fb", "name": "Icing 1×4", "name_tr": "Krema 1×4"},
+    {"type": "plate", "w": 4, "d": 1, "x": -2, "z": 2, "y": 2.4, "color": "#f4f7fb", "name": "Icing 4×1", "name_tr": "Krema 4×1"},
+    {"type": "brick", "w": 4, "d": 1, "x": -4, "z": -3, "y": 2.8, "color": "#7b3f12", "name": "Roof 4×1", "name_tr": "Çatı 4×1"},
+    {"type": "brick", "w": 4, "d": 1, "x": 0, "z": -3, "y": 2.8, "color": "#7b3f12", "name": "Roof 4×1", "name_tr": "Çatı 4×1"},
+    {"type": "brick", "w": 8, "d": 1, "x": -4, "z": -2, "y": 2.8, "color": "#7b3f12", "name": "Roof 8×1", "name_tr": "Çatı 8×1"},
+    {"type": "brick", "w": 1, "d": 3, "x": -3, "z": -1, "y": 2.8, "color": "#b5651d", "name": "Gingerbread wall 1×3", "name_tr": "Zencefil duvar 1×3"},
+    {"type": "brick", "w": 1, "d": 3, "x": 2, "z": -1, "y": 2.8, "color": "#b5651d", "name": "Gingerbread wall 1×3", "name_tr": "Zencefil duvar 1×3"},
+    {"type": "brick", "w": 8, "d": 1, "x": -4, "z": 2, "y": 2.8, "color": "#7b3f12", "name": "Roof 8×1", "name_tr": "Çatı 8×1"},
+    {"type": "brick", "w": 8, "d": 1, "x": -4, "z": 3, "y": 2.8, "color": "#7b3f12", "name": "Roof 8×1", "name_tr": "Çatı 8×1"},
+    {"type": "round-plate", "x": -3, "z": -3, "y": 4.0, "color": "#d62828", "name": "Gumdrop", "name_tr": "Şekerleme"},
+    {"type": "round-plate", "x": 2, "z": -3, "y": 4.0, "color": "#23893f", "name": "Gumdrop", "name_tr": "Şekerleme"},
+    {"type": "brick", "w": 8, "d": 1, "x": -4, "z": -1, "y": 4.0, "color": "#7b3f12", "name": "Roof 8×1", "name_tr": "Çatı 8×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -3, "z": 0, "y": 4.0, "color": "#b5651d", "name": "Gingerbread wall 1×1", "name_tr": "Zencefil duvar 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": 0, "y": 4.0, "color": "#b5651d", "name": "Gingerbread wall 1×1", "name_tr": "Zencefil duvar 1×1"},
+    {"type": "brick", "w": 8, "d": 1, "x": -4, "z": 1, "y": 4.0, "color": "#7b3f12", "name": "Roof 8×1", "name_tr": "Çatı 8×1"},
+    {"type": "round-plate", "x": -2, "z": 3, "y": 4.0, "color": "#ff8fab", "name": "Gumdrop", "name_tr": "Şekerleme"},
+    {"type": "round-plate", "x": 1, "z": 3, "y": 4.0, "color": "#d62828", "name": "Gumdrop", "name_tr": "Şekerleme"},
+    {"type": "brick", "w": 8, "d": 1, "x": -4, "z": 0, "y": 5.2, "color": "#7b3f12", "name": "Roof 8×1", "name_tr": "Çatı 8×1"},
+    {"type": "round-brick", "x": 0, "z": 0, "y": 6.4, "color": "#e63946", "name": "Candy top", "name_tr": "Tepe şekeri", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "text": "A gingerbread house. Forty bricks.", "tr": "Zencefilli kurabiye ev. Kırk parça."},
+    {"brick": 1, "text": "Cookie walls first…", "tr": "Önce kurabiye duvarlar…"},
+    {"brick": 19, "text": "…a line of icing…", "tr": "…bir sıra krema…"},
+    {"brick": 24, "dur": 4, "text": "…and a sweet roof with gumdrops.", "tr": "…ve şekerlemeli tatlı bir çatı."},
+    {"finale": 2.2, "text": "Would you eat it?", "tr": "Sen olsan yer miydin?"}
+  ]
+}

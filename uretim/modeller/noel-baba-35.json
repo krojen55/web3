@@ -1,0 +1,66 @@
+{
+  "slug": "noel-baba-35",
+  "title": "ONLY 35 BRICKS",
+  "title_tr": "SADECE 35 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 14,
+    "d": 8,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 60.0,
+    "height": 22.8,
+    "lookY": 7.2,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 35 parçalık model; siyah çizmeleri, altın tokalı kemeri, beyaz kürklü kırmızı kıyafeti ve gür sakalıyla Noel Baba'yı anlatıyor. Son parça olan şapkanın ponponu takıldığında ponpon parlıyor ve Noel Baba hediye dağıtmaya hazır hale geliyor.",
+    "en": "This 35-piece model shows Santa Claus with black boots, a belt with a golden buckle, a red suit with white fur and a big beard. When the pompom on his hat, the very last piece, is added, it starts to glow and Santa is ready to deliver the gifts."
+  },
+  "bricks": [
+    {"type": "brick", "w": 2, "d": 2, "x": -2, "z": -1, "y": 0.0, "color": "#1b1b1b", "name": "Boot 2×2", "name_tr": "Çizme 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": 1, "z": -1, "y": 0.0, "color": "#1b1b1b", "name": "Boot 2×2", "name_tr": "Çizme 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": -2, "z": -1, "y": 1.2, "color": "#d62828", "name": "Red suit 2×2", "name_tr": "Kırmızı kıyafet 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": 1, "z": -1, "y": 1.2, "color": "#d62828", "name": "Red suit 2×2", "name_tr": "Kırmızı kıyafet 2×2"},
+    {"type": "plate", "w": 4, "d": 1, "x": -2, "z": -1, "y": 2.4, "color": "#1b1b1b", "name": "Belt 4×1", "name_tr": "Kemer 4×1"},
+    {"type": "plate", "w": 1, "d": 2, "x": 2, "z": -1, "y": 2.4, "color": "#1b1b1b", "name": "Belt 1×2", "name_tr": "Kemer 1×2"},
+    {"type": "plate", "w": 2, "d": 1, "x": -2, "z": 0, "y": 2.4, "color": "#1b1b1b", "name": "Belt 2×1", "name_tr": "Kemer 2×1"},
+    {"type": "plate", "w": 1, "d": 1, "x": 0, "z": 0, "y": 2.4, "color": "#ffd23f", "name": "Buckle 1×1", "name_tr": "Toka 1×1", "glow": true},
+    {"type": "plate", "w": 1, "d": 1, "x": 1, "z": 0, "y": 2.4, "color": "#1b1b1b", "name": "Belt 1×1", "name_tr": "Kemer 1×1"},
+    {"type": "brick", "w": 2, "d": 2, "x": -2, "z": -1, "y": 2.8, "color": "#d62828", "name": "Red suit 2×2", "name_tr": "Kırmızı kıyafet 2×2"},
+    {"type": "brick", "w": 3, "d": 1, "x": 0, "z": -1, "y": 2.8, "color": "#d62828", "name": "Red suit 3×1", "name_tr": "Kırmızı kıyafet 3×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": 0, "y": 2.8, "color": "#f4f7fb", "name": "White fur 1×1", "name_tr": "Beyaz kürk 1×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": 1, "z": 0, "y": 2.8, "color": "#d62828", "name": "Red suit 2×1", "name_tr": "Kırmızı kıyafet 2×1"},
+    {"type": "brick", "w": 1, "d": 2, "x": -3, "z": -1, "y": 4.0, "color": "#1b1b1b", "name": "Mitten 1×2", "name_tr": "Eldiven 1×2"},
+    {"type": "brick", "w": 4, "d": 1, "x": -2, "z": -1, "y": 4.0, "color": "#d62828", "name": "Red suit 4×1", "name_tr": "Kırmızı kıyafet 4×1"},
+    {"type": "brick", "w": 1, "d": 2, "x": 2, "z": -1, "y": 4.0, "color": "#d62828", "name": "Red suit 1×2", "name_tr": "Kırmızı kıyafet 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 3, "z": -1, "y": 4.0, "color": "#1b1b1b", "name": "Mitten 1×2", "name_tr": "Eldiven 1×2"},
+    {"type": "brick", "w": 2, "d": 1, "x": -2, "z": 0, "y": 4.0, "color": "#d62828", "name": "Red suit 2×1", "name_tr": "Kırmızı kıyafet 2×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": 0, "y": 4.0, "color": "#f4f7fb", "name": "White fur 1×1", "name_tr": "Beyaz kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": 0, "y": 4.0, "color": "#d62828", "name": "Red suit 1×1", "name_tr": "Kırmızı kıyafet 1×1"},
+    {"type": "brick", "w": 1, "d": 2, "x": -3, "z": -1, "y": 5.2, "color": "#d62828", "name": "Red suit 1×2", "name_tr": "Kırmızı kıyafet 1×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": -2, "z": -1, "y": 5.2, "color": "#d62828", "name": "Red suit 2×2", "name_tr": "Kırmızı kıyafet 2×2"},
+    {"type": "brick", "w": 4, "d": 1, "x": 0, "z": -1, "y": 5.2, "color": "#d62828", "name": "Red suit 4×1", "name_tr": "Kırmızı kıyafet 4×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": 0, "y": 5.2, "color": "#f4f7fb", "name": "White fur 1×1", "name_tr": "Beyaz kürk 1×1"},
+    {"type": "brick", "w": 3, "d": 1, "x": 1, "z": 0, "y": 5.2, "color": "#d62828", "name": "Red suit 3×1", "name_tr": "Kırmızı kıyafet 3×1"},
+    {"type": "brick", "w": 3, "d": 1, "x": -1, "z": -1, "y": 6.4, "color": "#f1c27d", "name": "Face 3×1", "name_tr": "Yüz 3×1"},
+    {"type": "brick", "w": 3, "d": 1, "x": -1, "z": 0, "y": 6.4, "color": "#f4f7fb", "name": "Beard 3×1", "name_tr": "Sakal 3×1"},
+    {"type": "brick", "w": 3, "d": 1, "x": -1, "z": -1, "y": 7.6, "color": "#f1c27d", "name": "Face 3×1", "name_tr": "Yüz 3×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -1, "z": 0, "y": 7.6, "color": "#1b1b1b", "name": "Eye 1×1", "name_tr": "Göz 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": 0, "y": 7.6, "color": "#f1c27d", "name": "Face 1×1", "name_tr": "Yüz 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": 0, "y": 7.6, "color": "#1b1b1b", "name": "Eye 1×1", "name_tr": "Göz 1×1"},
+    {"type": "plate", "w": 3, "d": 2, "x": -1, "z": -1, "y": 8.8, "color": "#f4f7fb", "name": "Hat trim 3×2", "name_tr": "Şapka kenarı 3×2"},
+    {"type": "brick", "w": 3, "d": 2, "x": -1, "z": -1, "y": 9.2, "color": "#d62828", "name": "Hat 3×2", "name_tr": "Şapka 3×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": -1, "y": 10.4, "color": "#d62828", "name": "Hat 1×1", "name_tr": "Şapka 1×1"},
+    {"type": "round-plate", "x": 0, "z": -1, "y": 11.6, "color": "#f4f7fb", "name": "Pompom", "name_tr": "Ponpon", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "text": "Santa Claus. Thirty-five bricks.", "tr": "Noel Baba. Otuz beş parça."},
+    {"brick": 1, "text": "Boots first…", "tr": "Önce çizmeler…"},
+    {"brick": 8, "text": "…a golden buckle…", "tr": "…altın bir toka…"},
+    {"brick": 27, "dur": 4, "text": "…and the most important part: the beard.", "tr": "…ve en önemli kısım: sakal."},
+    {"finale": 2.2, "text": "Ho ho ho!", "tr": "Ho ho ho!"}
+  ]
+}
