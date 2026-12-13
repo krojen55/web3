@@ -48,6 +48,23 @@ HAFTALAR = {
         ("Paz 03.01", "17.00", "tahmin-donmus-gol-100", "Guess The Bricks: Frozen Lake"),
         ("Paz 03.01", "02.00", "tilki-5-50-500", "Fox: 5 vs 50 vs 500 Bricks"),
     ],
+    "hafta3": [
+        ("Pzt 04.01", "17.00", "kutup-tilkisi-35", "An Arctic Fox With 35 Bricks"),
+        ("Pzt 04.01", "02.00", "kar-treni-54", "Can I Build a Snow Train Engine Under 60 Bricks?"),
+        ("Sal 05.01", "17.00", "deniz-feneri-10-100-1000", "Lighthouse: 10 vs 100 vs 1,000 Bricks"),
+        ("Sal 05.01", "02.00", "husky-30", "A Husky With 30 Bricks"),
+        ("Car 06.01", "17.00", "buz-satosu-10-100-1000", "Ice Castle: 10 vs 100 vs 1,000 Bricks"),
+        ("Car 06.01", "20.00", "buz-uzun", "Building an Ice Castle: 10 vs 100 vs 1,000 Bricks (Uzun Video)"),
+        ("Car 06.01", "02.00", "tahmin-buz-kapisi-96", "Guess The Bricks: Ice Castle Gate"),
+        ("Per 07.01", "17.00", "telesiyej-40", "A Ski Lift With 40 Bricks"),
+        ("Per 07.01", "02.00", "kar-tanesi-6-60-600", "Snowflake: 6 vs 60 vs 600 Bricks"),
+        ("Cum 08.01", "17.00", "mors-30", "A Walrus With 30 Bricks"),
+        ("Cum 08.01", "02.00", "kar-motoru-46", "Can I Build a Snowmobile Under 50 Bricks?"),
+        ("Cmt 09.01", "17.00", "tahmin-dag-evi-135", "Guess The Bricks: Mountain Cabin"),
+        ("Cmt 09.01", "02.00", "fok-20", "A Seal With Only 20 Bricks"),
+        ("Paz 10.01", "17.00", "balon-5-50-500", "Hot Air Balloon: 5 vs 50 vs 500 Bricks"),
+        ("Paz 10.01", "02.00", "eldiven-16", "Mittens With Only 16 Bricks"),
+    ],
 }
 
 

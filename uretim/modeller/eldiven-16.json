@@ -1,0 +1,47 @@
+{
+  "slug": "eldiven-16",
+  "title": "ONLY 16 BRICKS",
+  "title_tr": "SADECE 16 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 16,
+    "d": 8,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 40.0,
+    "height": 15.2,
+    "lookY": 3.8,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 16 parçalık model; beyaz bilekli bir kırmızı ve bir mavi eldiveni, üstlerindeki kar tanelerini ve ikisini birbirine bağlayan ipi anlatıyor. Son parça olan sıcak ışıltı yerine oturduğunda eldivenler parlıyor ve soğuk kış gününe hazır hale geliyor.",
+    "en": "This 16-piece model shows a red mitten and a blue mitten with white cuffs, snowflakes on top and a string that ties them together. When the warm glow, the very last piece, is added, the mittens light up and they're ready for a cold winter day."
+  },
+  "bricks": [
+    {"type": "plate", "w": 3, "d": 1, "x": -4, "z": 0, "y": 0, "color": "#f4f7fb", "name": "Cuff 3×1", "name_tr": "Bilek 3×1"},
+    {"type": "brick", "w": 3, "d": 1, "x": -4, "z": 0, "y": 0.4, "color": "#e63946", "name": "Mitten 3×1", "name_tr": "Eldiven 3×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -1, "z": 0, "y": 1.6, "color": "#e63946", "name": "Thumb 1×1", "name_tr": "Başparmak 1×1"},
+    {"type": "brick", "w": 3, "d": 1, "x": -4, "z": 0, "y": 1.6, "color": "#e63946", "name": "Mitten 3×1", "name_tr": "Eldiven 3×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": -4, "z": 0, "y": 2.8, "color": "#e63946", "name": "Mitten top 2×1", "name_tr": "Eldiven ucu 2×1"},
+    {"type": "round-plate", "x": -3, "z": -1, "y": 1.6, "color": "#f4f7fb", "name": "Snowflake", "name_tr": "Kar tanesi"},
+    {"type": "plate", "w": 3, "d": 1, "x": 2, "z": 0, "y": 0, "color": "#f4f7fb", "name": "Cuff 3×1", "name_tr": "Bilek 3×1"},
+    {"type": "brick", "w": 3, "d": 1, "x": 2, "z": 0, "y": 0.4, "color": "#3a86ff", "name": "Mitten 3×1", "name_tr": "Eldiven 3×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": 0, "y": 1.6, "color": "#3a86ff", "name": "Thumb 1×1", "name_tr": "Başparmak 1×1"},
+    {"type": "brick", "w": 3, "d": 1, "x": 2, "z": 0, "y": 1.6, "color": "#3a86ff", "name": "Mitten 3×1", "name_tr": "Eldiven 3×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": 3, "z": 0, "y": 2.8, "color": "#3a86ff", "name": "Mitten top 2×1", "name_tr": "Eldiven ucu 2×1"},
+    {"type": "round-plate", "x": 3, "z": -1, "y": 1.6, "color": "#f4f7fb", "name": "Snowflake", "name_tr": "Kar tanesi"},
+    {"type": "plate", "w": 3, "d": 1, "x": -1, "z": 0, "y": 0, "color": "#f4f7fb", "name": "String 3×1", "name_tr": "İp 3×1"},
+    {"type": "round-plate", "x": 0, "z": 0, "y": 0.4, "color": "#ffd23f", "name": "String knot", "name_tr": "İp düğümü"},
+    {"type": "round-plate", "x": -3, "z": -1, "y": 0.4, "color": "#ff8fab", "name": "Heart patch", "name_tr": "Kalp yaması"},
+    {"type": "star", "x": -0.5, "z": 0, "y": 4.4, "color": "#ffd23f", "name": "Warm glow", "name_tr": "Sıcak ışıltı", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "text": "Mittens. Only sixteen bricks.", "tr": "Eldivenler. Sadece on altı parça."},
+    {"brick": 2, "text": "Red on the left…", "tr": "Solda kırmızı…"},
+    {"brick": 8, "text": "…blue on the right…", "tr": "…sağda mavi…"},
+    {"brick": 13, "dur": 4, "text": "…and a string so you never lose one.", "tr": "…ve hiç kaybolmasın diye bir ip."},
+    {"finale": 2.2, "text": "Warm hands!", "tr": "Eller sıcacık!"}
+  ]
+}

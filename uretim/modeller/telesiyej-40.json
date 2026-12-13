@@ -1,0 +1,71 @@
+{
+  "slug": "telesiyej-40",
+  "title": "ONLY 40 BRICKS",
+  "title_tr": "SADECE 40 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 26,
+    "d": 18,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 74.5,
+    "height": 28.3,
+    "lookY": 5.0,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 40 parçalık model; sarı-gri çizgili iki direği, aralarındaki halatları, kırmızı ve mavi koltuklarda oturan kayakçıları ve karlı yamaçtaki çam ağaçlarıyla bir telesiyej hattını anlatıyor. Son parça olan zirve ışığı yandığında telesiyej kayakçıları dağın tepesine taşımaya hazır hale geliyor.",
+    "en": "This 40-piece model shows a ski lift with two yellow and grey striped towers, cables between them, skiers sitting on red and blue chairs and pine trees on the snowy slope. When the summit light, the very last piece, turns on, the ski lift is ready to carry skiers to the top of the mountain."
+  },
+  "bricks": [
+    {"type": "plate", "w": 1, "d": 1, "x": -8, "z": -3, "y": 0, "color": "#a2d2ff", "name": "Ski sign 1×1", "name_tr": "Kayak tabelası 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 8, "z": -3, "y": 0, "color": "#7a4a2a", "name": "Tree trunk 1×1", "name_tr": "Ağaç gövdesi 1×1"},
+    {"type": "plate", "w": 3, "d": 3, "x": -6, "z": -1, "y": 0, "color": "#5c677d", "name": "Pylon base 3×3", "name_tr": "Direk tabanı 3×3"},
+    {"type": "plate", "w": 3, "d": 3, "x": 4, "z": -1, "y": 0, "color": "#5c677d", "name": "Pylon base 3×3", "name_tr": "Direk tabanı 3×3"},
+    {"type": "brick", "w": 1, "d": 1, "x": -8, "z": 3, "y": 0, "color": "#7a4a2a", "name": "Tree trunk 1×1", "name_tr": "Ağaç gövdesi 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 8, "z": 3, "y": 0, "color": "#7a4a2a", "name": "Tree trunk 1×1", "name_tr": "Ağaç gövdesi 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -3, "z": 4, "y": 0, "color": "#7a4a2a", "name": "Tree trunk 1×1", "name_tr": "Ağaç gövdesi 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -5, "z": 0, "y": 0.4, "color": "#5c677d", "name": "Pylon 1×1", "name_tr": "Direk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 5, "z": 0, "y": 0.4, "color": "#5c677d", "name": "Pylon 1×1", "name_tr": "Direk 1×1"},
+    {"type": "plate", "w": 3, "d": 3, "x": 7, "z": -4, "y": 1.2, "color": "#1f7a3a", "name": "Branches 3×3", "name_tr": "Dallar 3×3"},
+    {"type": "plate", "w": 3, "d": 3, "x": -9, "z": 2, "y": 1.2, "color": "#1f7a3a", "name": "Branches 3×3", "name_tr": "Dallar 3×3"},
+    {"type": "plate", "w": 3, "d": 3, "x": 7, "z": 2, "y": 1.2, "color": "#1f7a3a", "name": "Branches 3×3", "name_tr": "Dallar 3×3"},
+    {"type": "plate", "w": 3, "d": 3, "x": -4, "z": 3, "y": 1.2, "color": "#1f7a3a", "name": "Branches 3×3", "name_tr": "Dallar 3×3"},
+    {"type": "round-brick", "x": 8, "z": -3, "y": 1.6, "color": "#23893f", "name": "Treetop", "name_tr": "Ağaç tepesi"},
+    {"type": "brick", "w": 1, "d": 1, "x": -5, "z": 0, "y": 1.6, "color": "#ffb703", "name": "Pylon 1×1", "name_tr": "Direk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 5, "z": 0, "y": 1.6, "color": "#ffb703", "name": "Pylon 1×1", "name_tr": "Direk 1×1"},
+    {"type": "round-brick", "x": -8, "z": 3, "y": 1.6, "color": "#23893f", "name": "Treetop", "name_tr": "Ağaç tepesi"},
+    {"type": "round-brick", "x": 8, "z": 3, "y": 1.6, "color": "#23893f", "name": "Treetop", "name_tr": "Ağaç tepesi"},
+    {"type": "round-brick", "x": -3, "z": 4, "y": 1.6, "color": "#23893f", "name": "Treetop", "name_tr": "Ağaç tepesi"},
+    {"type": "plate", "w": 2, "d": 1, "x": -3.5, "z": -1, "y": 2.4, "color": "#e63946", "name": "Chair seat 2×1", "name_tr": "Koltuk oturağı 2×1"},
+    {"type": "plate", "w": 2, "d": 1, "x": 1.5, "z": 1, "y": 2.4, "color": "#3a86ff", "name": "Chair seat 2×1", "name_tr": "Koltuk oturağı 2×1"},
+    {"type": "plate", "w": 2, "d": 1, "x": -3.5, "z": -1, "y": 2.8, "color": "#e63946", "name": "Chair back 2×1", "name_tr": "Koltuk sırtı 2×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -3.5, "z": -1, "y": 2.8, "color": "#1d3557", "name": "Skier 1×1", "name_tr": "Kayakçı 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -5, "z": 0, "y": 2.8, "color": "#5c677d", "name": "Pylon 1×1", "name_tr": "Direk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 5, "z": 0, "y": 2.8, "color": "#5c677d", "name": "Pylon 1×1", "name_tr": "Direk 1×1"},
+    {"type": "plate", "w": 2, "d": 1, "x": 1.5, "z": 1, "y": 2.8, "color": "#3a86ff", "name": "Chair back 2×1", "name_tr": "Koltuk sırtı 2×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1.5, "z": 1, "y": 2.8, "color": "#1d3557", "name": "Skier 1×1", "name_tr": "Kayakçı 1×1"},
+    {"type": "round-brick", "x": -2.5, "z": -1, "y": 3.2, "color": "#f1c27d", "name": "Skier head", "name_tr": "Kayakçı kafası"},
+    {"type": "round-brick", "x": 2.5, "z": 1, "y": 3.2, "color": "#f1c27d", "name": "Skier head", "name_tr": "Kayakçı kafası"},
+    {"type": "brick", "w": 1, "d": 1, "x": -5, "z": 0, "y": 4.0, "color": "#ffb703", "name": "Pylon 1×1", "name_tr": "Direk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 5, "z": 0, "y": 4.0, "color": "#ffb703", "name": "Pylon 1×1", "name_tr": "Direk 1×1"},
+    {"type": "round-brick", "x": -3, "z": -1, "y": 4.4, "color": "#5c677d", "name": "Chair hanger", "name_tr": "Koltuk askısı"},
+    {"type": "round-brick", "x": 2, "z": 1, "y": 4.4, "color": "#5c677d", "name": "Chair hanger", "name_tr": "Koltuk askısı"},
+    {"type": "plate", "w": 3, "d": 1, "x": -6, "z": 0, "y": 5.2, "color": "#5c677d", "name": "Cross arm 3×1", "name_tr": "Travers 3×1"},
+    {"type": "plate", "w": 3, "d": 1, "x": 4, "z": 0, "y": 5.2, "color": "#5c677d", "name": "Cross arm 3×1", "name_tr": "Travers 3×1"},
+    {"type": "plate", "w": 6, "d": 1, "x": -6, "z": -1, "y": 5.6, "color": "#1b1b1b", "name": "Cable 6×1", "name_tr": "Halat 6×1"},
+    {"type": "plate", "w": 7, "d": 1, "x": 0, "z": -1, "y": 5.6, "color": "#1b1b1b", "name": "Cable 7×1", "name_tr": "Halat 7×1"},
+    {"type": "plate", "w": 6, "d": 1, "x": -6, "z": 1, "y": 5.6, "color": "#1b1b1b", "name": "Cable 6×1", "name_tr": "Halat 6×1"},
+    {"type": "plate", "w": 7, "d": 1, "x": 0, "z": 1, "y": 5.6, "color": "#1b1b1b", "name": "Cable 7×1", "name_tr": "Halat 7×1"},
+    {"type": "star", "x": 5, "z": 0, "y": 6.4, "color": "#ffd23f", "name": "Summit light", "name_tr": "Zirve ışığı", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "text": "A ski lift. Forty bricks.", "tr": "Bir telesiyej. Kırk parça."},
+    {"brick": 1, "text": "Two towers first…", "tr": "Önce iki direk…"},
+    {"brick": 36, "dur": 3, "text": "…cables across…", "tr": "…aralarına halatlar…"},
+    {"brick": 20, "dur": 4, "text": "…and two chairs for the skiers.", "tr": "…ve kayakçılar için iki koltuk."},
+    {"finale": 2.2, "text": "Next stop: the summit!", "tr": "Sonraki durak: zirve!"}
+  ]
+}

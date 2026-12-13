@@ -1,0 +1,61 @@
+{
+  "slug": "mors-30",
+  "title": "ONLY 30 BRICKS",
+  "title_tr": "SADECE 30 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 14,
+    "d": 12,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 40.0,
+    "height": 15.2,
+    "lookY": 2.4,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 30 parçalık model; kahverengi iri gövdesi, koyu yüzgeçleri, gür bıyıkları ve iki uzun beyaz dişiyle buzların üstünde dinlenen bir morsu anlatıyor. Son parça olan balık başının üstüne konduğunda parlıyor ve mors akşam yemeğine kavuşuyor.",
+    "en": "This 30-piece model shows a walrus resting on the ice, with a big brown body, dark flippers, bushy whiskers and two long white tusks. When the fish, the very last piece, lands on its head, it starts to glow and the walrus finally gets its dinner."
+  },
+  "bricks": [
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": -3, "y": 0.0, "color": "#5d4037", "name": "Flipper 1×1", "name_tr": "Yüzgeç 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": -3, "y": 0.0, "color": "#5d4037", "name": "Flipper 1×1", "name_tr": "Yüzgeç 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": -2, "y": 0.0, "color": "#5d4037", "name": "Flipper 1×1", "name_tr": "Yüzgeç 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": -2, "y": 0.0, "color": "#5d4037", "name": "Flipper 1×1", "name_tr": "Yüzgeç 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -4, "z": -1, "y": 0.0, "color": "#5d4037", "name": "Flipper 1×1", "name_tr": "Yüzgeç 1×1"},
+    {"type": "brick", "w": 1, "d": 2, "x": -3, "z": -1, "y": 0.0, "color": "#5d4037", "name": "Flipper 1×2", "name_tr": "Yüzgeç 1×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": -1, "y": 0.0, "color": "#8d6e63", "name": "Walrus skin 1×1", "name_tr": "Mors derisi 1×1"},
+    {"type": "brick", "w": 1, "d": 2, "x": -1, "z": -1, "y": 0.0, "color": "#8d6e63", "name": "Walrus skin 1×2", "name_tr": "Mors derisi 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 0, "z": -1, "y": 0.0, "color": "#8d6e63", "name": "Walrus skin 1×2", "name_tr": "Mors derisi 1×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": -1, "y": 0.0, "color": "#fff3d6", "name": "Tusk 1×1", "name_tr": "Diş 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 3, "z": -1, "y": 0.0, "color": "#fff3d6", "name": "Tusk 1×1", "name_tr": "Diş 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -4, "z": 0, "y": 0.0, "color": "#5d4037", "name": "Flipper 1×1", "name_tr": "Yüzgeç 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": 0, "y": 0.0, "color": "#8d6e63", "name": "Walrus skin 1×1", "name_tr": "Mors derisi 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": 0, "y": 0.0, "color": "#fff3d6", "name": "Tusk 1×1", "name_tr": "Diş 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 3, "z": 0, "y": 0.0, "color": "#fff3d6", "name": "Tusk 1×1", "name_tr": "Diş 1×1"},
+    {"type": "brick", "w": 1, "d": 2, "x": 0, "z": 1, "y": 0.0, "color": "#5d4037", "name": "Flipper 1×2", "name_tr": "Yüzgeç 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 1, "z": 1, "y": 0.0, "color": "#5d4037", "name": "Flipper 1×2", "name_tr": "Yüzgeç 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -1, "z": -2, "y": 1.2, "color": "#8d6e63", "name": "Walrus skin 1×2", "name_tr": "Mors derisi 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -3, "z": -1, "y": 1.2, "color": "#8d6e63", "name": "Walrus skin 1×2", "name_tr": "Mors derisi 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -2, "z": -1, "y": 1.2, "color": "#8d6e63", "name": "Walrus skin 1×2", "name_tr": "Mors derisi 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 0, "z": -1, "y": 1.2, "color": "#8d6e63", "name": "Walrus skin 1×2", "name_tr": "Mors derisi 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 1, "z": -1, "y": 1.2, "color": "#8d6e63", "name": "Walrus skin 1×2", "name_tr": "Mors derisi 1×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": -1, "y": 1.2, "color": "#fff3d6", "name": "Tusk 1×1", "name_tr": "Diş 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 3, "z": -1, "y": 1.2, "color": "#fff3d6", "name": "Tusk 1×1", "name_tr": "Diş 1×1"},
+    {"type": "brick", "w": 1, "d": 2, "x": -1, "z": 0, "y": 1.2, "color": "#8d6e63", "name": "Walrus skin 1×2", "name_tr": "Mors derisi 1×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": 0, "y": 1.2, "color": "#fff3d6", "name": "Tusk 1×1", "name_tr": "Diş 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 3, "z": 0, "y": 1.2, "color": "#fff3d6", "name": "Tusk 1×1", "name_tr": "Diş 1×1"},
+    {"type": "brick", "w": 1, "d": 2, "x": 1, "z": -1, "y": 2.4, "color": "#8d6e63", "name": "Walrus skin 1×2", "name_tr": "Mors derisi 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 2, "z": -1, "y": 2.4, "color": "#8d6e63", "name": "Walrus skin 1×2", "name_tr": "Mors derisi 1×2"},
+    {"type": "round-plate", "x": 0, "z": 0, "y": 3.6, "color": "#3a86ff", "name": "Fish", "name_tr": "Balık", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "text": "A walrus. Thirty bricks.", "tr": "Bir mors. Otuz parça."},
+    {"brick": 1, "dur": 4, "text": "A big, round body…", "tr": "İri, yuvarlak bir gövde…"},
+    {"brick": 1, "dur": 3, "text": "…flippers…", "tr": "…yüzgeçler…"},
+    {"brick": 10, "dur": 4, "text": "…and the best part: the tusks.", "tr": "…ve en güzel kısım: dişler."},
+    {"finale": 2.2, "text": "Dinner time!", "tr": "Yemek vakti!"}
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "kutup-tilkisi-35",
+  "title": "ONLY 35 BRICKS",
+  "title_tr": "SADECE 35 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 14,
+    "d": 10,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 40.0,
+    "height": 15.2,
+    "lookY": 3.8,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 35 parçalık model; bembeyaz kürkü, kabarık kuyruğu, sivri kulakları ve siyah burnuyla karların içinde yaşayan bir kutup tilkisini anlatıyor. Son parça olan kar tanesi başının üstüne konduğunda parlıyor ve kutup tilkisi karlı ovada avlanmaya hazır hale geliyor.",
+    "en": "This 35-piece model shows an arctic fox that lives in the snow, with snow-white fur, a fluffy tail, pointy ears and a black nose. When the snowflake, the very last piece, lands on its head, it starts to glow and the arctic fox is ready to hunt on the snowy plain."
+  },
+  "bricks": [
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": -2, "y": 0.0, "color": "#cfd8e3", "name": "Dark fur 1×1", "name_tr": "Koyu kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": -2, "y": 0.0, "color": "#cfd8e3", "name": "Dark fur 1×1", "name_tr": "Koyu kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": -1, "y": 0.0, "color": "#cfd8e3", "name": "Dark fur 1×1", "name_tr": "Koyu kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": -1, "y": 0.0, "color": "#cfd8e3", "name": "Dark fur 1×1", "name_tr": "Koyu kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": 0, "y": 0.0, "color": "#cfd8e3", "name": "Dark fur 1×1", "name_tr": "Koyu kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": 0, "y": 0.0, "color": "#cfd8e3", "name": "Dark fur 1×1", "name_tr": "Koyu kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": 1, "y": 0.0, "color": "#cfd8e3", "name": "Dark fur 1×1", "name_tr": "Koyu kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": 1, "y": 0.0, "color": "#cfd8e3", "name": "Dark fur 1×1", "name_tr": "Koyu kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 2, "x": -4, "z": -1, "y": 1.2, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -3, "z": -1, "y": 1.2, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -2, "z": -1, "y": 1.2, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -1, "z": -1, "y": 1.2, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": -1, "y": 1.2, "color": "#f4f7fb", "name": "Fur 1×1", "name_tr": "Kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": -1, "y": 1.2, "color": "#e3f2fd", "name": "White fur 1×1", "name_tr": "Beyaz kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": 0, "y": 1.2, "color": "#f4f7fb", "name": "Fur 1×1", "name_tr": "Kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": 0, "y": 1.2, "color": "#e3f2fd", "name": "White fur 1×1", "name_tr": "Beyaz kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 2, "x": -4, "z": -1, "y": 2.4, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -3, "z": -1, "y": 2.4, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -2, "z": -1, "y": 2.4, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -1, "z": -1, "y": 2.4, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": -1, "y": 2.4, "color": "#f4f7fb", "name": "Fur 1×1", "name_tr": "Kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": -1, "y": 2.4, "color": "#e3f2fd", "name": "White fur 1×1", "name_tr": "Beyaz kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": -1, "y": 2.4, "color": "#f4f7fb", "name": "Fur 1×1", "name_tr": "Kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": 0, "y": 2.4, "color": "#f4f7fb", "name": "Fur 1×1", "name_tr": "Kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": 0, "y": 2.4, "color": "#e3f2fd", "name": "White fur 1×1", "name_tr": "Beyaz kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": 0, "y": 2.4, "color": "#f4f7fb", "name": "Fur 1×1", "name_tr": "Kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": -1, "y": 3.6, "color": "#f4f7fb", "name": "Fur 1×1", "name_tr": "Kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 2, "x": 2, "z": -1, "y": 3.6, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 3, "z": -1, "y": 3.6, "color": "#f4f7fb", "name": "Fur 1×2", "name_tr": "Kürk 1×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": 0, "y": 3.6, "color": "#f4f7fb", "name": "Fur 1×1", "name_tr": "Kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": -2, "y": 4.8, "color": "#f4f7fb", "name": "Fur 1×1", "name_tr": "Kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": -1, "y": 4.8, "color": "#f4f7fb", "name": "Fur 1×1", "name_tr": "Kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": 0, "y": 4.8, "color": "#f4f7fb", "name": "Fur 1×1", "name_tr": "Kürk 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": 1, "y": 4.8, "color": "#f4f7fb", "name": "Fur 1×1", "name_tr": "Kürk 1×1"},
+    {"type": "round-plate", "x": 0, "z": 0, "y": 6.0, "color": "#a2d2ff", "name": "Snowflake", "name_tr": "Kar tanesi", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "text": "An arctic fox. Thirty-five bricks.", "tr": "Bir kutup tilkisi. Otuz beş parça."},
+    {"brick": 4, "dur": 4, "text": "White on white… it's hiding in the snow.", "tr": "Beyaz üstüne beyaz… karın içinde saklanıyor."},
+    {"brick": 15, "dur": 4, "text": "A fluffy tail to keep warm…", "tr": "Isınmak için kabarık bir kuyruk…"},
+    {"brick": 28, "dur": 4, "text": "…and a little black nose.", "tr": "…ve minik siyah bir burun."},
+    {"finale": 2.2, "text": "Can you spot it in the snow?", "tr": "Karda fark edebilir misin?"}
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "buz-10",
+  "title": "10 BRICKS",
+  "title_tr": "10 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 8,
+    "d": 8,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 40.0,
+    "height": 15.2,
+    "lookY": 2.8,
+    "fov": 30
+  },
+  "cameraYatay": {
+    "radius": 28.0,
+    "height": 11.8,
+    "lookY": 2.0,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu videoda aynı buz şatosu üç farklı parça bütçesiyle kuruluyor: 10, 100 ve 1.000 parça. 10 parçalık şato iki küçük kule ve bir duvardan oluşurken 1.000 parçalık şato mazgallı buz surları, dört yuvarlak köşe kulesi, ışıklı pencereli ana kulesi, mavi kapısı, muhafızları, buz yolu, lambaları ve çam ağaçlarıyla bir kış masalına dönüşüyor.",
+    "en": "In this video the same ice castle is built with three brick budgets: 10, 100 and 1,000 pieces. The 10-piece castle is two small towers and a wall, while the 1,000-piece one becomes a winter fairy tale with icy battlements, four round corner towers, a main tower with glowing windows, a blue gate, guards, an icy path, lamps and pine trees."
+  },
+  "bricks": [
+    {"type": "plate", "w": 4, "d": 4, "x": -2, "z": -2, "y": 0, "color": "#e3f2fd", "name": "Ice floor 4×4", "name_tr": "Buz zemin 4×4"},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": -2, "y": 0.4, "color": "#6fa8dc", "name": "Ice tower 1×1", "name_tr": "Buz kule 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": -2, "y": 0.4, "color": "#6fa8dc", "name": "Ice tower 1×1", "name_tr": "Buz kule 1×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": -1, "z": -2, "y": 0.4, "color": "#a2d2ff", "name": "Ice wall 2×1", "name_tr": "Buz duvar 2×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": -2, "y": 1.6, "color": "#6fa8dc", "name": "Ice tower 1×1", "name_tr": "Buz kule 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": -2, "y": 1.6, "color": "#6fa8dc", "name": "Ice tower 1×1", "name_tr": "Buz kule 1×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": -1, "z": -2, "y": 1.6, "color": "#a2d2ff", "name": "Ice wall 2×1", "name_tr": "Buz duvar 2×1"},
+    {"type": "round-plate", "x": -2, "z": -2, "y": 2.8, "color": "#f4f7fb", "name": "Tower cap", "name_tr": "Kule başlığı"},
+    {"type": "round-plate", "x": 1, "z": -2, "y": 2.8, "color": "#f4f7fb", "name": "Tower cap", "name_tr": "Kule başlığı"},
+    {"type": "star", "x": -0.5, "z": -2, "y": 2.8, "color": "#ffd23f", "name": "Ice crystal", "name_tr": "Buz kristali", "glow": true}
+  ],
+  "captions": [
+    {"brick": 1, "dur": 5, "text": "Ten bricks. Two towers, a wall… and a crystal.", "tr": "On parça. İki kule, bir duvar… ve bir kristal."},
+    {"finale": 0.4, "dur": 3, "text": "The smallest ice castle ever.", "tr": "Gelmiş geçmiş en küçük buz şatosu."}
+  ]
+}
