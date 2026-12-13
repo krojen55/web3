@@ -21,6 +21,7 @@
     "tr": "Bu 100 parçalık modelde 2027 yılı; gri bir kaidenin üstünde kırmızı, altın, turkuaz ve mavi renkli dört büyük rakamla tuğla tuğla yazılıyor. Son parça olan yılbaşı yıldızı en tepeye oturduğunda rakamlar parlıyor ve yeni yıla geri sayım bitiyor.",
     "en": "In this 100-piece model the year 2027 is built brick by brick with four big numbers in red, gold, teal and blue on a grey stand. When the New Year star, the very last piece, lands on top, the numbers light up and the countdown to the new year is over."
   },
+  "beatsPerBrick": 0.5,
   "bricks": [
     {"type": "plate", "w": 1, "d": 2, "x": -11, "z": -1, "y": 0.0, "color": "#5c677d", "name": "Stand 1×2", "name_tr": "Kaide 1×2"},
     {"type": "plate", "w": 1, "d": 2, "x": -10, "z": -1, "y": 0.0, "color": "#5c677d", "name": "Stand 1×2", "name_tr": "Kaide 1×2"},
@@ -127,7 +128,7 @@
     {"at": 0.15, "dur": 3, "text": "2027. Four numbers, one hundred bricks.", "tr": "2027. Dört rakam, yüz parça."},
     {"brick": 34, "dur": 4, "text": "Row by row, all four at once…", "tr": "Sıra sıra, dördü birden…"},
     {"brick": 50, "dur": 4, "text": "Halfway there. Can you read it yet?", "tr": "Yarısı bitti. Okuyabiliyor musun?"},
-    {"brick": 88, "dur": 3, "text": "Last row…", "tr": "Son sıra…"},
+    {"brick": 88, "dur": 2, "text": "Last row…", "tr": "Son sıra…"},
     {"finale": 2.2, "text": "Welcome, 2027!", "tr": "Hoş geldin, 2027!"}
   ]
 }

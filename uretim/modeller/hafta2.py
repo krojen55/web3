@@ -205,10 +205,11 @@ def yil_2027():
         [C("2027. Four numbers, one hundred bricks.", "2027. Dört rakam, yüz parça.", at=0.15, dur=3),
          C("Row by row, all four at once…", "Sıra sıra, dördü birden…", brick=ilk(b, "Number"), dur=4),
          C("Halfway there. Can you read it yet?", "Yarısı bitti. Okuyabiliyor musun?", brick=50, dur=4),
-         C("Last row…", "Son sıra…", brick=88, dur=3),
+         C("Last row…", "Son sıra…", brick=88, dur=2),
          C("Welcome, 2027!", "Hoş geldin, 2027!", finale=2.2)],
         done=("HAPPY 2027!", "MUTLU YILLAR!"), ekstra={"title": "2027 IN 100 BRICKS",
-                                                      "camera": {**kamera(b, 1.05, bak=0.05), "mode": "sway", "swayDeg": 14}})
+                                                      "camera": {**kamera(b, 1.05, bak=0.05), "mode": "sway", "swayDeg": 14},
+                                                      "beatsPerBrick": 0.5})
     # rakamların ışığı finalde yansın
     return b
 

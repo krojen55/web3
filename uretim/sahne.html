@@ -102,7 +102,7 @@ if (MODE === 'build') {
   for (let i = 0; i < N; i++) {
     const slow = i < 2 || (i >= N - 4 && i < N - 1);
     const isLast = i === N - 1;
-    const beats = isLast ? 3 : slow ? 1.5 : 1;
+    const beats = isLast ? 3 : slow ? 1.5 : (model.beatsPerBrick ?? 1);
     const fall = isLast ? LAST_FALL : FALL;
     slots[i] = { start: land - fall, land, dur: beats * BEAT + (isLast ? LAST_FALL - FALL : 0) };
     if (!isLast) land += (i + 1 === N - 1 ? 3 : beats) * BEAT;
