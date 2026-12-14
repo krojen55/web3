@@ -1,0 +1,46 @@
+{
+  "slug": "fener-15",
+  "title": "ONLY 15 BRICKS",
+  "title_tr": "SADECE 15 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 12,
+    "d": 12,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 40.0,
+    "height": 15.2,
+    "lookY": 2.4,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 15 parçalık model; koyu metal çerçevesi, dört köşe direği, krem rengi mumu ve altın kulpuyla eski usul bir feneri anlatıyor. Son parça olan alev mumun üstüne yerleştiğinde fener ışıl ışıl yanıyor ve karlı geceyi aydınlatıyor.",
+    "en": "This 15-piece model shows an old-style lantern with a dark metal frame, four corner posts, a cream candle and a golden handle. When the flame, the very last piece, lands on the candle, the lantern lights up and brightens the snowy night."
+  },
+  "bricks": [
+    {"type": "plate", "w": 3, "d": 3, "x": -1, "z": -1, "y": 0, "color": "#3b2414", "name": "Base 3×3", "name_tr": "Taban 3×3"},
+    {"type": "round-brick", "x": -1, "z": -1, "y": 0.4, "color": "#3b2414", "name": "Frame post", "name_tr": "Çerçeve direği"},
+    {"type": "round-brick", "x": 1, "z": -1, "y": 0.4, "color": "#3b2414", "name": "Frame post", "name_tr": "Çerçeve direği"},
+    {"type": "round-brick", "x": -1, "z": 1, "y": 0.4, "color": "#3b2414", "name": "Frame post", "name_tr": "Çerçeve direği"},
+    {"type": "round-brick", "x": 1, "z": 1, "y": 0.4, "color": "#3b2414", "name": "Frame post", "name_tr": "Çerçeve direği"},
+    {"type": "round-brick", "x": 0, "z": 0, "y": 0.4, "color": "#fff3d6", "name": "Candle", "name_tr": "Mum"},
+    {"type": "round-brick", "x": -1, "z": -1, "y": 1.6, "color": "#3b2414", "name": "Frame post", "name_tr": "Çerçeve direği"},
+    {"type": "round-brick", "x": 1, "z": -1, "y": 1.6, "color": "#3b2414", "name": "Frame post", "name_tr": "Çerçeve direği"},
+    {"type": "round-brick", "x": -1, "z": 1, "y": 1.6, "color": "#3b2414", "name": "Frame post", "name_tr": "Çerçeve direği"},
+    {"type": "round-brick", "x": 1, "z": 1, "y": 1.6, "color": "#3b2414", "name": "Frame post", "name_tr": "Çerçeve direği"},
+    {"type": "plate", "w": 3, "d": 3, "x": -1, "z": -1, "y": 2.8, "color": "#3b2414", "name": "Lantern top 3×3", "name_tr": "Fener tepesi 3×3"},
+    {"type": "plate", "w": 1, "d": 1, "x": 0, "z": 0, "y": 3.2, "color": "#3b2414", "name": "Cap 1×1", "name_tr": "Başlık 1×1"},
+    {"type": "round-plate", "x": 0, "z": 0, "y": 3.6, "color": "#ffd23f", "name": "Handle", "name_tr": "Kulp"},
+    {"type": "round-plate", "x": 2, "z": 2, "y": 0, "color": "#f4f7fb", "name": "Snow", "name_tr": "Kar"},
+    {"type": "round-brick", "x": 0, "z": 0, "y": 1.6, "color": "#ffd23f", "name": "Flame", "name_tr": "Alev", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "text": "A lantern. Only fifteen bricks.", "tr": "Bir fener. Sadece on beş parça."},
+    {"brick": 1, "text": "A frame…", "tr": "Bir çerçeve…"},
+    {"brick": 6, "dur": 3, "text": "…a candle inside…", "tr": "…içinde bir mum…"},
+    {"brick": 13, "dur": 3, "text": "…a handle to carry it.", "tr": "…taşımak için bir kulp."},
+    {"finale": 2.2, "text": "Let there be light.", "tr": "Işık olsun."}
+  ]
+}

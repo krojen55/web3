@@ -1,0 +1,51 @@
+{
+  "slug": "astronot-20",
+  "title": "ONLY 20 BRICKS",
+  "title_tr": "SADECE 20 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 14,
+    "d": 10,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 47.5,
+    "height": 18.1,
+    "lookY": 5.7,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 20 parçalık model; beyaz uzay giysisi, oksijen tüpleri, kontrol paneli, gri eldivenleri ve altın vizörlü kaskıyla bir astronotu anlatıyor. Son parça olan yıldız kaskının üstünde parladığında vizör ışıl ışıl yanıyor ve astronot uzay yürüyüşüne hazır hale geliyor.",
+    "en": "This 20-piece model shows an astronaut with a white space suit, oxygen tanks, a control panel, grey gloves and a helmet with a gold visor. When the star, the very last piece, shines above the helmet, the visor lights up and the astronaut is ready for a spacewalk."
+  },
+  "bricks": [
+    {"type": "brick", "w": 1, "d": 1, "x": -1, "z": 0, "y": 0, "color": "#f4f7fb", "name": "Boot 1×1", "name_tr": "Bot 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": 0, "y": 0, "color": "#f4f7fb", "name": "Boot 1×1", "name_tr": "Bot 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -1, "z": 0, "y": 1.2, "color": "#f4f7fb", "name": "Leg 1×1", "name_tr": "Bacak 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": 0, "y": 1.2, "color": "#f4f7fb", "name": "Leg 1×1", "name_tr": "Bacak 1×1"},
+    {"type": "plate", "w": 3, "d": 1, "x": -1, "z": 0, "y": 2.4, "color": "#5c677d", "name": "Belt 3×1", "name_tr": "Kemer 3×1"},
+    {"type": "brick", "w": 3, "d": 1, "x": -1, "z": -1, "y": 2.8, "color": "#adb5bd", "name": "Oxygen pack 3×1", "name_tr": "Oksijen tüpü 3×1"},
+    {"type": "brick", "w": 3, "d": 1, "x": -1, "z": 0, "y": 2.8, "color": "#f4f7fb", "name": "Suit 3×1", "name_tr": "Uzay giysisi 3×1"},
+    {"type": "round-plate", "x": -2, "z": 0, "y": 3.6, "color": "#5c677d", "name": "Glove", "name_tr": "Eldiven"},
+    {"type": "round-plate", "x": 2, "z": 0, "y": 3.6, "color": "#5c677d", "name": "Glove", "name_tr": "Eldiven"},
+    {"type": "brick", "w": 3, "d": 1, "x": -1, "z": -1, "y": 4.0, "color": "#adb5bd", "name": "Oxygen pack 3×1", "name_tr": "Oksijen tüpü 3×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": 0, "y": 4.0, "color": "#f4f7fb", "name": "Arm 1×1", "name_tr": "Kol 1×1"},
+    {"type": "brick", "w": 3, "d": 1, "x": -1, "z": 0, "y": 4.0, "color": "#f4f7fb", "name": "Suit 3×1", "name_tr": "Uzay giysisi 3×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": 0, "y": 4.0, "color": "#f4f7fb", "name": "Arm 1×1", "name_tr": "Kol 1×1"},
+    {"type": "round-plate", "x": 0, "z": 1, "y": 4.0, "color": "#e63946", "name": "Control panel", "name_tr": "Kontrol paneli", "glow": true},
+    {"type": "plate", "w": 3, "d": 1, "x": -1, "z": 0, "y": 5.2, "color": "#5c677d", "name": "Collar 3×1", "name_tr": "Yaka 3×1"},
+    {"type": "plate", "w": 1, "d": 1, "x": 3, "z": 0, "y": 5.2, "color": "#e63946", "name": "Flag 1×1", "name_tr": "Bayrak 1×1"},
+    {"type": "brick", "w": 3, "d": 1, "x": -1, "z": 0, "y": 5.6, "color": "#f4f7fb", "name": "Helmet 3×1", "name_tr": "Kask 3×1"},
+    {"type": "plate", "w": 3, "d": 1, "x": -1, "z": 1, "y": 5.6, "color": "#ffd23f", "name": "Visor 3×1", "name_tr": "Vizör 3×1", "glow": true},
+    {"type": "plate", "w": 3, "d": 1, "x": -1, "z": 0, "y": 6.8, "color": "#f4f7fb", "name": "Helmet top 3×1", "name_tr": "Kask üstü 3×1"},
+    {"type": "star", "x": 0, "z": 0, "y": 7.6, "color": "#ffd23f", "name": "Star", "name_tr": "Yıldız", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "text": "An astronaut. Only twenty bricks.", "tr": "Bir astronot. Sadece yirmi parça."},
+    {"brick": 1, "text": "Moon boots first…", "tr": "Önce ay botları…"},
+    {"brick": 6, "dur": 4, "text": "…oxygen, very important…", "tr": "…oksijen, çok önemli…"},
+    {"brick": 18, "dur": 3, "text": "…and a golden visor.", "tr": "…ve altın bir vizör."},
+    {"finale": 2.2, "text": "One small step…", "tr": "Küçük bir adım…"}
+  ]
+}

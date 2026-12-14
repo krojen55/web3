@@ -65,6 +65,30 @@ HAFTALAR = {
         ("Paz 10.01", "17.00", "balon-5-50-500", "Hot Air Balloon: 5 vs 50 vs 500 Bricks"),
         ("Paz 10.01", "02.00", "eldiven-16", "Mittens With Only 16 Bricks"),
     ],
+    "hafta4": [
+        ("Pzt 11.01", "17.00", "yaris-arabasi-30", "A Race Car With 30 Bricks"),
+        ("Pzt 11.01", "02.00", "roket-10-100-1000", "Rocket: 10 vs 100 vs 1,000 Bricks"),
+        ("Sal 12.01", "17.00", "kar-treni-10-100-1000", "Snow Train: 10 vs 100 vs 1,000 Bricks"),
+        ("Sal 12.01", "20.00", "tren-uzun", "Building a Snow Train: 10 vs 100 vs 1,000 Bricks (Uzun Video)"),
+        ("Sal 12.01", "02.00", "tahmin-tren-istasyonu-114", "Guess The Bricks: Train Station"),
+        ("Car 13.01", "17.00", "ejderha-40", "A Dragon With 40 Bricks"),
+        ("Car 13.01", "02.00", "kale-kulesi-47", "Can I Build a Castle Tower Under 50 Bricks?"),
+        ("Per 14.01", "17.00", "korsan-gemisi-10-100-1000", "Pirate Ship: 10 vs 100 vs 1,000 Bricks"),
+        ("Per 14.01", "02.00", "robot-25", "A Robot With Only 25 Bricks"),
+        ("Cum 15.01", "17.00", "t-rex-45", "A T-Rex With 45 Bricks"),
+        ("Cum 15.01", "02.00", "tahmin-uzay-istasyonu-39", "Guess The Bricks: Space Station"),
+        ("Cmt 16.01", "17.00", "yel-degirmeni-35", "A Windmill With 35 Bricks"),
+        ("Cmt 16.01", "02.00", "agac-5-50-500", "Tree: 5 vs 50 vs 500 Bricks"),
+        ("Paz 17.01", "17.00", "itfaiye-57", "Can I Build a Fire Truck Under 60 Bricks?"),
+        ("Paz 17.01", "02.00", "astronot-20", "An Astronaut With Only 20 Bricks"),
+    ],
+    "son2gun": [
+        ("Pzt 18.01", "17.00", "dag-kulubesi-10-100-1000", "Mountain Cabin: 10 vs 100 vs 1,000 Bricks"),
+        ("Pzt 18.01", "20.00", "kulube-uzun", "Building a Cozy Mountain Cabin: 10 vs 100 vs 1,000 Bricks (Uzun Video)"),
+        ("Pzt 18.01", "02.00", "tahmin-veranda-59", "Guess The Bricks: Cabin Porch"),
+        ("Sal 19.01", "17.00", "fener-15", "A Lantern With Only 15 Bricks"),
+        ("Sal 19.01", "02.00", "bonsai-5-50-500", "Bonsai Tree: 5 vs 50 vs 500 Bricks"),
+    ],
 }
 
 

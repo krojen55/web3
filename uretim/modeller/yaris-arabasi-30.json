@@ -1,0 +1,61 @@
+{
+  "slug": "yaris-arabasi-30",
+  "title": "ONLY 30 BRICKS",
+  "title_tr": "SADECE 30 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 14,
+    "d": 10,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 40.0,
+    "height": 15.2,
+    "lookY": 2.6,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 30 parçalık model; siyah tekerlekleri, koyu şasisi, beyaz yarış şeritli kırmızı gövdesi, kokpiti, ön camı ve arka kanadıyla bir yarış arabasını anlatıyor. Son parça olan numara rozeti takıldığında farlar yanıyor ve araba piste çıkmaya hazır hale geliyor.",
+    "en": "This 30-piece model shows a race car with black wheels, a dark chassis, a red body with white racing stripes, a cockpit, a windshield and a rear wing. When the number badge, the very last piece, is added, the headlights turn on and the car is ready for the track."
+  },
+  "bricks": [
+    {"type": "brick", "w": 2, "d": 1, "x": -4, "z": -2, "y": 0.0, "color": "#1b1b1b", "name": "Wheel 2×1", "name_tr": "Tekerlek 2×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": 2, "z": -2, "y": 0.0, "color": "#1b1b1b", "name": "Wheel 2×1", "name_tr": "Tekerlek 2×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": -4, "z": 1, "y": 0.0, "color": "#1b1b1b", "name": "Wheel 2×1", "name_tr": "Tekerlek 2×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": 2, "z": 1, "y": 0.0, "color": "#1b1b1b", "name": "Wheel 2×1", "name_tr": "Tekerlek 2×1"},
+    {"type": "plate", "w": 2, "d": 2, "x": -4, "z": -2, "y": 1.2, "color": "#5c677d", "name": "Chassis 2×2", "name_tr": "Şasi 2×2"},
+    {"type": "plate", "w": 2, "d": 2, "x": -2, "z": -2, "y": 1.2, "color": "#5c677d", "name": "Chassis 2×2", "name_tr": "Şasi 2×2"},
+    {"type": "plate", "w": 2, "d": 2, "x": 0, "z": -2, "y": 1.2, "color": "#5c677d", "name": "Chassis 2×2", "name_tr": "Şasi 2×2"},
+    {"type": "plate", "w": 2, "d": 2, "x": 2, "z": -2, "y": 1.2, "color": "#5c677d", "name": "Chassis 2×2", "name_tr": "Şasi 2×2"},
+    {"type": "plate", "w": 2, "d": 2, "x": -4, "z": 0, "y": 1.2, "color": "#5c677d", "name": "Chassis 2×2", "name_tr": "Şasi 2×2"},
+    {"type": "plate", "w": 2, "d": 2, "x": -2, "z": 0, "y": 1.2, "color": "#5c677d", "name": "Chassis 2×2", "name_tr": "Şasi 2×2"},
+    {"type": "plate", "w": 2, "d": 2, "x": 0, "z": 0, "y": 1.2, "color": "#5c677d", "name": "Chassis 2×2", "name_tr": "Şasi 2×2"},
+    {"type": "plate", "w": 2, "d": 2, "x": 2, "z": 0, "y": 1.2, "color": "#5c677d", "name": "Chassis 2×2", "name_tr": "Şasi 2×2"},
+    {"type": "brick", "w": 4, "d": 1, "x": -4, "z": -2, "y": 1.6, "color": "#d62828", "name": "Car body 4×1", "name_tr": "Araba gövdesi 4×1"},
+    {"type": "brick", "w": 3, "d": 1, "x": 0, "z": -2, "y": 1.6, "color": "#d62828", "name": "Car body 3×1", "name_tr": "Araba gövdesi 3×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 3, "z": -2, "y": 1.6, "color": "#ffd23f", "name": "Headlight 1×1", "name_tr": "Far 1×1", "glow": true},
+    {"type": "brick", "w": 2, "d": 2, "x": -4, "z": -1, "y": 1.6, "color": "#f4f7fb", "name": "Racing stripe 2×2", "name_tr": "Yarış şeridi 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": -2, "z": -1, "y": 1.6, "color": "#f4f7fb", "name": "Racing stripe 2×2", "name_tr": "Yarış şeridi 2×2"},
+    {"type": "brick", "w": 3, "d": 2, "x": 0, "z": -1, "y": 1.6, "color": "#f4f7fb", "name": "Racing stripe 3×2", "name_tr": "Yarış şeridi 3×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 3, "z": -1, "y": 1.6, "color": "#d62828", "name": "Car body 1×2", "name_tr": "Araba gövdesi 1×2"},
+    {"type": "brick", "w": 4, "d": 1, "x": -4, "z": 1, "y": 1.6, "color": "#d62828", "name": "Car body 4×1", "name_tr": "Araba gövdesi 4×1"},
+    {"type": "brick", "w": 3, "d": 1, "x": 0, "z": 1, "y": 1.6, "color": "#d62828", "name": "Car body 3×1", "name_tr": "Araba gövdesi 3×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 3, "z": 1, "y": 1.6, "color": "#ffd23f", "name": "Headlight 1×1", "name_tr": "Far 1×1", "glow": true},
+    {"type": "brick", "w": 1, "d": 4, "x": -4, "z": -2, "y": 2.8, "color": "#d62828", "name": "Rear wing 1×4", "name_tr": "Arka kanat 1×4"},
+    {"type": "brick", "w": 1, "d": 4, "x": -2, "z": -2, "y": 2.8, "color": "#d62828", "name": "Car body 1×4", "name_tr": "Araba gövdesi 1×4"},
+    {"type": "brick", "w": 1, "d": 4, "x": -1, "z": -2, "y": 2.8, "color": "#1b1b1b", "name": "Cockpit 1×4", "name_tr": "Kokpit 1×4"},
+    {"type": "brick", "w": 1, "d": 4, "x": 0, "z": -2, "y": 2.8, "color": "#a2d2ff", "name": "Windshield 1×4", "name_tr": "Ön cam 1×4"},
+    {"type": "brick", "w": 1, "d": 4, "x": 1, "z": -2, "y": 2.8, "color": "#d62828", "name": "Car body 1×4", "name_tr": "Araba gövdesi 1×4"},
+    {"type": "plate", "w": 2, "d": 2, "x": -4, "z": -2, "y": 4.0, "color": "#d62828", "name": "Rear wing 2×2", "name_tr": "Arka kanat 2×2"},
+    {"type": "plate", "w": 2, "d": 2, "x": -4, "z": 0, "y": 4.0, "color": "#d62828", "name": "Rear wing 2×2", "name_tr": "Arka kanat 2×2"},
+    {"type": "round-plate", "x": -1, "z": 0, "y": 2.8, "color": "#ffd23f", "name": "Number badge", "name_tr": "Numara rozeti", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "text": "A race car. Thirty bricks.", "tr": "Bir yarış arabası. Otuz parça."},
+    {"brick": 1, "text": "Wheels first…", "tr": "Önce tekerlekler…"},
+    {"brick": 16, "dur": 3, "text": "…racing stripes…", "tr": "…yarış şeritleri…"},
+    {"brick": 23, "dur": 4, "text": "…and a big rear wing.", "tr": "…ve kocaman bir arka kanat."},
+    {"finale": 2.2, "text": "Ready, set… GO!", "tr": "Hazır, işaret… BAŞLA!"}
+  ]
+}

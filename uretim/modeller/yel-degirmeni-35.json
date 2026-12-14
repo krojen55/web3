@@ -1,0 +1,66 @@
+{
+  "slug": "yel-degirmeni-35",
+  "title": "ONLY 35 BRICKS",
+  "title_tr": "SADECE 35 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 18,
+    "d": 16,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 45.0,
+    "height": 17.1,
+    "lookY": 5.4,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 35 parçalık model; taş temeli, krem rengi kulesi, ahşap kapısı, ışıklı pencereleri, kırmızı çatısı, dört ahşap kanadı ve etrafındaki lalelerle bir yel değirmenini anlatıyor. Son parça olan rüzgâr pırıltısı yerine oturduğunda pencereler yanıyor ve değirmen dönmeye hazır hale geliyor.",
+    "en": "This 35-piece model shows a windmill with a stone base, a cream tower, a wooden door, glowing windows, a red roof, four wooden sails and tulips around it. When the wind sparkle, the very last piece, is added, the windows light up and the windmill is ready to spin."
+  },
+  "bricks": [
+    {"type": "round-plate", "x": -5, "z": -3, "y": 0, "color": "#e63946", "name": "Tulip", "name_tr": "Lale"},
+    {"type": "round-plate", "x": 4, "z": -3, "y": 0, "color": "#e63946", "name": "Tulip", "name_tr": "Lale"},
+    {"type": "plate", "w": 2, "d": 2, "x": -2, "z": -2, "y": 0.0, "color": "#6c757d", "name": "Stone base 2×2", "name_tr": "Taş temel 2×2"},
+    {"type": "plate", "w": 2, "d": 2, "x": 0, "z": -2, "y": 0.0, "color": "#6c757d", "name": "Stone base 2×2", "name_tr": "Taş temel 2×2"},
+    {"type": "plate", "w": 2, "d": 2, "x": -2, "z": 0, "y": 0.0, "color": "#6c757d", "name": "Stone base 2×2", "name_tr": "Taş temel 2×2"},
+    {"type": "plate", "w": 2, "d": 2, "x": 0, "z": 0, "y": 0.0, "color": "#6c757d", "name": "Stone base 2×2", "name_tr": "Taş temel 2×2"},
+    {"type": "round-plate", "x": -4, "z": 1, "y": 0, "color": "#ffd23f", "name": "Tulip", "name_tr": "Lale"},
+    {"type": "round-plate", "x": 5, "z": 1, "y": 0, "color": "#ffd23f", "name": "Tulip", "name_tr": "Lale"},
+    {"type": "brick", "w": 1, "d": 2, "x": -2, "z": -2, "y": 0.4, "color": "#fff3d6", "name": "Tower 1×2", "name_tr": "Kule 1×2"},
+    {"type": "brick", "w": 3, "d": 1, "x": -1, "z": -2, "y": 0.4, "color": "#fff3d6", "name": "Tower 3×1", "name_tr": "Kule 3×1"},
+    {"type": "brick", "w": 1, "d": 3, "x": 1, "z": -1, "y": 0.4, "color": "#fff3d6", "name": "Tower 1×3", "name_tr": "Kule 1×3"},
+    {"type": "brick", "w": 1, "d": 2, "x": -2, "z": 0, "y": 0.4, "color": "#fff3d6", "name": "Tower 1×2", "name_tr": "Kule 1×2"},
+    {"type": "brick", "w": 2, "d": 1, "x": -1, "z": 1, "y": 0.4, "color": "#5a3418", "name": "Door 2×1", "name_tr": "Kapı 2×1"},
+    {"type": "brick", "w": 4, "d": 1, "x": -2, "z": -2, "y": 1.6, "color": "#fff3d6", "name": "Tower 4×1", "name_tr": "Kule 4×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": -1, "y": 1.6, "color": "#ffd23f", "name": "Window 1×1", "name_tr": "Pencere 1×1", "glow": true},
+    {"type": "brick", "w": 1, "d": 1, "x": 1, "z": -1, "y": 1.6, "color": "#ffd23f", "name": "Window 1×1", "name_tr": "Pencere 1×1", "glow": true},
+    {"type": "brick", "w": 1, "d": 2, "x": -2, "z": 0, "y": 1.6, "color": "#fff3d6", "name": "Tower 1×2", "name_tr": "Kule 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 1, "z": 0, "y": 1.6, "color": "#fff3d6", "name": "Tower 1×2", "name_tr": "Kule 1×2"},
+    {"type": "brick", "w": 2, "d": 1, "x": -1, "z": 1, "y": 1.6, "color": "#fff3d6", "name": "Tower 2×1", "name_tr": "Kule 2×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": -1, "z": -2, "y": 2.8, "color": "#fff3d6", "name": "Tower 2×1", "name_tr": "Kule 2×1"},
+    {"type": "brick", "w": 1, "d": 2, "x": -2, "z": -1, "y": 2.8, "color": "#fff3d6", "name": "Tower 1×2", "name_tr": "Kule 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 1, "z": -1, "y": 2.8, "color": "#fff3d6", "name": "Tower 1×2", "name_tr": "Kule 1×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": -1, "z": 1, "y": 2.8, "color": "#ffd23f", "name": "Window 1×1", "name_tr": "Pencere 1×1", "glow": true},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": 1, "y": 2.8, "color": "#fff3d6", "name": "Tower 1×1", "name_tr": "Kule 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": 3, "y": 3.0, "color": "#8b5a2b", "name": "Sail 1×1", "name_tr": "Kanat 1×1"},
+    {"type": "brick", "w": 2, "d": 2, "x": -1, "z": -2, "y": 4.0, "color": "#fff3d6", "name": "Tower 2×2", "name_tr": "Kule 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": -1, "z": 0, "y": 4.0, "color": "#fff3d6", "name": "Tower 2×2", "name_tr": "Kule 2×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": 3, "y": 4.2, "color": "#8b5a2b", "name": "Sail 1×1", "name_tr": "Kanat 1×1"},
+    {"type": "brick", "w": 2, "d": 2, "x": -1, "z": -1, "y": 5.2, "color": "#e63946", "name": "Roof 2×2", "name_tr": "Çatı 2×2"},
+    {"type": "round-brick", "x": 0, "z": 2, "y": 5.4, "color": "#5a3418", "name": "Hub", "name_tr": "Göbek"},
+    {"type": "plate", "w": 4, "d": 1, "x": -4, "z": 3, "y": 5.8, "color": "#8b5a2b", "name": "Sail 4×1", "name_tr": "Kanat 4×1"},
+    {"type": "plate", "w": 4, "d": 1, "x": 1, "z": 3, "y": 5.8, "color": "#8b5a2b", "name": "Sail 4×1", "name_tr": "Kanat 4×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": 3, "y": 6.6, "color": "#8b5a2b", "name": "Sail 1×1", "name_tr": "Kanat 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": 3, "y": 7.8, "color": "#8b5a2b", "name": "Sail 1×1", "name_tr": "Kanat 1×1"},
+    {"type": "round-plate", "x": 0, "z": 4, "y": 5.8, "color": "#ffd23f", "name": "Wind spark", "name_tr": "Rüzgâr pırıltısı", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "text": "A windmill. Thirty-five bricks.", "tr": "Bir yel değirmeni. Otuz beş parça."},
+    {"brick": 1, "text": "A stone base…", "tr": "Taş bir temel…"},
+    {"brick": 9, "dur": 3, "text": "…a round tower…", "tr": "…yuvarlak bir kule…"},
+    {"brick": 25, "dur": 4, "text": "…and four big sails.", "tr": "…ve dört büyük kanat."},
+    {"finale": 2.2, "text": "Let the wind blow!", "tr": "Rüzgâr essin!"}
+  ]
+}

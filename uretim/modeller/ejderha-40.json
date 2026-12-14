@@ -1,0 +1,71 @@
+{
+  "slug": "ejderha-40",
+  "title": "ONLY 40 BRICKS",
+  "title_tr": "SADECE 40 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 18,
+    "d": 12,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 44.7,
+    "height": 17.0,
+    "lookY": 3.6,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 40 parçalık model; yeşil pulları, açık yeşil karnı, koyu yeşil kanatları, altın boynuzları ve uzun kuyruğuyla küçük bir ejderhayı anlatıyor. Son parça olan ateş nefesi ağzından çıktığında gözleri parlıyor ve ejderha uçmaya hazır hale geliyor.",
+    "en": "This 40-piece model shows a little dragon with green scales, a light green belly, dark green wings, golden horns and a long tail. When the fire breath, the very last piece, comes out of its mouth, its eyes glow and the dragon is ready to fly."
+  },
+  "bricks": [
+    {"type": "brick", "w": 1, "d": 2, "x": -2, "z": -2, "y": 0.0, "color": "#1f7a3a", "name": "Wing 1×2", "name_tr": "Kanat 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -1, "z": -2, "y": 0.0, "color": "#1f7a3a", "name": "Wing 1×2", "name_tr": "Kanat 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 0, "z": -2, "y": 0.0, "color": "#1f7a3a", "name": "Wing 1×2", "name_tr": "Kanat 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 1, "z": -2, "y": 0.0, "color": "#1f7a3a", "name": "Wing 1×2", "name_tr": "Kanat 1×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": -3, "z": -1, "y": 0.0, "color": "#23893f", "name": "Dragon scales 1×1", "name_tr": "Ejderha pulu 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -3, "z": 0, "y": 0.0, "color": "#23893f", "name": "Dragon scales 1×1", "name_tr": "Ejderha pulu 1×1"},
+    {"type": "brick", "w": 1, "d": 2, "x": -2, "z": 0, "y": 0.0, "color": "#1f7a3a", "name": "Wing 1×2", "name_tr": "Kanat 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -1, "z": 0, "y": 0.0, "color": "#1f7a3a", "name": "Wing 1×2", "name_tr": "Kanat 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 0, "z": 0, "y": 0.0, "color": "#1f7a3a", "name": "Wing 1×2", "name_tr": "Kanat 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 1, "z": 0, "y": 0.0, "color": "#1f7a3a", "name": "Wing 1×2", "name_tr": "Kanat 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -2, "z": -1, "y": 1.2, "color": "#23893f", "name": "Dragon scales 1×2", "name_tr": "Ejderha pulu 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": -1, "z": -1, "y": 1.2, "color": "#23893f", "name": "Dragon scales 1×2", "name_tr": "Ejderha pulu 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 0, "z": -1, "y": 1.2, "color": "#23893f", "name": "Dragon scales 1×2", "name_tr": "Ejderha pulu 1×2"},
+    {"type": "brick", "w": 1, "d": 2, "x": 1, "z": -1, "y": 1.2, "color": "#23893f", "name": "Dragon scales 1×2", "name_tr": "Ejderha pulu 1×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": -1, "z": -3, "y": 2.4, "color": "#1f7a3a", "name": "Wing 1×1", "name_tr": "Kanat 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": -3, "y": 2.4, "color": "#1f7a3a", "name": "Wing 1×1", "name_tr": "Kanat 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": -2, "y": 2.4, "color": "#1f7a3a", "name": "Wing 1×1", "name_tr": "Kanat 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -1, "z": -2, "y": 2.4, "color": "#1f7a3a", "name": "Wing 1×1", "name_tr": "Kanat 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": -2, "y": 2.4, "color": "#1f7a3a", "name": "Wing 1×1", "name_tr": "Kanat 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -1, "z": -1, "y": 2.4, "color": "#23893f", "name": "Dragon scales 1×1", "name_tr": "Ejderha pulu 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": -1, "y": 2.4, "color": "#23893f", "name": "Dragon scales 1×1", "name_tr": "Ejderha pulu 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": -1, "y": 2.4, "color": "#23893f", "name": "Dragon scales 1×1", "name_tr": "Ejderha pulu 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -1, "z": 0, "y": 2.4, "color": "#23893f", "name": "Dragon scales 1×1", "name_tr": "Ejderha pulu 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": 0, "y": 2.4, "color": "#23893f", "name": "Dragon scales 1×1", "name_tr": "Ejderha pulu 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": 0, "y": 2.4, "color": "#23893f", "name": "Dragon scales 1×1", "name_tr": "Ejderha pulu 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": 1, "y": 2.4, "color": "#1f7a3a", "name": "Wing 1×1", "name_tr": "Kanat 1×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": -1, "z": 1, "y": 2.4, "color": "#1f7a3a", "name": "Wing 2×1", "name_tr": "Kanat 2×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -1, "z": 2, "y": 2.4, "color": "#1f7a3a", "name": "Wing 1×1", "name_tr": "Kanat 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 0, "z": 2, "y": 2.4, "color": "#1f7a3a", "name": "Wing 1×1", "name_tr": "Kanat 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": -2, "y": 3.6, "color": "#1f7a3a", "name": "Wing 1×1", "name_tr": "Kanat 1×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": -1, "z": -2, "y": 3.6, "color": "#1f7a3a", "name": "Wing 2×1", "name_tr": "Kanat 2×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": -1, "y": 3.6, "color": "#23893f", "name": "Dragon scales 1×1", "name_tr": "Ejderha pulu 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 3, "z": -1, "y": 3.6, "color": "#23893f", "name": "Dragon scales 1×1", "name_tr": "Ejderha pulu 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": 0, "y": 3.6, "color": "#23893f", "name": "Dragon scales 1×1", "name_tr": "Ejderha pulu 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 3, "z": 0, "y": 3.6, "color": "#23893f", "name": "Dragon scales 1×1", "name_tr": "Ejderha pulu 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": 1, "y": 3.6, "color": "#1f7a3a", "name": "Wing 1×1", "name_tr": "Kanat 1×1"},
+    {"type": "brick", "w": 2, "d": 1, "x": -1, "z": 1, "y": 3.6, "color": "#1f7a3a", "name": "Wing 2×1", "name_tr": "Kanat 2×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": -1, "y": 4.8, "color": "#ffd23f", "name": "Horn 1×1", "name_tr": "Boynuz 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": 0, "y": 4.8, "color": "#ffd23f", "name": "Horn 1×1", "name_tr": "Boynuz 1×1"},
+    {"type": "round-brick", "x": 5, "z": 0, "y": 4.8, "color": "#ff8c1a", "name": "Fire breath", "name_tr": "Ateş nefesi", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "text": "A dragon. Forty bricks.", "tr": "Bir ejderha. Kırk parça."},
+    {"brick": 1, "dur": 4, "text": "Strong legs and a long tail…", "tr": "Güçlü bacaklar ve uzun bir kuyruk…"},
+    {"brick": 1, "dur": 3, "text": "…wings…", "tr": "…kanatlar…"},
+    {"brick": 34, "dur": 3, "text": "…golden horns.", "tr": "…altın boynuzlar."},
+    {"finale": 2.2, "text": "Careful… it's hot!", "tr": "Dikkat… sıcak!"}
+  ]
+}

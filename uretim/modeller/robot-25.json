@@ -1,0 +1,56 @@
+{
+  "slug": "robot-25",
+  "title": "ONLY 25 BRICKS",
+  "title_tr": "SADECE 25 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 14,
+    "d": 12,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 50.0,
+    "height": 19.0,
+    "lookY": 6.0,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 25 parçalık model; koyu gri ayakları, mavi gövdesi, ışıklı düğmeleri, kıskaçlı kolları, turkuaz gözleri ve tepesindeki anteniyle sevimli bir robotu anlatıyor. Son parça olan anten ışığı takıldığında gözleri ve düğmeleri parlıyor ve robot çalışmaya başlıyor.",
+    "en": "This 25-piece model shows a cute robot with dark grey feet, a blue body, glowing buttons, arms with claws, teal eyes and an antenna on top. When the antenna light, the very last piece, is added, its eyes and buttons light up and the robot powers on."
+  },
+  "bricks": [
+    {"type": "brick", "w": 2, "d": 2, "x": -2, "z": 0, "y": 0, "color": "#5c677d", "name": "Foot 2×2", "name_tr": "Ayak 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": 1, "z": 0, "y": 0, "color": "#5c677d", "name": "Foot 2×2", "name_tr": "Ayak 2×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": -2, "z": 0, "y": 1.2, "color": "#adb5bd", "name": "Leg 1×1", "name_tr": "Bacak 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": 2, "z": 0, "y": 1.2, "color": "#adb5bd", "name": "Leg 1×1", "name_tr": "Bacak 1×1"},
+    {"type": "brick", "w": 3, "d": 1, "x": -1, "z": 1, "y": 1.2, "color": "#5c677d", "name": "Battery 3×1", "name_tr": "Pil 3×1"},
+    {"type": "round-plate", "x": -3, "z": 0, "y": 2.4, "color": "#5c677d", "name": "Claw", "name_tr": "Kıskaç"},
+    {"type": "plate", "w": 5, "d": 2, "x": -2, "z": 0, "y": 2.4, "color": "#5c677d", "name": "Hip 5×2", "name_tr": "Kalça 5×2"},
+    {"type": "round-plate", "x": 3, "z": 0, "y": 2.4, "color": "#5c677d", "name": "Claw", "name_tr": "Kıskaç"},
+    {"type": "brick", "w": 1, "d": 1, "x": -3, "z": 0, "y": 2.8, "color": "#adb5bd", "name": "Arm 1×1", "name_tr": "Kol 1×1"},
+    {"type": "brick", "w": 5, "d": 2, "x": -2, "z": 0, "y": 2.8, "color": "#3a86ff", "name": "Body 5×2", "name_tr": "Gövde 5×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": 3, "z": 0, "y": 2.8, "color": "#adb5bd", "name": "Arm 1×1", "name_tr": "Kol 1×1"},
+    {"type": "brick", "w": 1, "d": 1, "x": -3, "z": 0, "y": 4.0, "color": "#adb5bd", "name": "Arm 1×1", "name_tr": "Kol 1×1"},
+    {"type": "brick", "w": 5, "d": 2, "x": -2, "z": 0, "y": 4.0, "color": "#3a86ff", "name": "Chest 5×2", "name_tr": "Göğüs 5×2"},
+    {"type": "brick", "w": 1, "d": 1, "x": 3, "z": 0, "y": 4.0, "color": "#adb5bd", "name": "Arm 1×1", "name_tr": "Kol 1×1"},
+    {"type": "round-plate", "x": -1, "z": 2, "y": 4.0, "color": "#ffd23f", "name": "Button", "name_tr": "Düğme", "glow": true},
+    {"type": "round-plate", "x": 1, "z": 2, "y": 4.0, "color": "#e63946", "name": "Button", "name_tr": "Düğme", "glow": true},
+    {"type": "plate", "w": 5, "d": 2, "x": -2, "z": 0, "y": 5.2, "color": "#5c677d", "name": "Neck 5×2", "name_tr": "Boyun 5×2"},
+    {"type": "brick", "w": 3, "d": 2, "x": -1, "z": 0, "y": 5.6, "color": "#adb5bd", "name": "Head 3×2", "name_tr": "Kafa 3×2"},
+    {"type": "plate", "w": 3, "d": 1, "x": -1, "z": 2, "y": 5.6, "color": "#3b2414", "name": "Mouth 3×1", "name_tr": "Ağız 3×1"},
+    {"type": "brick", "w": 3, "d": 2, "x": -1, "z": 0, "y": 6.8, "color": "#adb5bd", "name": "Head 3×2", "name_tr": "Kafa 3×2"},
+    {"type": "round-plate", "x": -1, "z": 2, "y": 6.8, "color": "#2ec4b6", "name": "Eye", "name_tr": "Göz", "glow": true},
+    {"type": "round-plate", "x": 1, "z": 2, "y": 6.8, "color": "#2ec4b6", "name": "Eye", "name_tr": "Göz", "glow": true},
+    {"type": "plate", "w": 3, "d": 2, "x": -1, "z": 0, "y": 8.0, "color": "#5c677d", "name": "Head top 3×2", "name_tr": "Kafa üstü 3×2"},
+    {"type": "round-brick", "x": 0, "z": 1, "y": 8.4, "color": "#adb5bd", "name": "Antenna", "name_tr": "Anten"},
+    {"type": "round-plate", "x": 0, "z": 1, "y": 9.6, "color": "#e63946", "name": "Antenna light", "name_tr": "Anten ışığı", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "text": "A robot. Twenty-five bricks.", "tr": "Bir robot. Yirmi beş parça."},
+    {"brick": 1, "text": "Big feet for balance…", "tr": "Denge için büyük ayaklar…"},
+    {"brick": 10, "dur": 4, "text": "…a blue body with buttons…", "tr": "…düğmeli mavi bir gövde…"},
+    {"brick": 21, "dur": 3, "text": "…and a face.", "tr": "…ve bir yüz."},
+    {"finale": 2.2, "text": "Beep boop. Hello!", "tr": "Bip bup. Merhaba!"}
+  ]
+}

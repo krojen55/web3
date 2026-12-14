@@ -1,0 +1,44 @@
+{
+  "slug": "tren-10",
+  "title": "10 BRICKS",
+  "title_tr": "10 PARÇA",
+  "doneText": "DONE!",
+  "doneText_tr": "BİTTİ!",
+  "baseplate": {
+    "w": 10,
+    "d": 8,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 40.0,
+    "height": 15.2,
+    "lookY": 2.6,
+    "fov": 30
+  },
+  "cameraYatay": {
+    "radius": 28.0,
+    "height": 11.8,
+    "lookY": 1.8,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu videoda aynı kar treni üç farklı parça bütçesiyle kuruluyor: 10, 100 ve 1.000 parça. 10 parçalık tren rayların üstünde minik bir lokomotiften oluşurken 1.000 parçalık tren kırmızı kazanlı dev lokomotifi, ışıklı kabin camları, kar küreği, rengârenk üç vagonu, peronu, lambaları, yolcuları ve çam ağaçlarıyla karlı bir istasyona dönüşüyor.",
+    "en": "In this video the same snow train is built with three brick budgets: 10, 100 and 1,000 pieces. The 10-piece train is a tiny engine on the tracks, while the 1,000-piece one becomes a snowy station with a giant engine with a red boiler, glowing cab windows, a snow plow, three colorful wagons, a platform, lamps, passengers and pine trees."
+  },
+  "bricks": [
+    {"type": "plate", "w": 6, "d": 1, "x": -3, "z": 0, "y": 0, "color": "#5c677d", "name": "Rail 6×1", "name_tr": "Ray 6×1"},
+    {"type": "plate", "w": 6, "d": 1, "x": -3, "z": 1, "y": 0, "color": "#5c677d", "name": "Rail 6×1", "name_tr": "Ray 6×1"},
+    {"type": "brick", "w": 4, "d": 2, "x": -2, "z": 0, "y": 0.4, "color": "#1b1b1b", "name": "Chassis 4×2", "name_tr": "Şasi 4×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": -2, "z": 0, "y": 1.6, "color": "#1d3557", "name": "Cab 2×2", "name_tr": "Kabin 2×2"},
+    {"type": "brick", "w": 2, "d": 2, "x": 0, "z": 0, "y": 1.6, "color": "#e63946", "name": "Boiler 2×2", "name_tr": "Kazan 2×2"},
+    {"type": "plate", "w": 2, "d": 2, "x": -2, "z": 0, "y": 2.8, "color": "#1b1b1b", "name": "Cab roof 2×2", "name_tr": "Kabin çatısı 2×2"},
+    {"type": "round-brick", "x": 1, "z": 0, "y": 2.8, "color": "#1b1b1b", "name": "Chimney", "name_tr": "Baca"},
+    {"type": "plate", "w": 1, "d": 2, "x": 2, "z": 0, "y": 0.4, "color": "#f4f7fb", "name": "Snow plow 1×2", "name_tr": "Kar küreği 1×2"},
+    {"type": "round-plate", "x": 2, "z": 1, "y": 1.6, "color": "#ffd23f", "name": "Headlamp", "name_tr": "Far", "glow": true},
+    {"type": "round-plate", "x": 1, "z": 0, "y": 4.0, "color": "#f4f7fb", "name": "Steam puff", "name_tr": "Buhar bulutu", "glow": true}
+  ],
+  "captions": [
+    {"brick": 1, "dur": 5, "text": "Ten bricks. Rails, an engine… and a puff of steam.", "tr": "On parça. Raylar, bir lokomotif… ve bir buhar bulutu."},
+    {"finale": 0.4, "dur": 3, "text": "The smallest snow train ever.", "tr": "Gelmiş geçmiş en küçük kar treni."}
+  ]
+}

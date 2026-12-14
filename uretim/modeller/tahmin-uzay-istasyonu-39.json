@@ -1,0 +1,73 @@
+{
+  "slug": "tahmin-uzay-istasyonu-39",
+  "mode": "guess",
+  "title": "GUESS THE BRICKS",
+  "title_tr": "PARÇALARI TAHMİN ET",
+  "guess": {
+    "show": 15,
+    "count": 5.0
+  },
+  "baseplate": {
+    "w": 28,
+    "d": 24,
+    "color": "#eef4ff"
+  },
+  "camera": {
+    "radius": 85.2,
+    "height": 32.4,
+    "lookY": 3.3,
+    "fov": 30
+  },
+  "description": {
+    "tr": "Bu 39 parçalık model; beyaz modülleri, ışıklı lombozları, iki yanındaki mavi güneş panelleri, kirişleri, kenetlenmiş kapsülü, anteni ve etrafındaki yıldızlarla uzayda süzülen bir uzay istasyonunu anlatıyor. Videonun sonunda her parça tek tek sayılıyor ve tahminini yorumlara yazanlar doğru cevabı görüyor.",
+    "en": "This 39-piece model shows a space station floating in space with white modules, glowing portholes, blue solar panels on both sides, trusses, a docked capsule, an antenna and stars all around. At the end of the video every piece is counted one by one, so everyone who commented a guess can see the right answer."
+  },
+  "bricks": [
+    {"type": "round-plate", "x": -8, "z": -8, "y": 0, "color": "#ffd23f", "name": "Star", "name_tr": "Yıldız", "glow": true},
+    {"type": "round-plate", "x": 11, "z": -7, "y": 0, "color": "#ffd23f", "name": "Star", "name_tr": "Yıldız", "glow": true},
+    {"type": "round-brick", "x": -3, "z": -1, "y": 0, "color": "#adb5bd", "name": "Support", "name_tr": "Destek"},
+    {"type": "round-brick", "x": 2, "z": -1, "y": 0, "color": "#adb5bd", "name": "Support", "name_tr": "Destek"},
+    {"type": "round-plate", "x": -12, "z": 6, "y": 0, "color": "#ffd23f", "name": "Star", "name_tr": "Yıldız", "glow": true},
+    {"type": "round-plate", "x": 9, "z": 7, "y": 0, "color": "#ffd23f", "name": "Star", "name_tr": "Yıldız", "glow": true},
+    {"type": "round-plate", "x": 0, "z": 9, "y": 0, "color": "#ffd23f", "name": "Star", "name_tr": "Yıldız", "glow": true},
+    {"type": "round-brick", "x": -3, "z": -1, "y": 1.2, "color": "#adb5bd", "name": "Support", "name_tr": "Destek"},
+    {"type": "round-brick", "x": 2, "z": -1, "y": 1.2, "color": "#adb5bd", "name": "Support", "name_tr": "Destek"},
+    {"type": "brick", "w": 2, "d": 3, "x": -1, "z": -4, "y": 2.4, "color": "#f4f7fb", "name": "Dock 2×3", "name_tr": "Kenetlenme 2×3"},
+    {"type": "brick", "w": 3, "d": 2, "x": -6, "z": -1, "y": 2.4, "color": "#f4f7fb", "name": "Module 3×2", "name_tr": "Modül 3×2"},
+    {"type": "brick", "w": 3, "d": 2, "x": -3, "z": -1, "y": 2.4, "color": "#f4f7fb", "name": "Module 3×2", "name_tr": "Modül 3×2"},
+    {"type": "brick", "w": 3, "d": 2, "x": 0, "z": -1, "y": 2.4, "color": "#f4f7fb", "name": "Module 3×2", "name_tr": "Modül 3×2"},
+    {"type": "brick", "w": 3, "d": 2, "x": 3, "z": -1, "y": 2.4, "color": "#f4f7fb", "name": "Module 3×2", "name_tr": "Modül 3×2"},
+    {"type": "brick", "w": 3, "d": 2, "x": 6, "z": -1, "y": 2.4, "color": "#f4f7fb", "name": "Module 3×2", "name_tr": "Modül 3×2"},
+    {"type": "plate", "w": 2, "d": 2, "x": -10, "z": -4, "y": 3.2, "color": "#1d3557", "name": "Solar panel 2×2", "name_tr": "Güneş paneli 2×2"},
+    {"type": "plate", "w": 2, "d": 2, "x": 8, "z": -4, "y": 3.2, "color": "#1d3557", "name": "Solar panel 2×2", "name_tr": "Güneş paneli 2×2"},
+    {"type": "plate", "w": 2, "d": 2, "x": -10, "z": -2, "y": 3.2, "color": "#1d3557", "name": "Solar panel 2×2", "name_tr": "Güneş paneli 2×2"},
+    {"type": "plate", "w": 2, "d": 2, "x": 8, "z": -2, "y": 3.2, "color": "#1d3557", "name": "Solar panel 2×2", "name_tr": "Güneş paneli 2×2"},
+    {"type": "plate", "w": 2, "d": 1, "x": -8, "z": -1, "y": 3.2, "color": "#adb5bd", "name": "Truss 2×1", "name_tr": "Kiriş 2×1"},
+    {"type": "plate", "w": 2, "d": 1, "x": 6, "z": -1, "y": 3.2, "color": "#adb5bd", "name": "Truss 2×1", "name_tr": "Kiriş 2×1"},
+    {"type": "plate", "w": 2, "d": 2, "x": -10, "z": 0, "y": 3.2, "color": "#1d3557", "name": "Solar panel 2×2", "name_tr": "Güneş paneli 2×2"},
+    {"type": "plate", "w": 2, "d": 2, "x": 8, "z": 0, "y": 3.2, "color": "#1d3557", "name": "Solar panel 2×2", "name_tr": "Güneş paneli 2×2"},
+    {"type": "plate", "w": 2, "d": 2, "x": -10, "z": 2, "y": 3.2, "color": "#1d3557", "name": "Solar panel 2×2", "name_tr": "Güneş paneli 2×2"},
+    {"type": "plate", "w": 2, "d": 2, "x": 8, "z": 2, "y": 3.2, "color": "#1d3557", "name": "Solar panel 2×2", "name_tr": "Güneş paneli 2×2"},
+    {"type": "round-brick", "x": 0, "z": -5, "y": 3.6, "color": "#e63946", "name": "Capsule", "name_tr": "Kapsül"},
+    {"type": "brick", "w": 3, "d": 2, "x": -6, "z": -1, "y": 3.6, "color": "#f4f7fb", "name": "Module 3×2", "name_tr": "Modül 3×2"},
+    {"type": "brick", "w": 3, "d": 2, "x": -3, "z": -1, "y": 3.6, "color": "#f4f7fb", "name": "Module 3×2", "name_tr": "Modül 3×2"},
+    {"type": "brick", "w": 3, "d": 2, "x": 0, "z": -1, "y": 3.6, "color": "#f4f7fb", "name": "Module 3×2", "name_tr": "Modül 3×2"},
+    {"type": "brick", "w": 3, "d": 2, "x": 3, "z": -1, "y": 3.6, "color": "#f4f7fb", "name": "Module 3×2", "name_tr": "Modül 3×2"},
+    {"type": "brick", "w": 3, "d": 2, "x": 6, "z": -1, "y": 3.6, "color": "#f4f7fb", "name": "Module 3×2", "name_tr": "Modül 3×2"},
+    {"type": "round-plate", "x": -5, "z": 1, "y": 3.6, "color": "#ffd23f", "name": "Porthole", "name_tr": "Lomboz", "glow": true},
+    {"type": "round-plate", "x": -2, "z": 1, "y": 3.6, "color": "#ffd23f", "name": "Porthole", "name_tr": "Lomboz", "glow": true},
+    {"type": "round-plate", "x": 1, "z": 1, "y": 3.6, "color": "#ffd23f", "name": "Porthole", "name_tr": "Lomboz", "glow": true},
+    {"type": "round-plate", "x": 4, "z": 1, "y": 3.6, "color": "#ffd23f", "name": "Porthole", "name_tr": "Lomboz", "glow": true},
+    {"type": "round-plate", "x": 7, "z": 1, "y": 3.6, "color": "#ffd23f", "name": "Porthole", "name_tr": "Lomboz", "glow": true},
+    {"type": "plate", "w": 2, "d": 1, "x": -1, "z": 1, "y": 4.8, "color": "#adb5bd", "name": "Antenna base 2×1", "name_tr": "Anten tabanı 2×1"},
+    {"type": "round-brick", "x": 0, "z": 1, "y": 5.2, "color": "#adb5bd", "name": "Antenna", "name_tr": "Anten"},
+    {"type": "star", "x": 0, "z": 1, "y": 6.4, "color": "#ffd23f", "name": "Beacon", "name_tr": "Işık", "glow": true}
+  ],
+  "captions": [
+    {"at": 0.15, "dur": 4.3, "text": "How many bricks in this space station?", "tr": "Bu uzay istasyonunda kaç parça var?"},
+    {"at": 4.6, "dur": 5, "text": "Comment your guess before the reveal!", "tr": "Cevap gelmeden tahminini yorumlara yaz!"},
+    {"at": 9.8, "dur": 5, "text": "Count the solar panels too… every piece counts.", "tr": "Güneş panellerini de say… her parça sayılır."},
+    {"at": 15, "dur": 4.4, "text": "Okay. Let's count.", "tr": "Tamam. Sayalım."},
+    {"finale": 1.0, "dur": 4, "text": "Were you close?", "tr": "Yaklaşabildin mi?"}
+  ]
+}
