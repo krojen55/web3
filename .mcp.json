@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "chrome-devtools": {
+      "command": "sh",
+      "args": [
+        "-c",
+        "if [ -x /opt/pw-browsers/chromium ]; then set -- --headless --executablePath /opt/pw-browsers/chromium --chromeArg=--no-sandbox; fi; exec npx -y chrome-devtools-mcp@1.17.0 --isolated --no-usage-statistics --no-performance-crux \"$@\"",
+        "chrome-devtools"
+      ]
+    }
+  }
+}
